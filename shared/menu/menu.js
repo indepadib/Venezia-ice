@@ -80,14 +80,13 @@ function initNetwork(source){
    items.get(p.categoryId).push({...p,price});
   }
   data={currency:source.currency,sections:source.sections,categories:source.categories.map(c=>({...c,items:items.get(c.id)||[]})),verification:{count:Object.keys(store.prices).length}};
-  validate(data);currentStore=store;selected="all";activeCategory="all";$("search").value="";$("store-label").textContent=store.name;$("store-eyebrow").textContent=store.name;document.title="Venezia — "+store.name+" · Carte";nav();render();feature(store, index);renderGallery();updateHero(store,index);$("wifi-button").hidden=store.id!=="maarif";syncSearch();
+  validate(data);currentStore=store;selected="all";activeCategory="all";$("search").value="";$("store-label").textContent=store.name;$("store-eyebrow").textContent=store.name;document.title="Venezia — "+store.name+" · Carte";nav();render();feature(store, index);renderGallery();$("wifi-button").hidden=store.id!=="maarif";syncSearch();
  }
  openStore(requested);
  picker.addEventListener("change",()=>{try{openStore(picker.value);const url=new URL(location.href);url.searchParams.set("store",picker.value);history.replaceState(null,"",url)}catch(e){$("menu").replaceChildren();$("status").textContent="La carte est temporairement indisponible.";console.error(e)}});
 }
 function setView(value){compact=value;document.body.classList.toggle("compact-menu",compact);const b=$("view-toggle");if(b){b.textContent=compact?"Vue photos":"Vue compacte";b.setAttribute("aria-pressed",String(compact));}try{localStorage.setItem("venezia-menu-compact",compact?"1":"0")}catch{}}
 function addMenuControls(){const line=document.querySelector(".count-line"),b=el("button","view-toggle","Vue compacte");b.id="view-toggle";b.type="button";b.addEventListener("click",()=>setView(!compact));line.append(b);let pref=false;try{pref=localStorage.getItem("venezia-menu-compact")==="1"}catch{}setView(pref)}
-function updateHero(store,index){const photo=document.querySelector(".hero-photo"),img=photo?.querySelector("img"),label=photo?.querySelector("span");if(!photo||!img||!label)return;const preferred="glaces-coupes-signature-coupe-florence",available=Object.keys(store.prices);const p=[preferred,...available].filter(id=>Object.hasOwn(store.prices,id)).map(id=>index.get(id)).find(p=>p?.image&&/^\/Menu-Maarif\/Images\/[a-zA-Z0-9_-]+\/[a-zA-Z0-9_-]+\.webp$/.test(p.image));photo.hidden=!p;document.querySelector(".experience-hero").classList.toggle("hero-text-only",!p);if(p){img.src=p.image;img.alt=p.name;label.textContent=p.name;}$("glaces").hidden=!data.categories.some(c=>c.sectionId==="glaces"&&c.items.length)}
 function renderGallery(){
  const gallery=$("universe-gallery"),area=$("gallery-items");if(!gallery||!area)return;
  area.replaceChildren();for(const section of data.sections){
@@ -112,7 +111,7 @@ function bindNetwork(){
  addMenuControls();
  $("brand-home")?.addEventListener("click",e=>{e.preventDefault();$("reset").click()});
  const go=id=>{$("search").value="";syncSearch();selectUniverse(id)};
- $("explore").addEventListener("click",()=>go("all"));$("glaces").addEventListener("click",()=>go("glaces"));
+ $("explore").addEventListener("click",()=>go("all"));
  $("reset").addEventListener("click",()=>{clearTimeout(searchTimer);selected="all";activeCategory="all";$("search").value="";syncSearch();nav();render();window.scrollTo({top:0,behavior:reduceMotion()?"instant":"smooth"})});
  $("clear-search").addEventListener("click",()=>{$("search").value="";activeCategory="all";selected="all";syncSearch();nav();render();$("search").focus()});
  $("detail-close").addEventListener("click",()=>$("product-dialog").close());

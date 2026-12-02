@@ -37,3 +37,9 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 ### Audit statique V6 — correction immédiate
 - Contraste estimé (couleurs CSS unies, hors composition réelle): texte crème/bordeaux 10.31:1; nom produit/crème 13.42:1; prix/rose 8.72:1; texte secondaire/rose 5.27:1. Point faible détecté: rose du titre sur extrémité claire du gradient 3.74:1 (suffisant pour grand texte mais perfectible). Extrémité assombrie; nouveau rapport 5.18:1. Contraste effectif à contrôler sur capture, notamment sur textures et verre dépoli.
 - Fichier maison.css autonome, sans nouveau paquet d'exécution; motif intégré. Contrôles CSS et menu en lecture seule effectués statiquement.
+
+## V6.1 — accueil de marque et pilotage réseau
+- Retour utilisateur: direction V6 appréciée, produit dans le hero injustifié. Suppression complète du visuel produit et du choix automatique. Accueil textuel avec motif architectural SVG décoratif et un seul accès à la carte; pas de requête image pour le hero.
+- Audit des données: 278 références dont 17 internes, 261 publiques. Maârif: 175 visibles, 175 photos approuvées et 175 compositions renseignées. 11 autres établissements: 261 visibles chacun, 175 photos et compositions, 86 références à enrichir. Aucun tarif public manquant constaté dans le référentiel actuel; présence d'une composition ≠ validation des allergènes.
+- Management Center: couverture documentaire par établissement, liens vers les références à compléter, filtres photo/contenu. Fonctionnalités limitées à la lecture de la qualité et à la navigation; édition des contenus produits non encore implémentée.
+- Tests adaptés au hero sans produit. Validation du rendu navigateur, login Identity, sauvegarde authentifiée et séparation des fichiers internes encore nécessaires. Ne pas confondre couverture documentaire et autorisation de publication.

@@ -89,7 +89,9 @@ jobs:
                 assert.ok(art.pattern.includes('svg')&&art.style,'Maison theme not applied');
                 const bounds=await page.evaluate(()=>({viewport:innerWidth,document:document.documentElement.scrollWidth}));
                 assert.ok(bounds.document<=bounds.viewport+1,'Horizontal overflow at '+width+': '+JSON.stringify(bounds));
-                assert.equal(await page.locator('.hero-photo img').evaluate(i=>i.complete&&i.naturalWidth>0),true);
+                assert.equal(await page.locator('.experience-hero img, .experience-hero .hero-photo').count(),0);
+                assert.match(await page.locator('#hero-heading').innerText(),/Bienvenue/);
+                assert.equal(await page.locator('.welcome-art svg').count(),1);
                 await page.screenshot({path:'/tmp/venezia-evidence/menu-'+width+'.png'});
                 await page.locator('#gallery-items .gallery-tile').first().click();
                 assert.ok(await page.locator('#menu .product').count()<175);
