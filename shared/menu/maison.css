@@ -1,0 +1,88 @@
+/* V6 · Maison Venezia — warm paper, rose and wine; original photographs unchanged. */
+.editorial-v5.maison-v6{
+ --paper:#f7ece2;--wine:#682145;--wine-deep:#43132e;--ink:#39232f;--muted:#755260;--line:#dfc5ca;
+ --cream:#f9eee4;--pink:#e9bdcc;--rose:#e9bdcc;--green:#002919;
+ --maison-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='108' height='108' viewBox='0 0 108 108'%3E%3Cg fill='none' stroke='%23682145' stroke-opacity='.065' stroke-width='.8'%3E%3Cpath d='M0 54Q27 0 54 54T108 54M0 0Q27 54 54 0T108 0M0 108Q27 54 54 108T108 108M54 0Q0 27 54 54T54 108M0 0Q54 27 0 54T0 108M108 0Q54 27 108 54T108 108'/%3E%3C/g%3E%3C/svg%3E");
+ background-color:#f4e5d6;background-image:var(--maison-pattern),radial-gradient(ellipse at 0 0,#edcbd8 0,transparent 47rem),radial-gradient(ellipse at 100% 30%,#edcbd8 0,transparent 44rem);
+ color:var(--ink);
+}
+.maison-v6 .masthead{background:#f4e5d6f7;border-bottom:1px solid #68214525;box-shadow:0 5px 22px #43132e0b}
+.maison-v6 .official-brand{background:transparent}
+.maison-v6 .search-field input{background:#fff5eb;color:#43132e;border:1px solid #68214523;box-shadow:inset 0 1px 3px #43132e08}
+.maison-v6 .head-actions select,.maison-v6 .head-actions button{background:#f9eee4;color:#43132e;border-color:#68214530}
+.maison-v6 .store-control label{color:#755260}
+.maison-v6 .experience-hero{isolation:isolate;position:relative;background:#682145;border:1px solid #682145;border-radius:8px 38px 8px 38px;box-shadow:0 16px 45px #43132e23;margin-block:25px 35px;overflow:hidden}
+.maison-v6 .experience-hero:before{content:"";position:absolute;inset:0;z-index:-1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='136' height='136' viewBox='0 0 136 136'%3E%3Cg fill='none' stroke='%23f4d2d9' stroke-opacity='.19' stroke-width='1'%3E%3Cpath d='M0 68C0 30 30 0 68 0S136 30 136 68M0 68C0 106 30 136 68 136S136 106 136 68M17 68a51 51 0 1 1 102 0 51 51 0 1 1-102 0M34 68a34 34 0 1 1 68 0 34 34 0 1 1-68 0'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(125deg,#43132e,#682145 53%,#91496b);background-position:0 0,0 0}
+.maison-v6 .hero-copy{background:none;color:#fff6ec;z-index:1}
+.maison-v6 .hero-copy .hero-kicker{color:#f5d5dc;letter-spacing:.16em}
+.maison-v6 .hero-copy h1{color:#fff5eb;letter-spacing:-.055em;text-wrap:balance}
+.maison-v6 .hero-copy h1 em{color:#e9bdcc}
+.maison-v6 .hero-copy .hero-intro{color:#f5e2e1}
+.maison-v6 .hero-actions .solid{background:#f5e1d4;color:#43132e;border-color:#f5e1d4}
+.maison-v6 .hero-actions .outline{background:#68214555;color:#fff5eb;border-color:#edcbd8aa}
+.maison-v6 .location{color:#f6dbe1}.maison-v6 .location:before{background:#e9bdcc}
+.maison-v6 .hero-photo{background:#fff9f4;border:4px solid #e9bdcc;border-radius:4px 31px 4px 31px;box-shadow:0 8px 26px #280b1b38}
+.maison-v6 .hero-photo img{background:#fff;object-fit:contain}
+.maison-v6 .hero-photo span{background:#f8e5dbf0;color:#43132e;border:1px solid #fff5eb}
+.maison-v6 .universe-gallery{background:#e9bdcc78;border:1px solid #d9a9bb;border-radius:22px 5px 22px 5px;padding:22px;margin-bottom:32px;box-shadow:inset 0 1px 0 #fff9f48c}
+.maison-v6 .section-kicker{color:#682145}
+.maison-v6 .gallery-hint,.maison-v6 .feature-note,.maison-v6 .menu-heading>span{color:#755260}
+.maison-v6 .gallery-tile{background:#f9ece1;border:1px solid #e2bbc6;border-radius:13px;padding:6px;box-shadow:0 3px 12px #6821450b}
+.maison-v6 .gallery-visual{border-radius:9px;background:#eac4cd}
+.maison-v6 .gallery-visual img{background:#fff;object-fit:contain}
+.maison-v6 .gallery-copy small{color:#755260}
+.maison-v6 .gallery-arrow{background:#682145;color:#fff6ec}
+.maison-v6 .feature-section{background:#f2dce0a0;border-block:1px solid #dfbbc3;padding:22px 16px 16px;margin-inline:-4px;margin-bottom:35px;border-radius:5px 24px 5px 24px}
+.maison-v6 .feature-card{background:#f8e7db;border-color:#e2bfc5;box-shadow:0 4px 15px #43132e09}
+.maison-v6 .feature-card img{background:#fff}
+.maison-v6 .feature-info{color:#43132e}.maison-v6 .feature-info strong{color:#682145}
+.maison-v6 .menu-heading{border-bottom:1px solid #b9879c;padding-bottom:14px;margin-bottom:12px}
+.maison-v6 .tools{background:#f7e8ddee;border-color:#cda6b5;box-shadow:0 6px 22px #43132e10}
+.maison-v6 nav button{color:#682145;border-color:#68214517;background:#f8e9e1}
+.maison-v6 nav button[aria-pressed=true]{color:#fff5eb;background:#682145;border-color:#682145}
+.maison-v6 .subcategories button{background:#f8e9e1;color:#682145;border-color:#d6acbb}
+.maison-v6 .subcategories button[aria-pressed=true]{background:#682145;color:#fff5eb;border-color:#682145}
+.maison-v6 .count-line{border-color:#d5b7bc;color:#755260}
+.maison-v6 .count-line #status,.maison-v6 .view-toggle{color:#755260}
+.maison-v6 .view-toggle{background:#f8e9e1;border-color:#d5aebf}
+.maison-v6 .universe{padding-top:30px}
+.maison-v6 .universe-header{background:#682145;color:#fff6ec;padding:14px 17px;border:0;border-radius:4px 18px 4px 18px;position:relative;overflow:hidden}
+.maison-v6 .universe-header h2{color:#fff6ec;position:relative;z-index:1}
+.maison-v6 .universe-header .subtitle{color:#f6dce2;position:relative;z-index:1}
+.maison-v6 .universe-header:after{content:"";position:absolute;right:-28px;top:-68px;width:180px;height:180px;border:1px solid #e9bdcc40;border-radius:50%;box-shadow:0 0 0 18px #e9bdcc10,0 0 0 36px #e9bdcc0d;pointer-events:none}
+.maison-v6 .category h3{color:#43132e;font-weight:650;letter-spacing:.02em}
+.maison-v6 .category-count{color:#682145;background:#f4dce1;border-color:#d5aebf}
+.maison-v6 .product{background:#f9eadf;border-color:#dcb9bd;box-shadow:0 5px 17px #43132e09;border-radius:15px}
+.maison-v6 .product-media{background:#fff;border-bottom:1px solid #e8d4d6}
+.maison-v6 .product-media img{background:#fff}
+.maison-v6 .product-card-link .content{background:linear-gradient(150deg,#faeee3,#f4dfe2);color:#43132e}
+.maison-v6 .product-name{color:#43132e}.maison-v6 .product .price{color:#682145;font-size:17px}
+.maison-v6 .product-open{color:#755260}
+.maison-v6 .product.no-photo .content{background:linear-gradient(140deg,#f7e8de,#ebcbd4)}
+.maison-v6 #product-dialog{background:#f9eee4;border-color:#e9bdcc}
+.maison-v6 #detail-close{background:#f9eee4;color:#43132e;border-color:#e9bdcc}
+.maison-v6 .detail-body{background:#f9eee4}
+.maison-v6 .detail-body .allergen-note{background:#f0d9df;color:#5e3148}
+.maison-v6 footer{background:#e9bdcc;background-image:var(--maison-pattern),linear-gradient(145deg,#f3d9de,#e9bdcc);border-top:1px solid #c58ca5}
+.maison-v6 footer p{color:#682145}
+@supports ((backdrop-filter:blur(12px)) or (-webkit-backdrop-filter:blur(12px))){
+ .maison-v6 .masthead{background:#f4e5d6e5;backdrop-filter:blur(22px) saturate(132%);-webkit-backdrop-filter:blur(22px) saturate(132%)}
+ .maison-v6 .tools{background:#f7e8dde0;backdrop-filter:blur(16px) saturate(128%);-webkit-backdrop-filter:blur(16px) saturate(128%)}
+ .maison-v6 .hero-photo span{background:#f8e5dbcf;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+}
+@media(hover:hover){.maison-v6 .product:hover,.maison-v6 .gallery-tile:hover,.maison-v6 .feature-card:hover{box-shadow:0 8px 24px #43132e20}}
+@media(max-width:650px){
+ .maison-v6 .experience-hero{margin:12px 0 24px;border-radius:5px 24px 5px 24px}
+ .maison-v6 .hero-photo{border-width:2px;border-radius:3px 17px 3px 17px}
+ .maison-v6 .hero-copy .hero-kicker{letter-spacing:.065em}
+ .maison-v6 .universe-gallery{padding:13px 10px 8px;margin-bottom:24px;border-radius:16px 4px 16px 4px}
+ .maison-v6 .feature-section{padding:14px 10px 6px;margin:0 0 24px;border-radius:4px 16px 4px 16px}
+ .maison-v6 .universe-header{padding:12px 12px 13px;border-radius:3px 13px 3px 13px}
+ .maison-v6 .universe-header h2{font-size:26px}
+ .maison-v6 .universe-header .subtitle{font-size:11px}
+ .maison-v6 .product{border-radius:12px}
+ .maison-v6 .product .price{font-size:16px}
+ .maison-v6 .gallery-hint{font-size:9px}
+}
+@media(prefers-reduced-transparency:reduce){.maison-v6 .masthead,.maison-v6 .tools{background:#f4e5d6;backdrop-filter:none;-webkit-backdrop-filter:none}.maison-v6 .hero-photo span{background:#f9eee4;backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media(prefers-reduced-motion:reduce){.maison-v6 *{transition:none!important;animation:none!important}}

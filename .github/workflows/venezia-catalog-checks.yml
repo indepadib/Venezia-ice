@@ -83,6 +83,10 @@ jobs:
                 await page.waitForFunction(()=>document.querySelectorAll('#menu .product').length===175);
                 assert.equal(await page.locator('#gallery-items .gallery-tile').count(),9);
                 assert.equal(await page.locator('#store-picker option').count(),12);
+                const art=await page.evaluate(()=>({background:getComputedStyle(document.body).backgroundColor,hero:getComputedStyle(document.querySelector('.experience-hero')).backgroundColor,pattern:getComputedStyle(document.body).backgroundImage,style:document.querySelector('link[href*="maison.css"]')?.sheet!==null}));
+                assert.equal(art.background,'rgb(244, 229, 214)');
+                assert.equal(art.hero,'rgb(104, 33, 69)');
+                assert.ok(art.pattern.includes('svg')&&art.style,'Maison theme not applied');
                 const bounds=await page.evaluate(()=>({viewport:innerWidth,document:document.documentElement.scrollWidth}));
                 assert.ok(bounds.document<=bounds.viewport+1,'Horizontal overflow at '+width+': '+JSON.stringify(bounds));
                 assert.equal(await page.locator('.hero-photo img').evaluate(i=>i.complete&&i.naturalWidth>0),true);
