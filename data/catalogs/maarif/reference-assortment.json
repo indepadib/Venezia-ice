@@ -1,0 +1,1703 @@
+{
+  "store": "maarif",
+  "currency": "MAD",
+  "source": "Venezia-ice-main 7.zip / Menu-Maarif/index.html",
+  "sourceDate": "2026-12-01",
+  "status": "reference-data-verified-awaiting-source-image-binaries-and-technical-sheets",
+  "categories": [
+    {
+      "id": "petit-dejeuner-brunch",
+      "items": [
+        {
+          "id": "petit-dejeuner-brunch-brunch-bien-etre",
+          "price": 119,
+          "description": "Tartine saumon-avocat, chia pudding et fruits, avec boisson chaude et jus frais ou détox.",
+          "name": "Brunch Bien etre",
+          "image": "./Images/visuels-20261201/le-bien-etre-9f7142.webp",
+          "barcode": "F02S0300000000659"
+        },
+        {
+          "id": "petit-dejeuner-brunch-le-brunch-signature",
+          "price": 159,
+          "description": "Un brunch à partager : viennoiseries, pains, omelette, pancakes, yaourts et boissons.",
+          "name": "Le Brunch Signature",
+          "image": "./Images/visuels-valides/petit-dejeuner-brunch-le-brunch-signature.webp",
+          "barcode": "F02S0300000000526"
+        }
+      ],
+      "name": "Brunch",
+      "sectionId": "petit-dejeuner"
+    },
+    {
+      "id": "petit-dejeuner-formules",
+      "items": [
+        {
+          "id": "petit-dejeuner-formules-lexpress",
+          "price": 39,
+          "description": "Boisson chaude, jus et 3 mini-viennoiseries.",
+          "name": "Lexpress",
+          "image": "./Images/visuels-20261201/l-express-dac9ed.webp",
+          "barcode": "F02S03CP01000000528"
+        },
+        {
+          "id": "petit-dejeuner-formules-petit-dej-venezia-kids",
+          "price": 49,
+          "description": "Chocolat chaud, cornflakes au yaourt, fruits et pancakes au Nutella.",
+          "name": "Petit Dej Venezia Kids",
+          "image": "./Images/visuels-valides/petit-dejeuner-formules-petit-dej-venezia-kids.webp",
+          "barcode": "F02S03CP01000000738"
+        },
+        {
+          "id": "petit-dejeuner-formules-le-francais",
+          "price": 59,
+          "description": "Boisson chaude, jus, viennoiserie, croque parisien et yaourt au granola.",
+          "name": "Le Francais",
+          "image": "./Images/visuels-20261201/le-francais-bab68e.webp",
+          "barcode": "F02S03CP01000000658"
+        },
+        {
+          "id": "petit-dejeuner-formules-le-gourmand",
+          "price": 79,
+          "description": "Corbeille gourmande, omelette et yaourt au granola, avec boisson chaude et jus.",
+          "name": "Le Gourmand",
+          "image": "./Images/visuels-20261201/le-gourmand-4f78cb.webp",
+          "barcode": "F02S03CP01000000535"
+        },
+        {
+          "id": "petit-dejeuner-formules-le-beldi",
+          "price": 89,
+          "description": "Œufs au khlii, pains marocains et yaourt aux amandes, avec boisson chaude et jus.",
+          "name": "Le Beldi",
+          "image": "./Images/visuels-20261201/le-beldi-7ceda6.webp",
+          "barcode": "F02S03CP01000000529"
+        },
+        {
+          "id": "petit-dejeuner-formules-l-anglais",
+          "price": 89,
+          "description": "Assiette anglaise avec œufs, saucisse de bœuf et jambon de dinde, boisson chaude et jus.",
+          "name": "L'anglais",
+          "image": "./Images/visuels-20261201/l-anglais-09ef7d.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "Formules",
+      "sectionId": "petit-dejeuner"
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes",
+      "items": [
+        {
+          "id": "petit-dejeuner-oeufs-and-omelettes-omelette-au-khlie",
+          "price": 40,
+          "description": "Omelette au khlii.",
+          "name": "Omelette au khlie",
+          "image": "./Images/visuels-20261201/omelette-khlii-a91ed7.webp",
+          "barcode": "F02S03CP04CSP020000502"
+        },
+        {
+          "id": "petit-dejeuner-oeufs-and-omelettes-omelette-champignons",
+          "price": 40,
+          "description": "Omelette aux champignons.",
+          "name": "Omelette Champignons",
+          "image": "./Images/visuels-20261201/omelette-au-choix-a86baa.webp",
+          "barcode": "F02S03CP04CSP020000499"
+        },
+        {
+          "id": "petit-dejeuner-oeufs-and-omelettes-omelette-fromage",
+          "price": 40,
+          "description": "Omelette au fromage.",
+          "name": "Omelette Fromage",
+          "image": "./Images/visuels-20261201/omelette-au-choix-a86baa.webp",
+          "barcode": "F02S03CP04CSP020000500"
+        }
+      ],
+      "name": "Oeufs & Omelettes",
+      "sectionId": "petit-dejeuner"
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte",
+      "items": [
+        {
+          "id": "petit-dejeuner-a-la-carte-chia-pudding",
+          "price": 35,
+          "description": "Chia pudding accompagné de son coulis de framboise.",
+          "name": "chia pudding",
+          "image": "./Images/visuels-20261201/chia-pudding-03e60c.webp",
+          "barcode": "F02S03CP04000000664"
+        },
+        {
+          "id": "petit-dejeuner-a-la-carte-pancake-au-chocolat",
+          "price": 35,
+          "description": "Pancakes accompagnés d’un coulis au chocolat.",
+          "name": "Pancake au Chocolat",
+          "image": "./Images/visuels-20261201/pancakes-a3fca5.webp",
+          "barcode": "F02S03CP04000000665"
+        },
+        {
+          "id": "petit-dejeuner-a-la-carte-pancake-au-framboise",
+          "price": 35,
+          "description": "Pancakes accompagnés d’un coulis de framboise.",
+          "name": "Pancake au Framboise",
+          "image": "./Images/visuels-valides/petit-dejeuner-a-la-carte-pancake-au-framboise.webp",
+          "barcode": "F02S03CP040000GP530665"
+        },
+        {
+          "id": "petit-dejeuner-a-la-carte-croissant-sale-gourmand",
+          "price": 40,
+          "description": "Croissant fourré d’une omelette au fromage et à la ciboulette.",
+          "name": "Croissant sale gourmand",
+          "image": "./Images/visuels-20261201/croissant-sale-gourmand-b2fee3.webp",
+          "barcode": "F02S03CP04000000666"
+        }
+      ],
+      "name": "À la carte",
+      "sectionId": "petit-dejeuner"
+    },
+    {
+      "id": "petit-dejeuner-paniers-pain-viennoiserie",
+      "items": [
+        {
+          "id": "petit-dejeuner-paniers-pain-viennoiserie-panier-viennoiserie",
+          "price": 15,
+          "description": "Assortiment de mini-croissant, mini-pain au chocolat et mini-pain aux raisins.",
+          "name": "Panier Viennoiserie",
+          "image": "./Images/visuels-20261201/corbeille-mini-viennoiseries-ceffba.webp",
+          "barcode": ""
+        },
+        {
+          "id": "petit-dejeuner-paniers-pain-viennoiserie-panier-du-boulanger",
+          "price": 20,
+          "description": "Deux pistolets et trois accompagnements au choix.",
+          "name": "Panier du boulanger",
+          "image": "./Images/visuels-20261201/panier-du-boulanger-b02834.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "Paniers Pain/Viennoiserie",
+      "sectionId": "petit-dejeuner"
+    },
+    {
+      "id": "menu-midi-burger",
+      "items": [
+        {
+          "id": "menu-midi-burger-burger-gourmet-classique",
+          "price": 85,
+          "description": "Steak haché, cheddar, champignons et oignons caramélisés. Avec frites.",
+          "name": "Burger Gourmet Classique",
+          "image": "./Images/visuels-20261201/burger-gourmet-6e3679.webp",
+          "barcode": "F0200CM03CSM0700T0700448"
+        },
+        {
+          "id": "menu-midi-burger-burger-crispy-chicken",
+          "price": 85,
+          "description": "Poulet croustillant, cheddar, crudités et sauce césar maison. Avec frites.",
+          "name": "Burger Crispy Chicken",
+          "image": "./Images/visuels-20261201/burger-chicken-crispy-e052cb.webp",
+          "barcode": ""
+        },
+        {
+          "id": "menu-midi-burger-burger-le-supreme",
+          "price": 105,
+          "description": "Double steak haché, jambon de dinde, cheddar et champignons. Avec frites.",
+          "name": "Burger Le Supreme",
+          "image": "./Images/visuels-20261201/burger-supreme-180c16.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "Burger",
+      "sectionId": "menu-midi"
+    },
+    {
+      "id": "menu-midi-croque-monsieur",
+      "items": [
+        {
+          "id": "menu-midi-croque-monsieur-croque-monsieur",
+          "price": 65,
+          "description": "Pain de mie toasté, béchamel, jambon de dinde et fromage gratiné. Servi avec des frites.",
+          "name": "Croque Monsieur",
+          "image": "./Images/visuels-20261201/sandwich-croque-monsieur-fc7b68.webp",
+          "barcode": "F0200CM03CSM060000456"
+        }
+      ],
+      "name": "Croque Monsieur",
+      "sectionId": "menu-midi"
+    },
+    {
+      "id": "menu-midi-entrees",
+      "items": [
+        {
+          "id": "menu-midi-entrees-salade-nicoise",
+          "price": 69,
+          "description": "Mesclun de salade, thon, œuf mollet, oignon, haricots verts, pommes grenailles, olives noires, concombre et vinaigrette maison.",
+          "name": "Salade Nicoise",
+          "image": "./Images/visuels-20261201/salade-nicoise-5ce03f.webp",
+          "barcode": "F0200CM03CSM03GG0700402"
+        },
+        {
+          "id": "menu-midi-entrees-salade-cesar",
+          "price": 79,
+          "description": "Salade romaine, poulet croustillant, œuf de caille, croûtons, parmesan et sauce césar maison.",
+          "name": "Salade Cesar",
+          "image": "./Images/visuels-20261201/salade-cesar-66405c.webp",
+          "barcode": "F0200CM03CSM03GG0700394"
+        },
+        {
+          "id": "menu-midi-entrees-salade-quinoa",
+          "price": 89,
+          "description": "Quinoa, saumon, avocat, mangue, concombre et sauce asiatique.",
+          "name": "Salade Quinoa",
+          "image": "./Images/visuels-20261201/salade-quinoa-saumon-7da23b.webp",
+          "barcode": "F0200CM03CSM03GG0700730"
+        }
+      ],
+      "name": "Entrées",
+      "sectionId": "menu-midi"
+    },
+    {
+      "id": "menu-midi-kids",
+      "items": [
+        {
+          "id": "menu-midi-kids-kids-venezia-kids-burger",
+          "price": 55,
+          "description": "Mini-burger accompagné d’une eau et d’une boule de glace.",
+          "name": "Kids Venezia Kids Burger",
+          "image": "./Images/visuels-valides/menu-midi-kids-kids-venezia-kids-burger.webp",
+          "barcode": "F0200CB02CSM040000430"
+        },
+        {
+          "id": "menu-midi-kids-kids-venezia-kids-pizza",
+          "price": 55,
+          "description": "Pizza à la viande hachée, eau et boule de glace.",
+          "name": "Kids Venezia Kids Pizza",
+          "image": "./Images/visuels-valides/menu-midi-kids-kids-venezia-kids-pizza.webp",
+          "barcode": "F0200CB02CSM040000431"
+        }
+      ],
+      "name": "Kids",
+      "sectionId": "menu-midi"
+    },
+    {
+      "id": "menu-midi-pastas",
+      "items": [
+        {
+          "id": "menu-midi-pastas-linguine-bolognaise",
+          "price": 75,
+          "description": "Linguine, sauce tomate, viande hachée et basilic.",
+          "name": "Linguine Bolognaise",
+          "image": "./Images/visuels-valides/menu-midi-pastas-linguine-bolognaise.webp",
+          "barcode": "F0200CM02CSM02GG0400355"
+        },
+        {
+          "id": "menu-midi-pastas-penne-bolognaise",
+          "price": 75,
+          "description": "Penne, sauce tomate, viande hachée et basilic.",
+          "name": "Penne Bolognaise",
+          "image": "./Images/visuels-valides/menu-midi-pastas-penne-bolognaise.webp",
+          "barcode": "F0200CM02CSM02GG0500363"
+        },
+        {
+          "id": "menu-midi-pastas-spaghetti-bolognaise",
+          "price": 75,
+          "description": "Spaghetti, sauce tomate, viande hachée et basilic.",
+          "name": "Spaghetti Bolognaise",
+          "image": "./Images/visuels-20261201/pates-bolognaise-7c6ba6.webp",
+          "barcode": "F0200CM02CSM02GG0600371"
+        },
+        {
+          "id": "menu-midi-pastas-linguine-alfredo",
+          "price": 80,
+          "description": "Linguine, sauce Alfredo, poulet, champignons de Paris et parmesan.",
+          "name": "Linguine Alfredo",
+          "image": "./Images/visuels-valides/menu-midi-pastas-linguine-alfredo.webp",
+          "barcode": "F0200CM02CSM02GG0400731"
+        },
+        {
+          "id": "menu-midi-pastas-penne-alfredo",
+          "price": 80,
+          "description": "Penne, sauce Alfredo, poulet, champignons de Paris et parmesan.",
+          "name": "Penne Alfredo",
+          "image": "./Images/visuels-20261201/pates-alfredo-c5f123.webp",
+          "barcode": "F0200CM02CSM02GG0500732"
+        },
+        {
+          "id": "menu-midi-pastas-spaghetti-alfredo",
+          "price": 80,
+          "description": "Spaghetti, sauce Alfredo, poulet, champignons de Paris et parmesan.",
+          "name": "Spaghetti Alfredo",
+          "image": "./Images/visuels-valides/menu-midi-pastas-spaghetti-alfredo.webp",
+          "barcode": "F0200CM02CSM02GG0600733"
+        },
+        {
+          "id": "menu-midi-pastas-linguine-frutti-di-mare",
+          "price": 85,
+          "description": "Linguine, sauce rose et cocktail de fruits de mer.",
+          "name": "Linguine Frutti di Mare",
+          "image": "./Images/visuels-20261201/pates-frutti-di-mare-737d0f.webp",
+          "barcode": "F0200CM02CSM02GG0400357"
+        },
+        {
+          "id": "menu-midi-pastas-penne-frutti-di-mare",
+          "price": 85,
+          "description": "Penne, sauce rose et cocktail de fruits de mer.",
+          "name": "Penne Frutti di Mare",
+          "image": "./Images/visuels-valides/menu-midi-pastas-penne-frutti-di-mare.webp",
+          "barcode": "F0200CM02CSM02GG0500365"
+        },
+        {
+          "id": "menu-midi-pastas-spaghetti-frutti-di-mare",
+          "price": 85,
+          "description": "Spaghetti, sauce rose et cocktail de fruits de mer.",
+          "name": "Spaghetti Frutti di Mare",
+          "image": "./Images/visuels-valides/menu-midi-pastas-spaghetti-frutti-di-mare.webp",
+          "barcode": "F0200CM02CSM02GG0600373"
+        }
+      ],
+      "name": "Pastas",
+      "sectionId": "menu-midi"
+    },
+    {
+      "id": "menu-midi-pizzas",
+      "items": [
+        {
+          "id": "menu-midi-pizzas-pizzas-margherita",
+          "price": 60,
+          "description": "Sauce tomate, mozzarella et origan.",
+          "name": "Pizzas Margherita",
+          "image": "./Images/visuels-20261201/pizza-margherita-ee6574.webp",
+          "barcode": "F0200CM02CSM010000385"
+        },
+        {
+          "id": "menu-midi-pizzas-pizza-italienne",
+          "price": 70,
+          "description": "Sauce tomate, légumes grillés, mozzarella et origan.",
+          "name": "Pizza Italienne",
+          "image": "./Images/visuels-20261201/pizza-italienne-940ac4.webp",
+          "barcode": "F0200CM02CSM010000734"
+        },
+        {
+          "id": "menu-midi-pizzas-pizzas-al-tonno",
+          "price": 70,
+          "description": "Sauce tomate, thon, olives noires, oignons, poivrons, mozzarella et origan.",
+          "name": "Pizzas Al Tonno",
+          "image": "./Images/visuels-20261201/pizza-al-tonno-6e05be.webp",
+          "barcode": "F0200CM02CSM010000379"
+        },
+        {
+          "id": "menu-midi-pizzas-pizzas-bismarck",
+          "price": 80,
+          "description": "Sauce tomate, viande hachée, champignons frais, oignons, mozzarella et origan.",
+          "name": "Pizzas Bismarck",
+          "image": "./Images/visuels-20261201/pizza-bismarck-f92d3b.webp",
+          "barcode": "F0200CM02CSM010000380"
+        },
+        {
+          "id": "menu-midi-pizzas-pizzas-poulet",
+          "price": 80,
+          "description": "Sauce tomate, poulet mariné, poivrons, champignons frais, mozzarella et origan.",
+          "name": "Pizzas Poulet",
+          "image": "./Images/visuels-20261201/pizza-con-pollo-funghi-7b4b9d.webp",
+          "barcode": "F0200CM02CSM010000745"
+        },
+        {
+          "id": "menu-midi-pizzas-pizzas-frutti-di-mare",
+          "price": 90,
+          "description": "Sauce tomate, fruits de mer en persillade, mozzarella et origan.",
+          "name": "Pizzas Frutti di Mare",
+          "image": "./Images/visuels-20261201/pizza-frutti-di-mare-19248f.webp",
+          "barcode": "F0200CM02CSM010000384"
+        }
+      ],
+      "name": "Pizzas",
+      "sectionId": "menu-midi"
+    },
+    {
+      "id": "menu-midi-sandwich",
+      "items": [
+        {
+          "id": "menu-midi-sandwich-sandwich-campagnard",
+          "price": 65,
+          "description": "Baguette au sésame, blanc de poulet mariné, Édam, tomates, cornichons et mayonnaise. Servi avec des frites.",
+          "name": "Sandwich Campagnard",
+          "image": "./Images/visuels-20261201/sandwich-campagnard-2bd5b2.webp",
+          "barcode": "F0200CM03CSM050000464"
+        },
+        {
+          "id": "menu-midi-sandwich-sandwich-kefta",
+          "price": 65,
+          "description": "Baguette à l’ancienne, kefta, oignons, tomates et poivrons sautés, sauce légèrement poivrée. Servi avec des frites.",
+          "name": "Sandwich Kefta",
+          "image": "./Images/visuels-20261201/sandwich-marocain-kefta-51a8bf.webp",
+          "barcode": "F0200CM03CSM050000468"
+        },
+        {
+          "id": "menu-midi-sandwich-sandwich-poulet",
+          "price": 65,
+          "description": "Baguette à l’ancienne, poulet, oignons, tomates et poivrons sautés, sauce légèrement poivrée. Servi avec des frites.",
+          "name": "Sandwich Poulet",
+          "image": "./Images/visuels-20261201/sandwich-marocain-poulet-663214.webp",
+          "barcode": "F0200CM03CSM050000472"
+        },
+        {
+          "id": "menu-midi-sandwich-menu-midi",
+          "price": 79,
+          "description": "Un sandwich, ses frites et un soda au choix.",
+          "name": "Menu Midi",
+          "image": "./Images/visuels-valides/menu-midi-sandwich-menu-midi.webp",
+          "barcode": ""
+        },
+        {
+          "id": "menu-midi-sandwich-sandwich-tuna-fraicheur",
+          "price": 65,
+          "description": "Pain ciabatta, rillette au thon, poivrons rouges grillés et roquette. Servi avec des frites.",
+          "name": "Sandwich Tuna fraicheur",
+          "image": "./Images/visuels-20261201/sandwich-tuna-fraicheur-92e589.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "Sandwich",
+      "sectionId": "menu-midi"
+    },
+    {
+      "id": "snacking-crepe-salee",
+      "items": [
+        {
+          "id": "snacking-crepe-salee-crepe-salee-parisienne",
+          "price": 59,
+          "description": "Crêpe garnie de béchamel, jambon de dinde et fromage.",
+          "name": "Crepe Salee Parisienne",
+          "image": "./Images/visuels-20261201/crepe-parisienne-2db71b.webp",
+          "barcode": "F02S04CS02CSC010000573"
+        },
+        {
+          "id": "snacking-crepe-salee-crepe-salee-forestiere",
+          "price": 69,
+          "description": "Crêpe garnie de béchamel, poulet, champignons et fromage.",
+          "name": "Crepe salee Forestiere",
+          "image": "./Images/visuels-20261201/crepe-forestiere-a280f2.webp",
+          "barcode": "F02S04CS02CSC010000673"
+        },
+        {
+          "id": "snacking-crepe-salee-crepe-salee-scandinave",
+          "price": 79,
+          "description": "Crêpe garnie de cream cheese, saumon, avocat et roquette.",
+          "name": "Crepe salee Scandinave",
+          "image": "./Images/visuels-20261201/crepe-scandinave-a218fe.webp",
+          "barcode": "F02S04CS02CSC010000674"
+        },
+        {
+          "id": "snacking-crepe-salee-crepe-3-fromages",
+          "price": 59,
+          "description": "Crêpe garnie de béchamel, Édam, mozzarella et cheddar.",
+          "name": "Crepe 3 fromages",
+          "image": "./Images/visuels-20261201/crepe-3-fromages-556e25.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "Crêpe Salée",
+      "sectionId": "snacking"
+    },
+    {
+      "id": "snacking-crepes-sucre",
+      "items": [
+        {
+          "id": "snacking-crepes-sucre-crepe-confiture",
+          "price": 39,
+          "description": "Crêpe accompagnée de confiture.",
+          "name": "Crepe Confiture",
+          "image": "./Images/visuels-20261201/crepe-confiture-1716a1.webp",
+          "barcode": "F02S04CS02CSC0200GP830578"
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-nutella",
+          "price": 59,
+          "description": "Crêpe au Nutella, banane, noix et amandes effilées.",
+          "name": "Crepe Nutella",
+          "image": "./Images/visuels-valides/snacking-crepes-sucre-crepe-nutella.webp",
+          "barcode": "F02S04CS02CSC0200GP850582"
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-caramelo",
+          "price": 65,
+          "description": "Crêpe à la sauce caramel, banane et glace nougat.",
+          "name": "Crepe Caramelo",
+          "image": "./Images/visuels-20261201/crepe-caramelo-f373dc.webp",
+          "barcode": "F02S04CS02CSC020000669"
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-citron",
+          "price": 65,
+          "description": "Crêpe au crémeux citron, sorbet citron et biscuit crumble.",
+          "name": "Crepe Citron",
+          "image": "./Images/visuels-20261201/crepe-citron-422e1b.webp",
+          "barcode": "F02S04CS02CSC0200GP490667"
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-ferrero",
+          "price": 79,
+          "description": "Crêpe au Nutella, Ferrero, noisettes concassées et glace vanille.",
+          "name": "Crepe Ferrero",
+          "image": "./Images/visuels-20261201/crepe-ferrero-2c01a5.webp",
+          "barcode": "F02S04CS02CSC0200GP460668"
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-pistachio",
+          "price": 79,
+          "description": "Crêpe au crémeux pistache, sauce chocolat au lait et glace vanille.",
+          "name": "Crepe Pistachio",
+          "image": "./Images/visuels-20261201/crepe-pistachio-e634cd.webp",
+          "barcode": "F02S04CS02CSC020000670"
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-venezia",
+          "price": 79,
+          "description": "Crêpe au coulis de fruits rouges, chantilly et glace au yaourt fruits des bois.",
+          "name": "Crepe Venezia",
+          "image": "./Images/visuels-20261201/crepe-venezia-0613a2.webp",
+          "barcode": "F02S04CS02CSC020000671"
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-supreme",
+          "price": 85,
+          "description": "Crêpe au Nutella, banane, amandes grillées, fruits de saison et boule de glace vanille.",
+          "name": "Crepe Supreme",
+          "image": "./Images/visuels-20261201/crepe-supreme-1a8374.webp",
+          "barcode": ""
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-nature",
+          "price": 39,
+          "description": "Crêpe nature.",
+          "name": "Crepe nature",
+          "image": "./Images/visuels-20261201/crepe-nature-d42770.webp",
+          "barcode": ""
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-miel",
+          "price": 39,
+          "description": "Crêpe accompagnée de miel.",
+          "name": "Crepe miel",
+          "image": "./Images/visuels-20261201/crepe-miel-4b9d0a.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "Crêpes Sucré",
+      "sectionId": "snacking"
+    },
+    {
+      "id": "glaces-coupes-signature",
+      "items": [
+        {
+          "id": "glaces-coupes-signature-coupe-bambino",
+          "price": 45,
+          "description": "2 boules de glace : chocolat et vanille ou fraise, coulis de framboise et chantilly.",
+          "name": "Coupe Bambino",
+          "image": "./Images/visuels-valides/glaces-coupes-signature-coupe-bambino.webp",
+          "barcode": "F02S06CG02000000695"
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-capri",
+          "price": 75,
+          "description": "3 boules de glace : vanille, chocolat et fraise, servies avec une banane et de la chantilly.",
+          "name": "Coupe Capri",
+          "image": "./Images/visuels-valides/glaces-coupes-signature-coupe-capri.webp",
+          "barcode": "F02S06CG02000000694"
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-florence",
+          "price": 75,
+          "description": "3 boules de glace : yaourt fruits des bois, vanille et cherry mania, coulis de framboise et chantilly.",
+          "name": "Coupe Florence",
+          "image": "./Images/visuels-valides/glaces-coupes-signature-coupe-florence.webp",
+          "barcode": "F02S06CG02000000689"
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-milano",
+          "price": 75,
+          "description": "3 boules de glace : dolce latte, cookie et noisette, sauce chocolat et chantilly.",
+          "name": "Coupe Milano",
+          "image": "./Images/visuels-valides/glaces-coupes-signature-coupe-milano.webp",
+          "barcode": "F02S06CG02000000693"
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-portofino",
+          "price": 75,
+          "description": "3 boules de sorbet : fraise, ananas et mangue, tranches de fruits de saison, coulis de framboise et chantilly.",
+          "name": "Coupe Portofino",
+          "image": "./Images/visuels-valides/glaces-coupes-signature-coupe-portofino.webp",
+          "barcode": "F02S06CG02000000690"
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-roma",
+          "price": 75,
+          "description": "3 boules de glace : vanille, corne de gazelle et café, sauce caramel et chantilly.",
+          "name": "Coupe Roma",
+          "image": "./Images/visuels-valides/glaces-coupes-signature-coupe-roma.webp",
+          "barcode": "F02S06CG02000000692"
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-gran-venezia",
+          "price": 135,
+          "description": "Six boules au choix, fruits de saison et chantilly, à partager.",
+          "name": "Coupe Gran venezia",
+          "image": "./Images/visuels-valides/glaces-coupes-signature-coupe-gran-venezia.webp",
+          "barcode": "F02S06CG02000000691"
+        }
+      ],
+      "name": "Coupes signature",
+      "sectionId": "glaces"
+    },
+    {
+      "id": "glaces-cremes-glacees",
+      "items": [
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-cafe",
+          "price": 25,
+          "description": "Une boule de glace, parfum cafe.",
+          "name": "Boule de glace Cafe",
+          "image": "./Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-cafe.webp",
+          "barcode": "F02S06CG01CSG0100GP38L01232"
+        },
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-caramel",
+          "price": 25,
+          "description": "Une boule de glace, parfum caramel.",
+          "name": "Boule de glace Caramel",
+          "image": "./Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-caramel.webp",
+          "barcode": "F02S06CG01CSG0100GP43L01238"
+        },
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-chocolat",
+          "price": 25,
+          "description": "Une boule de glace, parfum chocolat.",
+          "name": "Boule de glace Chocolat",
+          "image": "./Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-chocolat.webp",
+          "barcode": "F02S06CG01CSG0100GP44L01239"
+        },
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-noisette",
+          "price": 25,
+          "description": "Une boule de glace, parfum noisette.",
+          "name": "Boule de glace Noisette",
+          "image": "./Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-noisette.webp",
+          "barcode": "F02S06CG01CSG0100GP39L01233"
+        },
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-pistache",
+          "price": 25,
+          "description": "Une boule de glace, parfum pistache.",
+          "name": "Boule de glace Pistache",
+          "image": "./Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-pistache.webp",
+          "barcode": "F02S06CG01CSG0100GP40L01235"
+        },
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-vanille",
+          "price": 25,
+          "description": "Une boule de glace, parfum vanille.",
+          "name": "Boule de glace Vanille",
+          "image": "./Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-vanille.webp",
+          "barcode": "F02S06CG01CSG0100GP41L01236"
+        }
+      ],
+      "name": "Crèmes glacées",
+      "sectionId": "glaces"
+    },
+    {
+      "id": "glaces-parfums-speciaux",
+      "items": [
+        {
+          "id": "glaces-parfums-speciaux-boule-de-glace-cherry-mania",
+          "price": 25,
+          "description": "Une boule de glace, parfum cherry mania.",
+          "name": "Boule de glace Cherry Mania",
+          "image": "./Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-cherry-mania.webp",
+          "barcode": "F02S06CG01CSG0200GP45L01240"
+        },
+        {
+          "id": "glaces-parfums-speciaux-boule-de-glace-cookies",
+          "price": 25,
+          "description": "Une boule de glace, parfum cookies.",
+          "name": "Boule de glace Cookies",
+          "image": "./Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-cookies.webp",
+          "barcode": "F02S06CG01CSG0200GP21L01241"
+        },
+        {
+          "id": "glaces-parfums-speciaux-boule-de-glace-dolce-latte",
+          "price": 25,
+          "description": "Une boule de glace, parfum dolce latte.",
+          "name": "Boule de glace Dolce latte",
+          "image": "./Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-dolce-latte.webp",
+          "barcode": "F02S06CG01CSG0200GP22L01246"
+        },
+        {
+          "id": "glaces-parfums-speciaux-boule-de-glace-ferrero",
+          "price": 25,
+          "description": "Une boule de glace, parfum ferrero.",
+          "name": "Boule de glace Ferrero",
+          "image": "./Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-ferrero.webp",
+          "barcode": "F02S06CG01CSG0200GP46L01242"
+        },
+        {
+          "id": "glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-des-bois",
+          "price": 25,
+          "description": "Une boule de glace, parfum yaourt fruits des bois.",
+          "name": "Boule de glace Yaourt fruits des bois",
+          "image": "./Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-des-bois.webp",
+          "barcode": "F02S06CG01CSG0200GP06L01243"
+        }
+      ],
+      "name": "Parfums Spéciaux",
+      "sectionId": "glaces"
+    },
+    {
+      "id": "glaces-sorbets",
+      "items": [
+        {
+          "id": "glaces-sorbets-boule-de-glace-ananas",
+          "price": 25,
+          "description": "Une boule de sorbet ananas.",
+          "name": "Boule de glace Ananas",
+          "image": "./Images/visuels-valides/glaces-sorbets-boule-de-glace-ananas.webp",
+          "barcode": "F02S06CG01CSG0300GP54L01253"
+        },
+        {
+          "id": "glaces-sorbets-boule-de-glace-fraise",
+          "price": 25,
+          "description": "Une boule de sorbet fraise.",
+          "name": "Boule de glace Fraise",
+          "image": "./Images/visuels-valides/glaces-sorbets-boule-de-glace-fraise.webp",
+          "barcode": "F02S06CG01CSG0300GP50L01249"
+        },
+        {
+          "id": "glaces-sorbets-boule-de-glace-framboise",
+          "price": 25,
+          "description": "Une boule de sorbet framboise.",
+          "name": "Boule de glace Framboise",
+          "image": "./Images/visuels-valides/glaces-sorbets-boule-de-glace-framboise.webp",
+          "barcode": "F02S06CG01CSG0300GP53L01252"
+        },
+        {
+          "id": "glaces-sorbets-boule-de-glace-mangue",
+          "price": 25,
+          "description": "Une boule de sorbet mangue.",
+          "name": "Boule de glace Mangue",
+          "image": "./Images/visuels-valides/glaces-sorbets-boule-de-glace-mangue.webp",
+          "barcode": "F02S06CG01CSG0300GP51L01250"
+        }
+      ],
+      "name": "Sorbets",
+      "sectionId": "glaces"
+    },
+    {
+      "id": "gourmandise-desserts",
+      "items": [
+        {
+          "id": "gourmandise-desserts-tiramisu",
+          "price": 35,
+          "description": "Biscuit au café, crème mascarpone et fine poudre de cacao.",
+          "name": "Tiramisu",
+          "image": "./Images/visuels-20261201/tiramisu-a5cdad.webp",
+          "barcode": "F02S05CG01000000297"
+        },
+        {
+          "id": "gourmandise-desserts-panacota",
+          "price": 35,
+          "description": "Crème vanillée accompagnée d’un coulis de framboise.",
+          "name": "Panacota",
+          "image": "./Images/visuels-valides/gourmandise-desserts-panacota.webp",
+          "barcode": "F02S05CG01000000274"
+        },
+        {
+          "id": "gourmandise-desserts-cookie-gourmet",
+          "price": 55,
+          "description": "Cookie au choix accompagné d’une boule de glace vanille et de sauces caramel et chocolat.",
+          "name": "Cookie Gourmet",
+          "image": "./Images/visuels-valides/gourmandise-desserts-cookie-gourmet.webp",
+          "barcode": "F02S05CG010000GP780683"
+        },
+        {
+          "id": "gourmandise-desserts-parfait-yaourt-fruit-des-bois",
+          "price": 55,
+          "description": "2 boules de glace au yaourt fruits des bois, coulis de framboise et biscuit crumble.",
+          "name": "Parfait Yaourt Fruit des bois",
+          "image": "./Images/visuels-valides/gourmandise-desserts-parfait-yaourt-fruit-des-bois.webp",
+          "barcode": "F02S05CG01000000685"
+        },
+        {
+          "id": "gourmandise-desserts-fondant-gourmet",
+          "price": 55,
+          "description": "Fondant au choix accompagné d’une boule de glace vanille et de sauces caramel et chocolat.",
+          "name": "Fondant Gourmet",
+          "image": "./Images/visuels-valides/gourmandise-desserts-fondant-gourmet.webp",
+          "barcode": ""
+        },
+        {
+          "id": "gourmandise-desserts-salade-fraicheur",
+          "price": 45,
+          "description": "Fruits frais découpés et boule de glace vanille.",
+          "name": "Salade Fraicheur",
+          "image": "./Images/visuels-valides/gourmandise-desserts-salade-fraicheur.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "Desserts",
+      "sectionId": "gourmandise"
+    },
+    {
+      "id": "gourmandise-moelleux",
+      "items": [
+        {
+          "id": "gourmandise-moelleux-macaron",
+          "price": 9,
+          "description": "Un macaron au choix.",
+          "name": "Macaron",
+          "image": "./Images/visuels-valides/gourmandise-moelleux-macaron.webp",
+          "barcode": "F02S05CG02CSGS030000352"
+        },
+        {
+          "id": "gourmandise-moelleux-muffin-chocolat",
+          "price": 25,
+          "description": "Muffin Chocolat.",
+          "name": "Muffin Chocolat",
+          "image": "./Images/visuels-20261201/muffin-chocolat-2f6bf3.webp",
+          "barcode": "F02S05CG02CSGS0200GP440347"
+        },
+        {
+          "id": "gourmandise-moelleux-muffin-citron",
+          "price": 25,
+          "description": "Muffin Citron.",
+          "name": "Muffin Citron",
+          "image": "./Images/visuels-valides/gourmandise-moelleux-muffin-citron.webp",
+          "barcode": "F02S05CG02CSGS0200GP490681"
+        },
+        {
+          "id": "gourmandise-moelleux-muffin-vanille",
+          "price": 25,
+          "description": "Muffin Vanille.",
+          "name": "Muffin Vanille",
+          "image": "./Images/visuels-20261201/muffin-aux-pepites-de-chocolat-b39c2f.webp",
+          "barcode": "F02S05CG02CSGS0200GP410349"
+        },
+        {
+          "id": "gourmandise-moelleux-cookie-chocolat",
+          "price": 30,
+          "description": "Cookie Chocolat.",
+          "name": "Cookie Chocolat",
+          "image": "./Images/visuels-20261201/cookie-au-chocolat-aa2ab8.webp",
+          "barcode": "F02S05CG02CSGS0200GP440342"
+        },
+        {
+          "id": "gourmandise-moelleux-cookie-vanille",
+          "price": 30,
+          "description": "Cookie Vanille.",
+          "name": "Cookie Vanille",
+          "image": "./Images/visuels-20261201/cookie-vanille-0e4ecb.webp",
+          "barcode": "F02S05CG02CSGS0200GP410343"
+        },
+        {
+          "id": "gourmandise-moelleux-cookie-chocolat-amande",
+          "price": 30,
+          "description": "Cookie Chocolat Amande.",
+          "name": "Cookie Chocolat Amande",
+          "image": "./Images/visuels-valides/gourmandise-moelleux-cookie-chocolat-amande.webp",
+          "barcode": "F02S05CG02CSGS020000678"
+        },
+        {
+          "id": "gourmandise-moelleux-cookier-chocolat-dark-white",
+          "price": 30,
+          "description": "Cookier Chocolat Dark White.",
+          "name": "Cookier Chocolat Dark White",
+          "image": "./Images/visuels-valides/gourmandise-moelleux-cookier-chocolat-dark-white.webp",
+          "barcode": "F02S05CG02CSGS020000680"
+        },
+        {
+          "id": "gourmandise-moelleux-cookier-triple-chocolat",
+          "price": 30,
+          "description": "Cookier Triple Chocolat.",
+          "name": "Cookier Triple Chocolat",
+          "image": "./Images/visuels-valides/gourmandise-moelleux-cookier-triple-chocolat.webp",
+          "barcode": "F02S05CG02CSGS020000679"
+        },
+        {
+          "id": "gourmandise-moelleux-brownie",
+          "price": 35,
+          "description": "Une part de brownie au chocolat.",
+          "name": "Brownie",
+          "image": "./Images/visuels-20261201/brownie-6d5605.webp",
+          "barcode": "F02S05CG02CSGS020000341"
+        },
+        {
+          "id": "gourmandise-moelleux-fondant-chocolat",
+          "price": 35,
+          "description": "Fondant au chocolat.",
+          "name": "Fondant Chocolat",
+          "image": "./Images/visuels-20261201/fondant-au-chocolat-e0ec89.webp",
+          "barcode": "F02S05CG02CSGS0200GP440344"
+        },
+        {
+          "id": "gourmandise-moelleux-moelleux",
+          "price": 35,
+          "description": "Une part de moelleux au chocolat.",
+          "name": "Moelleux",
+          "image": "./Images/visuels-valides/gourmandise-moelleux-moelleux.webp",
+          "barcode": "F02S05CG02CSGS020000682"
+        }
+      ],
+      "name": "Moelleux",
+      "sectionId": "gourmandise"
+    },
+    {
+      "id": "gourmandise-tarte",
+      "items": [
+        {
+          "id": "gourmandise-tarte-tarte-amandes",
+          "price": 35,
+          "description": "Tarte amandine.",
+          "name": "Tarte amandes",
+          "image": "./Images/visuels-20261201/tarte-amandine-f02462.webp",
+          "barcode": "F02S0500CSPI0300GP630323"
+        },
+        {
+          "id": "gourmandise-tarte-tarte-citron-meringuee",
+          "price": 35,
+          "description": "Tarte au citron.",
+          "name": "Tarte Citron Meringuee",
+          "image": "./Images/visuels-valides/gourmandise-tarte-tarte-citron-meringuee.webp",
+          "barcode": "F02S0500CSPI0300GP680327"
+        },
+        {
+          "id": "gourmandise-tarte-tarte-kunafah",
+          "price": 35,
+          "description": "Tarte kunafa à la pistache.",
+          "name": "Tarte Kunafah",
+          "image": "./Images/visuels-20261201/tarte-kunafa-pistache-1424ea.webp",
+          "barcode": "F02S0500CSPI0300GP700329"
+        }
+      ],
+      "name": "Tarte",
+      "sectionId": "gourmandise"
+    },
+    {
+      "id": "gourmandise-patisseries",
+      "items": [
+        {
+          "id": "gourmandise-patisseries-brazilia",
+          "price": 35,
+          "description": "Biscuit amande garni d’une crème au café.",
+          "name": "Brazilia",
+          "image": "./Images/visuels-20261201/brazilia-e1c4f1.webp",
+          "barcode": ""
+        },
+        {
+          "id": "gourmandise-patisseries-cheesecake-citron",
+          "price": 45,
+          "description": "Biscuit crumble recouvert d’une crème au fromage blanc, déclinaison citron.",
+          "name": "Cheesecake Citron",
+          "image": "./Images/visuels-20261201/cheesecake-citron-6f768d.webp",
+          "barcode": ""
+        },
+        {
+          "id": "gourmandise-patisseries-cheesecake-fruits-rouges",
+          "price": 45,
+          "description": "Biscuit crumble recouvert d’une crème au fromage blanc, déclinaison fruits rouges.",
+          "name": "Cheesecake Fruits rouges",
+          "image": "./Images/visuels-20261201/cheesecake-fruits-rouges-1ba0cc.webp",
+          "barcode": ""
+        },
+        {
+          "id": "gourmandise-patisseries-opera",
+          "price": 35,
+          "description": "Biscuit amande garni d’une ganache au chocolat et au café.",
+          "name": "Opera",
+          "image": "./Images/visuels-20261201/opera-66532d.webp",
+          "barcode": ""
+        },
+        {
+          "id": "gourmandise-patisseries-foret-noire",
+          "price": 35,
+          "description": "Génoise au chocolat garnie d’une crème montée à la vanille.",
+          "name": "Foret noire",
+          "image": "./Images/visuels-20261201/foret-noire-c5a29e.webp",
+          "barcode": ""
+        },
+        {
+          "id": "gourmandise-patisseries-casino-de-venize",
+          "price": 35,
+          "description": "Biscuit amande garni d’une crème noisette et caramel.",
+          "name": "Casino de Venize",
+          "image": "./Images/visuels-20261201/casino-de-venise-8bcca8.webp",
+          "barcode": ""
+        },
+        {
+          "id": "gourmandise-patisseries-merveilleux-praline",
+          "price": 35,
+          "description": "Merveilleux au praliné.",
+          "name": "Merveilleux Praliné",
+          "image": "./Images/visuels-20261201/merveilleux-au-praline-ac8bff.webp",
+          "barcode": ""
+        },
+        {
+          "id": "gourmandise-patisseries-roule-au-chocolat",
+          "price": 35,
+          "description": "Biscuit au chocolat avec une crème au beurre au chocolat noir.",
+          "name": "Roule au chocolat",
+          "image": "./Images/visuels-valides/gourmandise-patisseries-roule-au-chocolat.webp",
+          "barcode": ""
+        },
+        {
+          "id": "gourmandise-patisseries-fingers-chocolat",
+          "price": 35,
+          "description": "Biscuit au chocolat, mousse au chocolat, glaçage au chocolat et éclats de noisettes.",
+          "name": "Fingers Chocolat",
+          "image": "./Images/visuels-20261201/finger-au-chocolat-3569e6.webp",
+          "barcode": ""
+        },
+        {
+          "id": "gourmandise-patisseries-royal-chocolat",
+          "price": 35,
+          "description": "Biscuit au chocolat garni d’une ganache chocolatée et recouvert d’un glaçage au chocolat.",
+          "name": "Royal chocolat",
+          "image": "./Images/visuels-valides/gourmandise-patisseries-royal-chocolat.webp",
+          "barcode": ""
+        },
+        {
+          "id": "gourmandise-patisseries-charlotte-fruits-rouges",
+          "price": 45,
+          "description": "Biscuit à la cuillère recouvert d’une crème mousseline à la vanille et d’un coulis de fruits rouges.",
+          "name": "Charlotte fruits rouges",
+          "image": "./Images/visuels-20261201/charlotte-aux-fruits-rouges-e3309b.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "Pâtisseries",
+      "sectionId": "gourmandise"
+    },
+    {
+      "id": "boissons-chaudes-cafe",
+      "items": [
+        {
+          "id": "boissons-chaudes-cafe-cafe-americain",
+          "price": 29,
+          "description": "Café allongé.",
+          "name": "Cafe americain",
+          "image": "./Images/visuels-20261201/allonge-4786c3.webp",
+          "barcode": "F01S01CB01CSB010000001"
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-espresso",
+          "price": 25,
+          "description": "Espresso.",
+          "name": "Cafe Espresso",
+          "image": "./Images/visuels-20261201/espresso-07df87.webp",
+          "barcode": "F01S01CB01CSB010000006"
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-cortado",
+          "price": 28,
+          "description": "Cortado.",
+          "name": "Cafe Cortado",
+          "image": "./Images/visuels-20261201/cortado-881281.webp",
+          "barcode": "F01S01CB01CSB010000706"
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-ness-ness",
+          "price": 28,
+          "description": "Ness Ness.",
+          "name": "Cafe Ness Ness",
+          "image": "./Images/visuels-20261201/ness-ness-58eab9.webp",
+          "barcode": "F01S01CB01CSB010000707"
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-cappuccino-italien",
+          "price": 30,
+          "description": "Cappuccino.",
+          "name": "Cafe Cappuccino Italien",
+          "image": "./Images/visuels-20261201/cappuccino-93d1c9.webp",
+          "barcode": "F01S01CB01CSB010000004"
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-creme",
+          "price": 30,
+          "description": "Café crème.",
+          "name": "Cafe creme",
+          "image": "./Images/visuels-20261201/cafe-creme-233c7d.webp",
+          "barcode": "F01S01CB01CSB010000003"
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-moka",
+          "price": 35,
+          "description": "Café moka.",
+          "name": "Cafe Moka",
+          "image": "./Images/visuels-20261201/cafe-moka-2672f5.webp",
+          "barcode": "F01S01CB01CSB010000008"
+        },
+        {
+          "id": "boissons-chaudes-cafe-double-espresso",
+          "price": 40,
+          "description": "Double espresso.",
+          "name": "Double Espresso",
+          "image": "./Images/visuels-20261201/double-espresso-9f8452.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "Cafe",
+      "sectionId": "boissons-chaudes"
+    },
+    {
+      "id": "boissons-chaudes-lait",
+      "items": [
+        {
+          "id": "boissons-chaudes-lait-lait-chocolat-chaud",
+          "price": 35,
+          "description": "Chocolat chaud classique.",
+          "name": "Lait Chocolat chaud",
+          "image": "./Images/visuels-20261201/chocolat-chaud-d63ea6.webp",
+          "barcode": "F01S01CB01CSB020000009"
+        },
+        {
+          "id": "boissons-chaudes-lait-lait-chaud-froid",
+          "price": 25,
+          "description": "Lait servi chaud ou froid, au choix.",
+          "name": "Lait Chaud/Froid",
+          "image": "./Images/visuels-valides/boissons-chaudes-lait-lait-chaud-froid.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "Lait",
+      "sectionId": "boissons-chaudes"
+    },
+    {
+      "id": "boissons-chaudes-specialites",
+      "items": [
+        {
+          "id": "boissons-chaudes-specialites-cafe-aromatise",
+          "price": 30,
+          "description": "Café aromatisé à la vanille ou au caramel, au choix.",
+          "name": "Cafe Aromatise",
+          "image": "./Images/visuels-20261201/cafe-aromatise-713b55.webp",
+          "barcode": "F01S01CB02000000710"
+        },
+        {
+          "id": "boissons-chaudes-specialites-caramel-macchiato",
+          "price": 35,
+          "description": "Caramel macchiato.",
+          "name": "Caramel macchiato",
+          "image": "./Images/visuels-20261201/caramel-macchiato-4ea491.webp",
+          "barcode": "F01S01CB02000000713"
+        },
+        {
+          "id": "boissons-chaudes-specialites-flat-white",
+          "price": 35,
+          "description": "Flat white.",
+          "name": "Flat white",
+          "image": "./Images/visuels-20261201/flat-white-85cc36.webp",
+          "barcode": "F01S01CB02000000711"
+        },
+        {
+          "id": "boissons-chaudes-specialites-spanish-latte",
+          "price": 35,
+          "description": "Spanish latte.",
+          "name": "Spanish latte",
+          "image": "./Images/visuels-20261201/spanish-latte-305ef9.webp",
+          "barcode": "F01S01CB02000000712"
+        },
+        {
+          "id": "boissons-chaudes-specialites-affogato",
+          "price": 40,
+          "description": "Un espresso et une boule de glace au choix.",
+          "name": "Affogato",
+          "image": "./Images/visuels-valides/boissons-chaudes-specialites-affogato.webp",
+          "barcode": "F01S01CB02000000714"
+        },
+        {
+          "id": "boissons-chaudes-specialites-chocolat-chaud-venezia",
+          "price": 60,
+          "description": "Chocolat chaud servi avec une boule de glace et de la crème chantilly.",
+          "name": "Chocolat chaud venezia",
+          "image": "./Images/visuels-20261201/chocolat-chaud-d63ea6.webp",
+          "barcode": "F01S01CB02000000715"
+        }
+      ],
+      "name": "Spécialités",
+      "sectionId": "boissons-chaudes"
+    },
+    {
+      "id": "boissons-chaudes-the",
+      "items": [
+        {
+          "id": "boissons-chaudes-the-the-a-la-menthe",
+          "price": 25,
+          "description": "Thé à la menthe.",
+          "name": "The a la menthe",
+          "image": "./Images/visuels-20261201/the-a-la-menthe-9e3fb6.webp",
+          "barcode": "F01S01CB01CSB030000708"
+        },
+        {
+          "id": "boissons-chaudes-the-the-infusion",
+          "price": 30,
+          "description": "Infusion au choix.",
+          "name": "The Infusion",
+          "image": "./Images/visuels-20261201/infusion-au-choix-f19b0a.webp",
+          "barcode": "F01S01CB01CSB030000709"
+        },
+        {
+          "id": "boissons-chaudes-the-verveine",
+          "price": 25,
+          "description": "Infusion de verveine.",
+          "name": "Verveine",
+          "image": "./Images/visuels-20261201/verveine-7e2637.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "The",
+      "sectionId": "boissons-chaudes"
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace",
+      "items": [
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-americano",
+          "price": 39,
+          "description": "Iced americano.",
+          "name": "Iced americano",
+          "image": "./Images/visuels-20261201/iced-americano-687d13.webp",
+          "barcode": "F01S02CB03000000716"
+        },
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-latte",
+          "price": 39,
+          "description": "Iced latte.",
+          "name": "Iced latte",
+          "image": "./Images/visuels-20261201/iced-latte-e73af6.webp",
+          "barcode": "F01S02CB03000000717"
+        },
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-caramel-macchiato",
+          "price": 39,
+          "description": "Iced Caramel macchiato.",
+          "name": "Iced Caramel macchiato",
+          "image": "./Images/visuels-20261201/iced-caramel-macchiato-aed2e2.webp",
+          "barcode": "F01S02CB03000000719"
+        },
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-spanish-latte",
+          "price": 39,
+          "description": "Iced Spanish latte.",
+          "name": "Iced Spanish latte",
+          "image": "./Images/visuels-20261201/iced-spanish-latte-3ad31a.webp",
+          "barcode": "F01S02CB03000000718"
+        },
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-nutella-latte",
+          "price": 49,
+          "description": "Iced Nutella latte.",
+          "name": "Iced Nutella latte",
+          "image": "./Images/visuels-20261201/iced-latte-nutella-033586.webp",
+          "barcode": "F01S02CB03000000720"
+        },
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-pistachio-latte",
+          "price": 49,
+          "description": "Iced pistachio latte.",
+          "name": "Iced pistachio latte",
+          "image": "./Images/visuels-20261201/iced-latte-pistachio-19c08c.webp",
+          "barcode": "F01S02CB03000000721"
+        }
+      ],
+      "name": "Café Glacé",
+      "sectionId": "boissons-fraiches"
+    },
+    {
+      "id": "boissons-fraiches-cocktail",
+      "items": [
+        {
+          "id": "boissons-fraiches-cocktail-cocktail-lenergetique",
+          "price": 69,
+          "description": "Lait, avocat, banane, dattes, fruits secs et miel.",
+          "name": "Cocktail LEnergetique",
+          "image": "./Images/visuels-20261201/jus-energetique-585aea.webp",
+          "barcode": "F01S02CB05000000025"
+        },
+        {
+          "id": "boissons-fraiches-cocktail-virgin-mojito-fruit-de-la-passion",
+          "price": 70,
+          "description": "Citron vert, menthe fraîche, sucre de canne, soda et coulis de fruit de la passion.",
+          "name": "Virgin mojito Fruit de la passion",
+          "image": "./Images/visuels-20261201/virgin-mojito-passion-db537f.webp",
+          "barcode": "F01S02CB05000000726"
+        },
+        {
+          "id": "boissons-fraiches-cocktail-virgin-mojito-nature",
+          "price": 60,
+          "description": "Citron vert, menthe fraîche, sucre de canne et soda.",
+          "name": "Virgin mojito Nature",
+          "image": "./Images/visuels-20261201/virgin-mojito-classic-5e1a8b.webp",
+          "barcode": "F01S02CB050000GP640727"
+        },
+        {
+          "id": "boissons-fraiches-cocktail-cocktail-pina-colada",
+          "price": 70,
+          "description": "Jus d’ananas, ananas frais et lait de coco.",
+          "name": "Cocktail Pina Colada",
+          "image": "./Images/visuels-20261201/pina-colada-d93df6.webp",
+          "barcode": "F01S02CB05000000028"
+        },
+        {
+          "id": "boissons-fraiches-cocktail-dolce-vita",
+          "price": 70,
+          "description": "Jus d’orange, fraise, mangue et framboise.",
+          "name": "Dolce vita",
+          "image": "./Images/visuels-20261201/dolce-vita-575c2a.webp",
+          "barcode": "F01S02CB05000000724"
+        },
+        {
+          "id": "boissons-fraiches-cocktail-sunrise-tropical",
+          "price": 70,
+          "description": "Jus d’orange, jus d’ananas et sirop de grenadine.",
+          "name": "Sunrise tropical",
+          "image": "./Images/visuels-20261201/sunrise-tropical-e10bc6.webp",
+          "barcode": "F01S02CB05000000725"
+        },
+        {
+          "id": "boissons-fraiches-cocktail-cocktail-hawaii",
+          "price": 70,
+          "description": "Ananas, mangue, banane et jus d’orange.",
+          "name": "Cocktail Hawaii",
+          "image": "./Images/visuels-20261201/hawaii-c30d14.webp",
+          "barcode": ""
+        }
+      ],
+      "name": "Cocktail",
+      "sectionId": "boissons-fraiches"
+    },
+    {
+      "id": "boissons-fraiches-eau",
+      "items": [
+        {
+          "id": "boissons-fraiches-eau-eau-gazeuse-50cl",
+          "price": 18,
+          "description": "Eau minérale gazeuse Oulmès 50 cl.",
+          "name": "Eau Gazeuse 50cl",
+          "image": "./Images/visuels-valides/boissons-fraiches-eau-eau-gazeuse-50cl.webp",
+          "barcode": "F01S02CB08CSB0600T0500035"
+        },
+        {
+          "id": "boissons-fraiches-eau-eau-plate-50cl",
+          "price": 18,
+          "description": "Eau minérale plate Sidi Ali 50 cl.",
+          "name": "Eau Plate 50cl",
+          "image": "./Images/visuels-valides/boissons-fraiches-eau-eau-plate-50cl.webp",
+          "barcode": "F01S02CB08CSB0600T0500039"
+        }
+      ],
+      "name": "Eau",
+      "sectionId": "boissons-fraiches"
+    },
+    {
+      "id": "boissons-fraiches-jus-frais",
+      "items": [
+        {
+          "id": "boissons-fraiches-jus-frais-jus-citron",
+          "price": 35,
+          "description": "Jus de citron.",
+          "name": "Jus Citron",
+          "image": "./Images/visuels-20261201/jus-citron-cb1945.webp",
+          "barcode": "F01S0200CSB04GG0200070"
+        },
+        {
+          "id": "boissons-fraiches-jus-frais-jus-orange-presse",
+          "price": 35,
+          "description": "Jus d’orange pressé.",
+          "name": "Jus Orange Presse",
+          "image": "./Images/visuels-20261201/jus-orange-cd656b.webp",
+          "barcode": "F01S0200CSB04GG0200076"
+        },
+        {
+          "id": "boissons-fraiches-jus-frais-detox",
+          "price": 49,
+          "description": "Pomme verte, concombre et menthe.",
+          "name": "Detox",
+          "image": "./Images/visuels-20261201/jus-detox-232619.webp",
+          "barcode": "F01S0200CSB04GG0100722"
+        },
+        {
+          "id": "boissons-fraiches-jus-frais-detox-tonic",
+          "price": 49,
+          "description": "Citron, menthe et gingembre.",
+          "name": "Detox Tonic",
+          "image": "./Images/visuels-20261201/jus-tonic-0e1d64.webp",
+          "barcode": "F01S0200CSB04GG0100064"
+        },
+        {
+          "id": "boissons-fraiches-jus-frais-jus-de-fruits",
+          "price": 55,
+          "description": "Un fruit de saison au choix : fraise, pomme, banane ou mangue.",
+          "name": "Jus de fruits",
+          "image": "./Images/visuels-valides/boissons-fraiches-jus-frais-jus-de-fruits.webp",
+          "barcode": "F01S0200CSB04GG0200073"
+        },
+        {
+          "id": "boissons-fraiches-jus-frais-smoothie",
+          "price": 69,
+          "description": "Banane, fruits rouges et jus d’orange.",
+          "name": "Smoothie",
+          "image": "./Images/visuels-20261201/smoothie-eefc46.webp",
+          "barcode": "F01S0200CSB040000723"
+        }
+      ],
+      "name": "Jus frais",
+      "sectionId": "boissons-fraiches"
+    },
+    {
+      "id": "boissons-fraiches-milkshake",
+      "items": [
+        {
+          "id": "boissons-fraiches-milkshake-milkshake",
+          "price": 60,
+          "description": "2 boules de glace au choix mixées au lait, servies avec chantilly.",
+          "name": "Milkshake",
+          "image": "./Images/visuels-20261201/milkshake-classique-b10d5d.webp",
+          "barcode": "F01S0200000000079"
+        },
+        {
+          "id": "boissons-fraiches-milkshake-oreo-shake",
+          "price": 65,
+          "description": "2 boules de crèmes glacées cookies et vanille mixées avec des biscuits Oreo, servies avec chantilly.",
+          "name": "Oreo Shake",
+          "image": "./Images/visuels-valides/boissons-fraiches-milkshake-oreo-shake.webp",
+          "barcode": "F01S0200000000081"
+        },
+        {
+          "id": "boissons-fraiches-milkshake-milkshake-espresso-shake",
+          "price": 65,
+          "description": "2 boules de glace au choix avec espresso, mixées au lait et servies avec chantilly.",
+          "name": "Milkshake Espresso shake",
+          "image": "./Images/visuels-20261201/espresso-shake-974f86.webp",
+          "barcode": "F01S0200000000728"
+        },
+        {
+          "id": "boissons-fraiches-milkshake-milkshake-pistache-milano",
+          "price": 65,
+          "description": "2 boules de glace à la pistache et crème de pistache mixées au lait, servies avec chantilly.",
+          "name": "Milkshake Pistache milano",
+          "image": "./Images/visuels-20261201/milkshake-pistachio-888b40.webp",
+          "barcode": "F01S0200000000729"
+        }
+      ],
+      "name": "Milkshake",
+      "sectionId": "boissons-fraiches"
+    },
+    {
+      "id": "boissons-fraiches-soda",
+      "items": [
+        {
+          "id": "boissons-fraiches-soda-coca-cola",
+          "price": 25,
+          "description": "Coca cola en canette.",
+          "name": "Coca cola",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-coca-cola.webp",
+          "barcode": "F01S02CB08000000041"
+        },
+        {
+          "id": "boissons-fraiches-soda-coca-cola-light",
+          "price": 25,
+          "description": "Coca cola Light en canette.",
+          "name": "Coca cola Light",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-coca-cola-light.webp",
+          "barcode": "F01S02CB08000000042"
+        },
+        {
+          "id": "boissons-fraiches-soda-coca-cola-zero",
+          "price": 25,
+          "description": "Coca cola zero en canette.",
+          "name": "Coca cola zero",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-coca-cola-zero.webp",
+          "barcode": "F01S02CB08000000043"
+        },
+        {
+          "id": "boissons-fraiches-soda-fanta-citron",
+          "price": 25,
+          "description": "Fanta Citron en canette.",
+          "name": "Fanta Citron",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-fanta-citron.webp",
+          "barcode": "F01S02CB08000000044"
+        },
+        {
+          "id": "boissons-fraiches-soda-fanta-orange",
+          "price": 25,
+          "description": "Fanta Orange en canette.",
+          "name": "Fanta Orange",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-fanta-orange.webp",
+          "barcode": "F01S02CB08000000045"
+        },
+        {
+          "id": "boissons-fraiches-soda-huwai",
+          "price": 25,
+          "description": "Hawaï Tropical en canette.",
+          "name": "Huwai",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-huwai.webp",
+          "barcode": "F01S02CB08000000046"
+        },
+        {
+          "id": "boissons-fraiches-soda-ice-tea",
+          "price": 25,
+          "description": "Lipton Ice Tea pêche en canette.",
+          "name": "Ice Tea",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-ice-tea.webp",
+          "barcode": "F01S02CB08000000047"
+        },
+        {
+          "id": "boissons-fraiches-soda-orangina",
+          "price": 25,
+          "description": "Orangina en canette.",
+          "name": "Orangina",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-orangina.webp",
+          "barcode": "F01S02CB08000000049"
+        },
+        {
+          "id": "boissons-fraiches-soda-poms",
+          "price": 25,
+          "description": "Poms en canette.",
+          "name": "Poms",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-poms.webp",
+          "barcode": "F01S02CB08000000050"
+        },
+        {
+          "id": "boissons-fraiches-soda-schweppes-citron",
+          "price": 25,
+          "description": "Schweppes Citron en canette.",
+          "name": "Schweppes Citron",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-schweppes-citron.webp",
+          "barcode": "F01S02CB08000000052"
+        },
+        {
+          "id": "boissons-fraiches-soda-schweppes-tonic",
+          "price": 25,
+          "description": "Schweppes Tonic en canette.",
+          "name": "Schweppes Tonic",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-schweppes-tonic.webp",
+          "barcode": "F01S02CB08000000053"
+        },
+        {
+          "id": "boissons-fraiches-soda-sprite",
+          "price": 25,
+          "description": "Sprite en canette.",
+          "name": "Sprite",
+          "image": "./Images/visuels-valides/boissons-fraiches-soda-sprite.webp",
+          "barcode": "F01S02CB08000000054"
+        }
+      ],
+      "name": "Soda",
+      "sectionId": "boissons-fraiches"
+    },
+    {
+      "id": "formules-offre-gourmande",
+      "items": [
+        {
+          "id": "formules-offre-gourmande-pause-gourmande",
+          "price": 55,
+          "description": "Une pâtisserie et une boisson chaude au choix.",
+          "name": "Pause gourmande",
+          "image": "./Images/visuels-valides/formules-offre-gourmande-pause-gourmande.webp",
+          "barcode": "F03F01OG01000000588"
+        }
+      ],
+      "name": "Offre Gourmande",
+      "sectionId": "formules"
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish",
+      "items": [
+        {
+          "id": "accompagnements-and-supplements-supplements-in-dish-amande",
+          "price": 10,
+          "description": "Amandes en supplément.",
+          "name": "Amande",
+          "image": "./Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-amande.webp",
+          "barcode": "F0200AS02000000739"
+        },
+        {
+          "id": "accompagnements-and-supplements-supplements-in-dish-creme-chantilly",
+          "price": 10,
+          "description": "Supplément de crème chantilly.",
+          "name": "Creme Chantilly",
+          "image": "./Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-creme-chantilly.webp",
+          "barcode": "F0200AS02000000592"
+        },
+        {
+          "id": "accompagnements-and-supplements-supplements-in-dish-noisette",
+          "price": 10,
+          "description": "Noisettes en supplément.",
+          "name": "Noisette",
+          "image": "./Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-noisette.webp",
+          "barcode": "F0200AS02000000593"
+        },
+        {
+          "id": "accompagnements-and-supplements-supplements-in-dish-noix",
+          "price": 10,
+          "description": "Supplément de noix.",
+          "name": "Noix",
+          "image": "./Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-noix.webp",
+          "barcode": "F0200AS02000000740"
+        }
+      ],
+      "name": "Supplements (In Dish)",
+      "sectionId": "accompagnements-and-supplements"
+    }
+  ],
+  "verification": {
+    "count": 175,
+    "priceSumMAD": 8472,
+    "idFNV1a": "a8f3cc7b",
+    "descriptionFNV1a": "960227b7",
+    "nameFNV1a": "806b9e46",
+    "imagePathFNV1a": "dd5d8cfe"
+  },
+  "imageRoot": "/Menu-Maarif/",
+  "sections": [
+    {
+      "id": "petit-dejeuner",
+      "name": "Petit Déjeuner",
+      "subtitle": "Formules généreuses, brunchs et assiettes du matin"
+    },
+    {
+      "id": "menu-midi",
+      "name": "Menu midi",
+      "subtitle": "Burgers, pizzas, pastas et plats du jour"
+    },
+    {
+      "id": "snacking",
+      "name": "Snacking",
+      "subtitle": "Crêpes salées et sucrées à partager sans modération"
+    },
+    {
+      "id": "glaces",
+      "name": "Glaces",
+      "subtitle": "Coupes signature, boules et parfums iconiques"
+    },
+    {
+      "id": "gourmandise",
+      "name": "Gourmandise",
+      "subtitle": "Desserts, moelleux et douceurs maison"
+    },
+    {
+      "id": "boissons-chaudes",
+      "name": "Boissons Chaudes",
+      "subtitle": "Cafés, thés et spécialités chaudes"
+    },
+    {
+      "id": "boissons-fraiches",
+      "name": "Boissons Fraîches",
+      "subtitle": "Jus, cocktails, milkshakes et boissons glacées"
+    },
+    {
+      "id": "formules",
+      "name": "Formules",
+      "subtitle": "Combos pensés pour le déjeuner"
+    },
+    {
+      "id": "accompagnements-and-supplements",
+      "name": "Accompagnements & Suppléments",
+      "subtitle": "Les petits plus qui finalisent la commande"
+    }
+  ]
+}

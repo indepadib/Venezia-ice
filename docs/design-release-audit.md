@@ -1,0 +1,61 @@
+# Venezia — audit de version et critères de recette
+
+## Règle de livraison
+Chaque version doit avoir un audit daté, des écarts identifiés et une liste de corrections vérifiables. Ne pas confondre revue du code, build Netlify, tests navigateur et validation visuelle humaine. Aucun passage en production sans validation des contrôles métier, rendu réel mobile, sécurité du périmètre publié et conservation des QR historiques.
+
+## V6 Maison — 2 décembre 2026
+### Constats sur la V5.2 (revue du code et retour utilisateur)
+- Identité : surfaces ivoire et blanc répétitives, contraste de sections trop faible. Retour utilisateur explicite : trop blanc, manque de matière.
+- Parcours : consultation uniquement, photo/nom/prix, fiche au clic ; conserver cette simplicité. Pas de panier, quantité ou commande.
+- Photographies : garder les pixels des photos et la charte du logo ; ne pas colorer artificiellement les visuels.
+- Mobile : compacité du hero déjà améliorée ; validation sur appareil réel encore requise.
+- Qualité : build prêt en recette pour cf51f06 ; pas de résultat de recette navigateur confirmé au moment de l'audit.
+- Exploitation : administration et séparation des données internes restent des conditions distinctes avant publication réseau.
+
+### Corrections V6
+- Fond crème/rose avec motif géométrique léger SVG embarqué (sans requête supplémentaire pour le motif).
+- Hero et en-têtes d'univers bordeaux, texture décorative, textes crème ; variation des surfaces et rythme visuel.
+- Cartes et galerie rosées/crème, zone photo blanche volontairement conservée pour fidélité des visuels.
+- Glassmorphism limité au header, navigation et légendes, avec fallback opaque et préférence reduced-transparency.
+- Styles V6 isolés dans maison.css ; aucune mutation de prix, descriptions, photos ou fichiers catalogue.
+- Tests navigateur complétés : présence du style V6, couleur du fond/hero, détails uniquement au clic et absence de commande.
+
+### Grille obligatoire pour chaque itération
+| Critère | Preuve requise |
+|---|---|
+| Direction artistique / cohérence | Captures 390 et 1440 px, revue humaine |
+| Lisibilité | Contraste texte ≥ 4.5:1 pour texte normal ; tailles tactiles ≥ 44 px lorsque possible |
+| Ergonomie | Recherche, catégories, ouverture/fermeture des fiches ; absence de commandes |
+| Responsive | Chromium 320/390/768/1440 px sans débordement horizontal ; compléter avec Safari mobile réel |
+| Données | Contrôle projection, liens, Maârif 175 produits et empreintes photos |
+| Performance | Budget CSS, pas de nouvelle dépendance d'exécution, lazy-loading ; mesurer le réseau sur appareil |
+| Publication | SHA du déploiement exact, statut ready, tests verts, contrôle visuel ; production historique préservée tant que non validée |
+
+### Statut
+Revue statique réalisée. Recette navigateur, captures et mesure de performance restent à exécuter/consulter. Le succès du build ne vaut pas validation artistique.
+
+### Audit statique V6 — correction immédiate
+- Contraste estimé (couleurs CSS unies, hors composition réelle): texte crème/bordeaux 10.31:1; nom produit/crème 13.42:1; prix/rose 8.72:1; texte secondaire/rose 5.27:1. Point faible détecté: rose du titre sur extrémité claire du gradient 3.74:1 (suffisant pour grand texte mais perfectible). Extrémité assombrie; nouveau rapport 5.18:1. Contraste effectif à contrôler sur capture, notamment sur textures et verre dépoli.
+- Fichier maison.css autonome, sans nouveau paquet d'exécution; motif intégré. Contrôles CSS et menu en lecture seule effectués statiquement.
+
+## V6.1 — accueil de marque et pilotage réseau
+- Retour utilisateur: direction V6 appréciée, produit dans le hero injustifié. Suppression complète du visuel produit et du choix automatique. Accueil textuel avec motif architectural SVG décoratif et un seul accès à la carte; pas de requête image pour le hero.
+- Audit des données: 278 références dont 17 internes, 261 publiques. Maârif: 175 visibles, 175 photos approuvées et 175 compositions renseignées. 11 autres établissements: 261 visibles chacun, 175 photos et compositions, 86 références à enrichir. Aucun tarif public manquant constaté dans le référentiel actuel; présence d'une composition ≠ validation des allergènes.
+- Management Center: couverture documentaire par établissement, liens vers les références à compléter, filtres photo/contenu. Fonctionnalités limitées à la lecture de la qualité et à la navigation; édition des contenus produits non encore implémentée.
+- Tests adaptés au hero sans produit. Validation du rendu navigateur, login Identity, sauvegarde authentifiée et séparation des fichiers internes encore nécessaires. Ne pas confondre couverture documentaire et autorisation de publication.
+
+## V6.2 — Management Center, édition de contenu
+- Fiches réseau éditables: nom, description, composition, ingrédients mentionnés, allergènes et source. Prévisualisation locale, annulation, export/import de brouillon, revue des changements et sauvegarde serveur versionnée.
+- Validation serveur: champs autorisés uniquement, longueur et types, références internes interdites, doublons et no-op rejetés, source technique requise. Projection et référentiel sauvegardés dans le même commit de brouillon. Aucune écriture directe en production.
+- Photos existantes préservées; upload et remplacement non implémentés. Ne pas inventer des recettes ni des allergènes.
+- Tests unitaires ajoutés; exécution et authentification réelle à confirmer. CI étendue aux PR vers les branches venezia. Aucun changement des données existantes ou du hero.
+
+### Audit V6.2 — corrections
+- Les données incomplètes contiennent un objet tech vide, pas nécessairement absent : test adapté aux données réelles. Les modifications de fiche sont désormais incluses dans le filtre Modifiés et l'indicateur de ligne. Les données initiales n'ont pas été changées.
+- Vérification Netlify : les clés VENEZIA_RELEASE_GITHUB_TOKEN et VENEZIA_RELEASE_BASE_BRANCH ne sont pas présentes. L'accès et la publication authentifiés ne sont donc pas validés.
+
+## V7 — production de test demandée par le responsable
+- Les liens Identity reçus à la racine sont redirigés vers /admin/login.html avec le fragment préservé. Activation/invitation traitée par le widget Netlify seulement lorsqu'un jeton est présent; connexion habituelle par la fonction serveur.
+- Sans jeton GitHub, GET authentifié renvoie le catalogue embarqué dans la fonction; modifications de brouillon et export disponibles, publication serveur désactivée. Aucun contournement de la vérification du rôle.
+- Build Netlify vers dist: exclusion des sources internes, scripts, documentation et fichiers data sauf projection client. Le dépôt Git historique reste public; cette mesure ne change pas sa visibilité ni ne supprime les anciennes versions publiques.
+- Mise en production de test explicitement demandée; vérifier le déploiement, les QR, l'activation réelle et les fonctions avant toute exploitation.

@@ -1,25 +1,18 @@
-# Venezia-ice
+# Venezia Ice — Menu Platform
 
-Venezia Menu Platform V3
+Site public et menus digitaux par établissement. Le chemin de chaque menu est un contrat de compatibilité avec les QR codes imprimés : ne pas renommer les dossiers sans redirection permanente et validation.
 
-Accès backoffice caché :
-- Cliquer 4 fois rapidement sur le logo Venezia
-OU
-- Cliquer 4 fois sur "v.3" en footer
-OU
-- Raccourci clavier : Ctrl + Alt + M
+## Sécurité
 
-Code initial :
-VNZ2026!
+Le back-office historique repose sur une protection côté navigateur et un stockage local. Il ne constitue pas une authentification serveur, et ses modifications ne sont pas partagées entre appareils. Ne pas y saisir de données confidentielles ni considérer un code local comme un secret. Les codes historiques exposés doivent être révoqués; les retirer de ce README ne les supprime pas de l'historique Git ni des fichiers clients.
 
-Important :
-- Dans cette version 100% statique, le code protège l'accès pour un usage normal, mais n'est pas une sécurité serveur absolue.
-- Tu peux changer le code directement dans le backoffice.
-- Pour une vraie sécurisation, branche le catalogue à Netlify Functions / Identity et remplace le stockage local.
+Les données commerciales doivent être isolées du site public et protégées par une autorisation serveur avant toute nouvelle publication. Aucun secret, export commercial ou fichier client ne doit être ajouté au dépôt public.
 
-Fichier principal :
-- index.html
+## Reprise et validation
 
-Fonctions d'exemple incluses :
-- netlify/functions/menu-get.js
-- netlify/functions/menu-save.js
+- `index.html` : accueil public.
+- `points-de-vente.html` : annuaire des menus.
+- Les dossiers de menus existants gardent leurs chemins.
+- Importer la nouvelle version Maârif sur une branche de travail, avec ses ressources et contrôles d'assortiment, sans écraser les autres établissements.
+- Vérifier les liens, les images, les tarifs, l'affichage mobile, le cache et les formulaires avant fusion.
+- Aucun déploiement de production avant validation.

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f4e5d6">
+<title>Venezia — La carte</title>
+<link rel="icon" href="/Menu-Maarif/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/shared/menu/menu.css">
+<link rel="stylesheet" href="/shared/menu/experience.css?v=6.1">
+<link rel="stylesheet" href="/shared/menu/maison.css?v=6.1">
+<script src="/shared/menu/menu.js?v=6.1" defer></script>
+</head>
+<body class="experience editorial-v5 maison-v6" data-network="true" data-catalog="/data/previews/network-menu.json">
+<a class="skip-link" href="#menu-start">Aller à la carte</a>
+<header class="masthead">
+ <div class="head-inner">
+  <a class="official-brand" href="#top" aria-label="Venezia, accueil de la carte" id="brand-home"><img src="/Menu-Maarif/brand/venezia-logo.svg" alt="Venezia — Café Glacier Restaurant" width="890" height="330"></a>
+  <div class="search-field"><label class="sr" for="search">Rechercher dans la carte</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" autocomplete="off" enterkeyhint="search" placeholder="Une envie particulière ?"><button id="clear-search" type="button" aria-label="Effacer la recherche" hidden>×</button></div>
+  <div class="head-actions"><div class="store-control"><label for="store-picker">Votre Venezia</label><select id="store-picker" aria-label="Établissement"></select></div><button id="wifi-button" type="button" hidden aria-label="Wi-Fi">Wi-Fi</button><button id="discover" type="button" class="desktop-action">Découvrir</button><button id="reset" type="button" class="sr">Accueil</button></div>
+ </div>
+</header>
+<main id="top">
+ <section class="experience-hero" aria-labelledby="hero-heading">
+  <div class="hero-copy">
+   <p class="hero-kicker">CAFÉ · GLACIER · RESTAURANT</p>
+   <span class="location" id="store-eyebrow">Maârif</span>
+   <h1 id="hero-heading">Bienvenue<br>chez <em>Venezia.</em></h1>
+   <p class="hero-intro">Installez-vous, prenez votre temps.<br>Le plaisir commence ici.</p>
+   <div class="hero-actions"><button class="solid" id="explore">Découvrir la carte <span aria-hidden="true">↓</span></button></div>
+  </div>
+  <div class="welcome-art" aria-hidden="true">
+   <svg viewBox="0 0 460 360" xmlns="http://www.w3.org/2000/svg" fill="none">
+    <g stroke="#e9bdcc" stroke-width="1.15">
+     <path d="M75 343V180a155 155 0 0 1 310 0v163" opacity=".72"/>
+     <path d="M91 343V180a139 139 0 0 1 278 0v163" opacity=".4"/>
+     <path d="M113 343V180a117 117 0 0 1 234 0v163" opacity=".6"/>
+     <path d="M137 343V180a93 93 0 0 1 186 0v163" opacity=".32"/>
+     <path d="M160 343V180a70 70 0 0 1 140 0v163" opacity=".5"/>
+     <path d="M50 343h360M48 316h364M230 25v-13M218 18h24" opacity=".55"/>
+     <circle cx="230" cy="180" r="46" opacity=".55"/>
+     <path d="M230 134c0 28 18 46 46 46-28 0-46 18-46 46 0-28-18-46-46-46 28 0 46-18 46-46Z" fill="#e9bdcc" fill-opacity=".19"/>
+     <path d="M43 118c0 16 10 26 26 26-16 0-26 10-26 26 0-16-10-26-26-26 16 0 26-10 26-26ZM417 72c0 13 8 21 21 21-13 0-21 8-21 21 0-13-8-21-21-21 13 0 21-8 21-21Z" fill="#e9bdcc" fill-opacity=".22"/>
+    </g>
+   </svg>
+   <span>Le goût des beaux moments</span>
+  </div>
+ </section>
+ <section id="universe-gallery" class="universe-gallery" aria-labelledby="gallery-title" hidden>
+  <div class="section-head"><div><p class="section-kicker">SELON VOTRE ENVIE</p><h2 id="gallery-title">Explorez nos univers</h2></div><span class="gallery-hint">Faire défiler <span aria-hidden="true">→</span></span></div>
+  <div id="gallery-items" class="gallery-items"></div>
+ </section>
+ <section id="feature-section" class="feature-section"><div class="section-head"><div><p class="section-kicker">L'INSPIRATION VENEZIA</p><h2>À découvrir</h2></div><span class="feature-note">Les coups de cœur</span></div><div id="featured" class="feature-grid"></div></section>
+ <div id="menu-start" class="menu-start" tabindex="-1"></div>
+ <div class="menu-heading"><div><p class="section-kicker">À TABLE</p><h2>La carte</h2></div><span>Prix en dirhams</span></div>
+ <div class="tools"><nav id="univers" aria-label="Univers de la carte"></nav><div id="subcategories" class="subcategories" aria-label="Catégories" hidden></div></div>
+ <div class="count-line"><p id="status" role="status" aria-live="polite">Chargement de la carte…</p><span id="store-label"></span></div><div id="menu"></div>
+ <button id="back-top" type="button" aria-label="Retour en haut" hidden>↑</button><noscript>JavaScript est nécessaire pour consulter la carte.</noscript>
+</main>
+<dialog id="product-dialog" aria-labelledby="detail-title"><button id="detail-close" type="button" aria-label="Fermer">×</button><div id="detail-content"></div></dialog>
+<dialog id="wifi" aria-labelledby="wifi-title"><button id="wifi-close" type="button" aria-label="Fermer">×</button><h2 id="wifi-title">Wi-Fi Maârif</h2><p>Scannez le QR code pour vous connecter.</p><img src="/Menu-Maarif/brand/wifi-qr.svg" alt="QR code Wi-Fi Maârif"></dialog>
+<footer><img src="/Menu-Maarif/brand/venezia-logo.svg" alt="Venezia" width="890" height="330"><p class="footer-signature">À chaque envie, son moment Venezia.</p><p>Projet réalisé par l’équipe IA H&S</p></footer>
+</body></html>
