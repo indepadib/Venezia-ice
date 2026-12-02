@@ -1,10 +1,11 @@
 import {getUser,login,logout,verifyRequestOrigin} from "@netlify/identity";
+import {isCatalogAdmin} from "../../server/catalog-auth.mjs";
 const reply=(data,status=200)=>Response.json(data,{status,headers:{"Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
 export default async function handler(req){
  try{
   if(req.method==="GET"){
    const user=await getUser();
-   return reply({authenticated:!!user,authorized:!!user?.roles?.includes("venezia-admin"),email:user?.email??null});
+   return reply({authenticated:!!user,authorized:isCatalogAdmin(user,Netlify.env.get("VENEZIA_ADMIN_EMAILS")),email:user?.email??null});
   }
   if(req.method!=="POST")return reply({error:"Méthode non autorisée"},405);
   try{verifyRequestOrigin(req)}catch{return reply({error:"Origine refusée"},403)}

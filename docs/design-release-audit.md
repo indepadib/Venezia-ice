@@ -59,3 +59,7 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 - Sans jeton GitHub, GET authentifié renvoie le catalogue embarqué dans la fonction; modifications de brouillon et export disponibles, publication serveur désactivée. Aucun contournement de la vérification du rôle.
 - Build Netlify vers dist: exclusion des sources internes, scripts, documentation et fichiers data sauf projection client. Le dépôt Git historique reste public; cette mesure ne change pas sa visibilité ni ne supprime les anciennes versions publiques.
 - Mise en production de test explicitement demandée; vérifier le déploiement, les QR, l'activation réelle et les fonctions avant toute exploitation.
+
+## V7.1 — autorisation administrateur
+- La connexion réussie suivie d'un refus ne permettait pas de distinguer session absente et rôle absent. Messages séparés.
+- Une seule politique serveur commune au contrôle de session et à l'API catalogue : rôle Identity venezia-admin ou adresse exacte présente dans VENEZIA_ADMIN_EMAILS (configuration Functions). Une session Identity authentifiée reste obligatoire, aucun accès anonyme ou par domaine générique. Tests de refus des utilisateurs non autorisés ajoutés.

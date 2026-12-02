@@ -3,6 +3,7 @@ import {randomUUID} from "node:crypto";
 import {prepareRelease} from "../../server/catalog-release.mjs";
 import bundledMaster from "../../data/catalogs/master.json" with {type:"json"};
 import bundledBooks from "../../data/catalogs/store-pricebooks.json" with {type:"json"};
+import {isCatalogAdmin} from "../../server/catalog-auth.mjs";
 const REPO="indepadib/Venezia-ice";
 const reply=(data,status=200)=>Response.json(data,{status,headers:{"Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
 async function github(token,path,method="GET",body){
@@ -17,7 +18,7 @@ export default async function handler(req){
   if(req.method==="POST"){try{verifyRequestOrigin(req)}catch{return reply({error:"Origine refusée"},403)}}
   const user=await getUser();
   if(!user)return reply({error:"Connexion requise"},401);
-  if(!user.roles?.includes("venezia-admin"))return reply({error:"Droits insuffisants"},403);
+  if(!isCatalogAdmin(user,Netlify.env.get("VENEZIA_ADMIN_EMAILS")))return reply({error:"Droits insuffisants"},403);
   const token=Netlify.env.get("VENEZIA_RELEASE_GITHUB_TOKEN"),base=Netlify.env.get("VENEZIA_RELEASE_BASE_BRANCH");
   if(!token||!base||base==="main"||base==="master"||!base.startsWith("venezia/")){
    if(req.method==="GET")return reply({version:null,master:bundledMaster,books:bundledBooks,publicationReady:false});
