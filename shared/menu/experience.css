@@ -174,3 +174,37 @@
 }
 @media(max-width:360px){.experience .products{grid-template-columns:1fr}.experience .hero-copy{padding:22px 16px 18px}.experience .hero-actions button{padding:10px 12px}}
 @media(prefers-reduced-motion:reduce){.experience *{transition:none!important;animation:none!important}}
+
+/* Final optical polish: layered glass, readable fallbacks and stable compact layouts. */
+.experience .hero-copy{margin:24px 0 24px 24px;padding:clamp(24px,3.4vw,54px);border:1px solid #ffffffb0;border-radius:26px;background:linear-gradient(145deg,#fffaf6a6,#fffaf62e);box-shadow:inset 0 1px 0 #ffffffcf,0 12px 38px #68214509}
+.experience .hero-copy h1{max-width:11ch}
+.experience .hero-text-only .hero-copy{margin:24px;max-width:860px}
+.experience .hero-text-only .hero-copy h1{max-width:15ch}
+.experience .hero-photo span{background:#fffaf6e8}
+.experience .product{position:relative}
+.experience .product .content{min-width:0}
+.experience .product .view-product:focus-visible,.experience .feature-card:focus-visible{outline:3px solid #9a567a;outline-offset:3px}
+.experience .compact-menu .product{box-shadow:none}
+.experience.compact-menu .products{grid-template-columns:repeat(2,minmax(0,1fr))}
+.experience.compact-menu .product{flex-direction:row}
+.experience.compact-menu .product img{flex:none;align-self:stretch;height:auto;aspect-ratio:auto}
+.experience #product-dialog{overscroll-behavior:contain}
+@supports ((backdrop-filter:blur(12px)) or (-webkit-backdrop-filter:blur(12px))){
+ .experience .hero-copy{background:linear-gradient(145deg,#fffaf68c,#fffaf633);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+ .experience .tools{background:#fffaf6dc;backdrop-filter:blur(20px) saturate(145%);-webkit-backdrop-filter:blur(20px) saturate(145%)}
+ .experience .hero-photo span{background:#fffaf6bb;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+ .experience #detail-close{background:#fffaf6e0;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+}
+@media(max-width:650px){
+ .experience .hero-copy{margin:10px 10px 8px;padding:22px 15px 18px;border-radius:18px}
+ .experience .hero-copy h1{max-width:none}
+ .experience .hero-text-only .hero-copy{margin:10px}
+ .experience.compact-menu .products{grid-template-columns:1fr}
+ .experience .head-inner .search-field{min-width:0}
+ .experience .view-product:after{margin-left:2px}
+}
+@media(prefers-reduced-transparency:reduce){
+ .experience .masthead{background:var(--wine-deep);backdrop-filter:none;-webkit-backdrop-filter:none}
+ .experience .tools,.experience .hero-copy,.experience .hero-photo span,.experience #detail-close{background:var(--paper);backdrop-filter:none;-webkit-backdrop-filter:none}
+ .experience dialog::backdrop{backdrop-filter:none}
+}
