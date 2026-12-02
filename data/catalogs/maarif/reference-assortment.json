@@ -3,18 +3,20 @@
   "currency": "MAD",
   "source": "Venezia-ice-main 7.zip / Menu-Maarif/index.html",
   "sourceDate": "2026-12-01",
-  "status": "reference-price-assortment-not-published",
+  "status": "reference-prices-assortment-descriptions-verified-not-published",
   "categories": [
     {
       "id": "petit-dejeuner-brunch",
       "items": [
         {
           "id": "petit-dejeuner-brunch-brunch-bien-etre",
-          "price": 119
+          "price": 119,
+          "description": "Tartine saumon-avocat, chia pudding et fruits, avec boisson chaude et jus frais ou détox."
         },
         {
           "id": "petit-dejeuner-brunch-le-brunch-signature",
-          "price": 159
+          "price": 159,
+          "description": "Un brunch à partager : viennoiseries, pains, omelette, pancakes, yaourts et boissons."
         }
       ]
     },
@@ -23,27 +25,33 @@
       "items": [
         {
           "id": "petit-dejeuner-formules-lexpress",
-          "price": 39
+          "price": 39,
+          "description": "Boisson chaude, jus et 3 mini-viennoiseries."
         },
         {
           "id": "petit-dejeuner-formules-petit-dej-venezia-kids",
-          "price": 49
+          "price": 49,
+          "description": "Chocolat chaud, cornflakes au yaourt, fruits et pancakes au Nutella."
         },
         {
           "id": "petit-dejeuner-formules-le-francais",
-          "price": 59
+          "price": 59,
+          "description": "Boisson chaude, jus, viennoiserie, croque parisien et yaourt au granola."
         },
         {
           "id": "petit-dejeuner-formules-le-gourmand",
-          "price": 79
+          "price": 79,
+          "description": "Corbeille gourmande, omelette et yaourt au granola, avec boisson chaude et jus."
         },
         {
           "id": "petit-dejeuner-formules-le-beldi",
-          "price": 89
+          "price": 89,
+          "description": "Œufs au khlii, pains marocains et yaourt aux amandes, avec boisson chaude et jus."
         },
         {
           "id": "petit-dejeuner-formules-l-anglais",
-          "price": 89
+          "price": 89,
+          "description": "Assiette anglaise avec œufs, saucisse de bœuf et jambon de dinde, boisson chaude et jus."
         }
       ]
     },
@@ -52,15 +60,18 @@
       "items": [
         {
           "id": "petit-dejeuner-oeufs-and-omelettes-omelette-au-khlie",
-          "price": 40
+          "price": 40,
+          "description": "Omelette au khlii."
         },
         {
           "id": "petit-dejeuner-oeufs-and-omelettes-omelette-champignons",
-          "price": 40
+          "price": 40,
+          "description": "Omelette aux champignons."
         },
         {
           "id": "petit-dejeuner-oeufs-and-omelettes-omelette-fromage",
-          "price": 40
+          "price": 40,
+          "description": "Omelette au fromage."
         }
       ]
     },
@@ -69,19 +80,23 @@
       "items": [
         {
           "id": "petit-dejeuner-a-la-carte-chia-pudding",
-          "price": 35
+          "price": 35,
+          "description": "Chia pudding accompagné de son coulis de framboise."
         },
         {
           "id": "petit-dejeuner-a-la-carte-pancake-au-chocolat",
-          "price": 35
+          "price": 35,
+          "description": "Pancakes accompagnés d’un coulis au chocolat."
         },
         {
           "id": "petit-dejeuner-a-la-carte-pancake-au-framboise",
-          "price": 35
+          "price": 35,
+          "description": "Pancakes accompagnés d’un coulis de framboise."
         },
         {
           "id": "petit-dejeuner-a-la-carte-croissant-sale-gourmand",
-          "price": 40
+          "price": 40,
+          "description": "Croissant fourré d’une omelette au fromage et à la ciboulette."
         }
       ]
     },
@@ -90,11 +105,13 @@
       "items": [
         {
           "id": "petit-dejeuner-paniers-pain-viennoiserie-panier-viennoiserie",
-          "price": 15
+          "price": 15,
+          "description": "Assortiment de mini-croissant, mini-pain au chocolat et mini-pain aux raisins."
         },
         {
           "id": "petit-dejeuner-paniers-pain-viennoiserie-panier-du-boulanger",
-          "price": 20
+          "price": 20,
+          "description": "Deux pistolets et trois accompagnements au choix."
         }
       ]
     },
@@ -103,15 +120,18 @@
       "items": [
         {
           "id": "menu-midi-burger-burger-gourmet-classique",
-          "price": 85
+          "price": 85,
+          "description": "Steak haché, cheddar, champignons et oignons caramélisés. Avec frites."
         },
         {
           "id": "menu-midi-burger-burger-crispy-chicken",
-          "price": 85
+          "price": 85,
+          "description": "Poulet croustillant, cheddar, crudités et sauce césar maison. Avec frites."
         },
         {
           "id": "menu-midi-burger-burger-le-supreme",
-          "price": 105
+          "price": 105,
+          "description": "Double steak haché, jambon de dinde, cheddar et champignons. Avec frites."
         }
       ]
     },
@@ -120,7 +140,8 @@
       "items": [
         {
           "id": "menu-midi-croque-monsieur-croque-monsieur",
-          "price": 65
+          "price": 65,
+          "description": "Pain de mie toasté, béchamel, jambon de dinde et fromage gratiné. Servi avec des frites."
         }
       ]
     },
@@ -129,15 +150,18 @@
       "items": [
         {
           "id": "menu-midi-entrees-salade-nicoise",
-          "price": 69
+          "price": 69,
+          "description": "Mesclun de salade, thon, œuf mollet, oignon, haricots verts, pommes grenailles, olives noires, concombre et vinaigrette maison."
         },
         {
           "id": "menu-midi-entrees-salade-cesar",
-          "price": 79
+          "price": 79,
+          "description": "Salade romaine, poulet croustillant, œuf de caille, croûtons, parmesan et sauce césar maison."
         },
         {
           "id": "menu-midi-entrees-salade-quinoa",
-          "price": 89
+          "price": 89,
+          "description": "Quinoa, saumon, avocat, mangue, concombre et sauce asiatique."
         }
       ]
     },
@@ -146,11 +170,13 @@
       "items": [
         {
           "id": "menu-midi-kids-kids-venezia-kids-burger",
-          "price": 55
+          "price": 55,
+          "description": "Mini-burger accompagné d’une eau et d’une boule de glace."
         },
         {
           "id": "menu-midi-kids-kids-venezia-kids-pizza",
-          "price": 55
+          "price": 55,
+          "description": "Pizza à la viande hachée, eau et boule de glace."
         }
       ]
     },
@@ -159,39 +185,48 @@
       "items": [
         {
           "id": "menu-midi-pastas-linguine-bolognaise",
-          "price": 75
+          "price": 75,
+          "description": "Linguine, sauce tomate, viande hachée et basilic."
         },
         {
           "id": "menu-midi-pastas-penne-bolognaise",
-          "price": 75
+          "price": 75,
+          "description": "Penne, sauce tomate, viande hachée et basilic."
         },
         {
           "id": "menu-midi-pastas-spaghetti-bolognaise",
-          "price": 75
+          "price": 75,
+          "description": "Spaghetti, sauce tomate, viande hachée et basilic."
         },
         {
           "id": "menu-midi-pastas-linguine-alfredo",
-          "price": 80
+          "price": 80,
+          "description": "Linguine, sauce Alfredo, poulet, champignons de Paris et parmesan."
         },
         {
           "id": "menu-midi-pastas-penne-alfredo",
-          "price": 80
+          "price": 80,
+          "description": "Penne, sauce Alfredo, poulet, champignons de Paris et parmesan."
         },
         {
           "id": "menu-midi-pastas-spaghetti-alfredo",
-          "price": 80
+          "price": 80,
+          "description": "Spaghetti, sauce Alfredo, poulet, champignons de Paris et parmesan."
         },
         {
           "id": "menu-midi-pastas-linguine-frutti-di-mare",
-          "price": 85
+          "price": 85,
+          "description": "Linguine, sauce rose et cocktail de fruits de mer."
         },
         {
           "id": "menu-midi-pastas-penne-frutti-di-mare",
-          "price": 85
+          "price": 85,
+          "description": "Penne, sauce rose et cocktail de fruits de mer."
         },
         {
           "id": "menu-midi-pastas-spaghetti-frutti-di-mare",
-          "price": 85
+          "price": 85,
+          "description": "Spaghetti, sauce rose et cocktail de fruits de mer."
         }
       ]
     },
@@ -200,27 +235,33 @@
       "items": [
         {
           "id": "menu-midi-pizzas-pizzas-margherita",
-          "price": 60
+          "price": 60,
+          "description": "Sauce tomate, mozzarella et origan."
         },
         {
           "id": "menu-midi-pizzas-pizza-italienne",
-          "price": 70
+          "price": 70,
+          "description": "Sauce tomate, légumes grillés, mozzarella et origan."
         },
         {
           "id": "menu-midi-pizzas-pizzas-al-tonno",
-          "price": 70
+          "price": 70,
+          "description": "Sauce tomate, thon, olives noires, oignons, poivrons, mozzarella et origan."
         },
         {
           "id": "menu-midi-pizzas-pizzas-bismarck",
-          "price": 80
+          "price": 80,
+          "description": "Sauce tomate, viande hachée, champignons frais, oignons, mozzarella et origan."
         },
         {
           "id": "menu-midi-pizzas-pizzas-poulet",
-          "price": 80
+          "price": 80,
+          "description": "Sauce tomate, poulet mariné, poivrons, champignons frais, mozzarella et origan."
         },
         {
           "id": "menu-midi-pizzas-pizzas-frutti-di-mare",
-          "price": 90
+          "price": 90,
+          "description": "Sauce tomate, fruits de mer en persillade, mozzarella et origan."
         }
       ]
     },
@@ -229,23 +270,28 @@
       "items": [
         {
           "id": "menu-midi-sandwich-sandwich-campagnard",
-          "price": 65
+          "price": 65,
+          "description": "Baguette au sésame, blanc de poulet mariné, Édam, tomates, cornichons et mayonnaise. Servi avec des frites."
         },
         {
           "id": "menu-midi-sandwich-sandwich-kefta",
-          "price": 65
+          "price": 65,
+          "description": "Baguette à l’ancienne, kefta, oignons, tomates et poivrons sautés, sauce légèrement poivrée. Servi avec des frites."
         },
         {
           "id": "menu-midi-sandwich-sandwich-poulet",
-          "price": 65
+          "price": 65,
+          "description": "Baguette à l’ancienne, poulet, oignons, tomates et poivrons sautés, sauce légèrement poivrée. Servi avec des frites."
         },
         {
           "id": "menu-midi-sandwich-menu-midi",
-          "price": 79
+          "price": 79,
+          "description": "Un sandwich, ses frites et un soda au choix."
         },
         {
           "id": "menu-midi-sandwich-sandwich-tuna-fraicheur",
-          "price": 65
+          "price": 65,
+          "description": "Pain ciabatta, rillette au thon, poivrons rouges grillés et roquette. Servi avec des frites."
         }
       ]
     },
@@ -254,19 +300,23 @@
       "items": [
         {
           "id": "snacking-crepe-salee-crepe-salee-parisienne",
-          "price": 59
+          "price": 59,
+          "description": "Crêpe garnie de béchamel, jambon de dinde et fromage."
         },
         {
           "id": "snacking-crepe-salee-crepe-salee-forestiere",
-          "price": 69
+          "price": 69,
+          "description": "Crêpe garnie de béchamel, poulet, champignons et fromage."
         },
         {
           "id": "snacking-crepe-salee-crepe-salee-scandinave",
-          "price": 79
+          "price": 79,
+          "description": "Crêpe garnie de cream cheese, saumon, avocat et roquette."
         },
         {
           "id": "snacking-crepe-salee-crepe-3-fromages",
-          "price": 59
+          "price": 59,
+          "description": "Crêpe garnie de béchamel, Édam, mozzarella et cheddar."
         }
       ]
     },
@@ -275,43 +325,53 @@
       "items": [
         {
           "id": "snacking-crepes-sucre-crepe-confiture",
-          "price": 39
+          "price": 39,
+          "description": "Crêpe accompagnée de confiture."
         },
         {
           "id": "snacking-crepes-sucre-crepe-nutella",
-          "price": 59
+          "price": 59,
+          "description": "Crêpe au Nutella, banane, noix et amandes effilées."
         },
         {
           "id": "snacking-crepes-sucre-crepe-caramelo",
-          "price": 65
+          "price": 65,
+          "description": "Crêpe à la sauce caramel, banane et glace nougat."
         },
         {
           "id": "snacking-crepes-sucre-crepe-citron",
-          "price": 65
+          "price": 65,
+          "description": "Crêpe au crémeux citron, sorbet citron et biscuit crumble."
         },
         {
           "id": "snacking-crepes-sucre-crepe-ferrero",
-          "price": 79
+          "price": 79,
+          "description": "Crêpe au Nutella, Ferrero, noisettes concassées et glace vanille."
         },
         {
           "id": "snacking-crepes-sucre-crepe-pistachio",
-          "price": 79
+          "price": 79,
+          "description": "Crêpe au crémeux pistache, sauce chocolat au lait et glace vanille."
         },
         {
           "id": "snacking-crepes-sucre-crepe-venezia",
-          "price": 79
+          "price": 79,
+          "description": "Crêpe au coulis de fruits rouges, chantilly et glace au yaourt fruits des bois."
         },
         {
           "id": "snacking-crepes-sucre-crepe-supreme",
-          "price": 85
+          "price": 85,
+          "description": "Crêpe au Nutella, banane, amandes grillées, fruits de saison et boule de glace vanille."
         },
         {
           "id": "snacking-crepes-sucre-crepe-nature",
-          "price": 39
+          "price": 39,
+          "description": "Crêpe nature."
         },
         {
           "id": "snacking-crepes-sucre-crepe-miel",
-          "price": 39
+          "price": 39,
+          "description": "Crêpe accompagnée de miel."
         }
       ]
     },
@@ -320,31 +380,38 @@
       "items": [
         {
           "id": "glaces-coupes-signature-coupe-bambino",
-          "price": 45
+          "price": 45,
+          "description": "2 boules de glace : chocolat et vanille ou fraise, coulis de framboise et chantilly."
         },
         {
           "id": "glaces-coupes-signature-coupe-capri",
-          "price": 75
+          "price": 75,
+          "description": "3 boules de glace : vanille, chocolat et fraise, servies avec une banane et de la chantilly."
         },
         {
           "id": "glaces-coupes-signature-coupe-florence",
-          "price": 75
+          "price": 75,
+          "description": "3 boules de glace : yaourt fruits des bois, vanille et cherry mania, coulis de framboise et chantilly."
         },
         {
           "id": "glaces-coupes-signature-coupe-milano",
-          "price": 75
+          "price": 75,
+          "description": "3 boules de glace : dolce latte, cookie et noisette, sauce chocolat et chantilly."
         },
         {
           "id": "glaces-coupes-signature-coupe-portofino",
-          "price": 75
+          "price": 75,
+          "description": "3 boules de sorbet : fraise, ananas et mangue, tranches de fruits de saison, coulis de framboise et chantilly."
         },
         {
           "id": "glaces-coupes-signature-coupe-roma",
-          "price": 75
+          "price": 75,
+          "description": "3 boules de glace : vanille, corne de gazelle et café, sauce caramel et chantilly."
         },
         {
           "id": "glaces-coupes-signature-coupe-gran-venezia",
-          "price": 135
+          "price": 135,
+          "description": "Six boules au choix, fruits de saison et chantilly, à partager."
         }
       ]
     },
@@ -353,27 +420,33 @@
       "items": [
         {
           "id": "glaces-cremes-glacees-boule-de-glace-cafe",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de glace, parfum cafe."
         },
         {
           "id": "glaces-cremes-glacees-boule-de-glace-caramel",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de glace, parfum caramel."
         },
         {
           "id": "glaces-cremes-glacees-boule-de-glace-chocolat",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de glace, parfum chocolat."
         },
         {
           "id": "glaces-cremes-glacees-boule-de-glace-noisette",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de glace, parfum noisette."
         },
         {
           "id": "glaces-cremes-glacees-boule-de-glace-pistache",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de glace, parfum pistache."
         },
         {
           "id": "glaces-cremes-glacees-boule-de-glace-vanille",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de glace, parfum vanille."
         }
       ]
     },
@@ -382,23 +455,28 @@
       "items": [
         {
           "id": "glaces-parfums-speciaux-boule-de-glace-cherry-mania",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de glace, parfum cherry mania."
         },
         {
           "id": "glaces-parfums-speciaux-boule-de-glace-cookies",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de glace, parfum cookies."
         },
         {
           "id": "glaces-parfums-speciaux-boule-de-glace-dolce-latte",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de glace, parfum dolce latte."
         },
         {
           "id": "glaces-parfums-speciaux-boule-de-glace-ferrero",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de glace, parfum ferrero."
         },
         {
           "id": "glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-des-bois",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de glace, parfum yaourt fruits des bois."
         }
       ]
     },
@@ -407,19 +485,23 @@
       "items": [
         {
           "id": "glaces-sorbets-boule-de-glace-ananas",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de sorbet ananas."
         },
         {
           "id": "glaces-sorbets-boule-de-glace-fraise",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de sorbet fraise."
         },
         {
           "id": "glaces-sorbets-boule-de-glace-framboise",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de sorbet framboise."
         },
         {
           "id": "glaces-sorbets-boule-de-glace-mangue",
-          "price": 25
+          "price": 25,
+          "description": "Une boule de sorbet mangue."
         }
       ]
     },
@@ -428,27 +510,33 @@
       "items": [
         {
           "id": "gourmandise-desserts-tiramisu",
-          "price": 35
+          "price": 35,
+          "description": "Biscuit au café, crème mascarpone et fine poudre de cacao."
         },
         {
           "id": "gourmandise-desserts-panacota",
-          "price": 35
+          "price": 35,
+          "description": "Crème vanillée accompagnée d’un coulis de framboise."
         },
         {
           "id": "gourmandise-desserts-cookie-gourmet",
-          "price": 55
+          "price": 55,
+          "description": "Cookie au choix accompagné d’une boule de glace vanille et de sauces caramel et chocolat."
         },
         {
           "id": "gourmandise-desserts-parfait-yaourt-fruit-des-bois",
-          "price": 55
+          "price": 55,
+          "description": "2 boules de glace au yaourt fruits des bois, coulis de framboise et biscuit crumble."
         },
         {
           "id": "gourmandise-desserts-fondant-gourmet",
-          "price": 55
+          "price": 55,
+          "description": "Fondant au choix accompagné d’une boule de glace vanille et de sauces caramel et chocolat."
         },
         {
           "id": "gourmandise-desserts-salade-fraicheur",
-          "price": 45
+          "price": 45,
+          "description": "Fruits frais découpés et boule de glace vanille."
         }
       ]
     },
@@ -457,51 +545,63 @@
       "items": [
         {
           "id": "gourmandise-moelleux-macaron",
-          "price": 9
+          "price": 9,
+          "description": "Un macaron au choix."
         },
         {
           "id": "gourmandise-moelleux-muffin-chocolat",
-          "price": 25
+          "price": 25,
+          "description": "Muffin Chocolat."
         },
         {
           "id": "gourmandise-moelleux-muffin-citron",
-          "price": 25
+          "price": 25,
+          "description": "Muffin Citron."
         },
         {
           "id": "gourmandise-moelleux-muffin-vanille",
-          "price": 25
+          "price": 25,
+          "description": "Muffin Vanille."
         },
         {
           "id": "gourmandise-moelleux-cookie-chocolat",
-          "price": 30
+          "price": 30,
+          "description": "Cookie Chocolat."
         },
         {
           "id": "gourmandise-moelleux-cookie-vanille",
-          "price": 30
+          "price": 30,
+          "description": "Cookie Vanille."
         },
         {
           "id": "gourmandise-moelleux-cookie-chocolat-amande",
-          "price": 30
+          "price": 30,
+          "description": "Cookie Chocolat Amande."
         },
         {
           "id": "gourmandise-moelleux-cookier-chocolat-dark-white",
-          "price": 30
+          "price": 30,
+          "description": "Cookier Chocolat Dark White."
         },
         {
           "id": "gourmandise-moelleux-cookier-triple-chocolat",
-          "price": 30
+          "price": 30,
+          "description": "Cookier Triple Chocolat."
         },
         {
           "id": "gourmandise-moelleux-brownie",
-          "price": 35
+          "price": 35,
+          "description": "Une part de brownie au chocolat."
         },
         {
           "id": "gourmandise-moelleux-fondant-chocolat",
-          "price": 35
+          "price": 35,
+          "description": "Fondant au chocolat."
         },
         {
           "id": "gourmandise-moelleux-moelleux",
-          "price": 35
+          "price": 35,
+          "description": "Une part de moelleux au chocolat."
         }
       ]
     },
@@ -510,15 +610,18 @@
       "items": [
         {
           "id": "gourmandise-tarte-tarte-amandes",
-          "price": 35
+          "price": 35,
+          "description": "Tarte amandine."
         },
         {
           "id": "gourmandise-tarte-tarte-citron-meringuee",
-          "price": 35
+          "price": 35,
+          "description": "Tarte au citron."
         },
         {
           "id": "gourmandise-tarte-tarte-kunafah",
-          "price": 35
+          "price": 35,
+          "description": "Tarte kunafa à la pistache."
         }
       ]
     },
@@ -527,47 +630,58 @@
       "items": [
         {
           "id": "gourmandise-patisseries-brazilia",
-          "price": 35
+          "price": 35,
+          "description": "Biscuit amande garni d’une crème au café."
         },
         {
           "id": "gourmandise-patisseries-cheesecake-citron",
-          "price": 45
+          "price": 45,
+          "description": "Biscuit crumble recouvert d’une crème au fromage blanc, déclinaison citron."
         },
         {
           "id": "gourmandise-patisseries-cheesecake-fruits-rouges",
-          "price": 45
+          "price": 45,
+          "description": "Biscuit crumble recouvert d’une crème au fromage blanc, déclinaison fruits rouges."
         },
         {
           "id": "gourmandise-patisseries-opera",
-          "price": 35
+          "price": 35,
+          "description": "Biscuit amande garni d’une ganache au chocolat et au café."
         },
         {
           "id": "gourmandise-patisseries-foret-noire",
-          "price": 35
+          "price": 35,
+          "description": "Génoise au chocolat garnie d’une crème montée à la vanille."
         },
         {
           "id": "gourmandise-patisseries-casino-de-venize",
-          "price": 35
+          "price": 35,
+          "description": "Biscuit amande garni d’une crème noisette et caramel."
         },
         {
           "id": "gourmandise-patisseries-merveilleux-praline",
-          "price": 35
+          "price": 35,
+          "description": "Merveilleux au praliné."
         },
         {
           "id": "gourmandise-patisseries-roule-au-chocolat",
-          "price": 35
+          "price": 35,
+          "description": "Biscuit au chocolat avec une crème au beurre au chocolat noir."
         },
         {
           "id": "gourmandise-patisseries-fingers-chocolat",
-          "price": 35
+          "price": 35,
+          "description": "Biscuit au chocolat, mousse au chocolat, glaçage au chocolat et éclats de noisettes."
         },
         {
           "id": "gourmandise-patisseries-royal-chocolat",
-          "price": 35
+          "price": 35,
+          "description": "Biscuit au chocolat garni d’une ganache chocolatée et recouvert d’un glaçage au chocolat."
         },
         {
           "id": "gourmandise-patisseries-charlotte-fruits-rouges",
-          "price": 45
+          "price": 45,
+          "description": "Biscuit à la cuillère recouvert d’une crème mousseline à la vanille et d’un coulis de fruits rouges."
         }
       ]
     },
@@ -576,35 +690,43 @@
       "items": [
         {
           "id": "boissons-chaudes-cafe-cafe-americain",
-          "price": 29
+          "price": 29,
+          "description": "Café allongé."
         },
         {
           "id": "boissons-chaudes-cafe-cafe-espresso",
-          "price": 25
+          "price": 25,
+          "description": "Espresso."
         },
         {
           "id": "boissons-chaudes-cafe-cafe-cortado",
-          "price": 28
+          "price": 28,
+          "description": "Cortado."
         },
         {
           "id": "boissons-chaudes-cafe-cafe-ness-ness",
-          "price": 28
+          "price": 28,
+          "description": "Ness Ness."
         },
         {
           "id": "boissons-chaudes-cafe-cafe-cappuccino-italien",
-          "price": 30
+          "price": 30,
+          "description": "Cappuccino."
         },
         {
           "id": "boissons-chaudes-cafe-cafe-creme",
-          "price": 30
+          "price": 30,
+          "description": "Café crème."
         },
         {
           "id": "boissons-chaudes-cafe-cafe-moka",
-          "price": 35
+          "price": 35,
+          "description": "Café moka."
         },
         {
           "id": "boissons-chaudes-cafe-double-espresso",
-          "price": 40
+          "price": 40,
+          "description": "Double espresso."
         }
       ]
     },
@@ -613,11 +735,13 @@
       "items": [
         {
           "id": "boissons-chaudes-lait-lait-chocolat-chaud",
-          "price": 35
+          "price": 35,
+          "description": "Chocolat chaud classique."
         },
         {
           "id": "boissons-chaudes-lait-lait-chaud-froid",
-          "price": 25
+          "price": 25,
+          "description": "Lait servi chaud ou froid, au choix."
         }
       ]
     },
@@ -626,27 +750,33 @@
       "items": [
         {
           "id": "boissons-chaudes-specialites-cafe-aromatise",
-          "price": 30
+          "price": 30,
+          "description": "Café aromatisé à la vanille ou au caramel, au choix."
         },
         {
           "id": "boissons-chaudes-specialites-caramel-macchiato",
-          "price": 35
+          "price": 35,
+          "description": "Caramel macchiato."
         },
         {
           "id": "boissons-chaudes-specialites-flat-white",
-          "price": 35
+          "price": 35,
+          "description": "Flat white."
         },
         {
           "id": "boissons-chaudes-specialites-spanish-latte",
-          "price": 35
+          "price": 35,
+          "description": "Spanish latte."
         },
         {
           "id": "boissons-chaudes-specialites-affogato",
-          "price": 40
+          "price": 40,
+          "description": "Un espresso et une boule de glace au choix."
         },
         {
           "id": "boissons-chaudes-specialites-chocolat-chaud-venezia",
-          "price": 60
+          "price": 60,
+          "description": "Chocolat chaud servi avec une boule de glace et de la crème chantilly."
         }
       ]
     },
@@ -655,15 +785,18 @@
       "items": [
         {
           "id": "boissons-chaudes-the-the-a-la-menthe",
-          "price": 25
+          "price": 25,
+          "description": "Thé à la menthe."
         },
         {
           "id": "boissons-chaudes-the-the-infusion",
-          "price": 30
+          "price": 30,
+          "description": "Infusion au choix."
         },
         {
           "id": "boissons-chaudes-the-verveine",
-          "price": 25
+          "price": 25,
+          "description": "Infusion de verveine."
         }
       ]
     },
@@ -672,27 +805,33 @@
       "items": [
         {
           "id": "boissons-fraiches-cafe-glace-iced-americano",
-          "price": 39
+          "price": 39,
+          "description": "Iced americano."
         },
         {
           "id": "boissons-fraiches-cafe-glace-iced-latte",
-          "price": 39
+          "price": 39,
+          "description": "Iced latte."
         },
         {
           "id": "boissons-fraiches-cafe-glace-iced-caramel-macchiato",
-          "price": 39
+          "price": 39,
+          "description": "Iced Caramel macchiato."
         },
         {
           "id": "boissons-fraiches-cafe-glace-iced-spanish-latte",
-          "price": 39
+          "price": 39,
+          "description": "Iced Spanish latte."
         },
         {
           "id": "boissons-fraiches-cafe-glace-iced-nutella-latte",
-          "price": 49
+          "price": 49,
+          "description": "Iced Nutella latte."
         },
         {
           "id": "boissons-fraiches-cafe-glace-iced-pistachio-latte",
-          "price": 49
+          "price": 49,
+          "description": "Iced pistachio latte."
         }
       ]
     },
@@ -701,31 +840,38 @@
       "items": [
         {
           "id": "boissons-fraiches-cocktail-cocktail-lenergetique",
-          "price": 69
+          "price": 69,
+          "description": "Lait, avocat, banane, dattes, fruits secs et miel."
         },
         {
           "id": "boissons-fraiches-cocktail-virgin-mojito-fruit-de-la-passion",
-          "price": 70
+          "price": 70,
+          "description": "Citron vert, menthe fraîche, sucre de canne, soda et coulis de fruit de la passion."
         },
         {
           "id": "boissons-fraiches-cocktail-virgin-mojito-nature",
-          "price": 60
+          "price": 60,
+          "description": "Citron vert, menthe fraîche, sucre de canne et soda."
         },
         {
           "id": "boissons-fraiches-cocktail-cocktail-pina-colada",
-          "price": 70
+          "price": 70,
+          "description": "Jus d’ananas, ananas frais et lait de coco."
         },
         {
           "id": "boissons-fraiches-cocktail-dolce-vita",
-          "price": 70
+          "price": 70,
+          "description": "Jus d’orange, fraise, mangue et framboise."
         },
         {
           "id": "boissons-fraiches-cocktail-sunrise-tropical",
-          "price": 70
+          "price": 70,
+          "description": "Jus d’orange, jus d’ananas et sirop de grenadine."
         },
         {
           "id": "boissons-fraiches-cocktail-cocktail-hawaii",
-          "price": 70
+          "price": 70,
+          "description": "Ananas, mangue, banane et jus d’orange."
         }
       ]
     },
@@ -734,11 +880,13 @@
       "items": [
         {
           "id": "boissons-fraiches-eau-eau-gazeuse-50cl",
-          "price": 18
+          "price": 18,
+          "description": "Eau minérale gazeuse Oulmès 50 cl."
         },
         {
           "id": "boissons-fraiches-eau-eau-plate-50cl",
-          "price": 18
+          "price": 18,
+          "description": "Eau minérale plate Sidi Ali 50 cl."
         }
       ]
     },
@@ -747,27 +895,33 @@
       "items": [
         {
           "id": "boissons-fraiches-jus-frais-jus-citron",
-          "price": 35
+          "price": 35,
+          "description": "Jus de citron."
         },
         {
           "id": "boissons-fraiches-jus-frais-jus-orange-presse",
-          "price": 35
+          "price": 35,
+          "description": "Jus d’orange pressé."
         },
         {
           "id": "boissons-fraiches-jus-frais-detox",
-          "price": 49
+          "price": 49,
+          "description": "Pomme verte, concombre et menthe."
         },
         {
           "id": "boissons-fraiches-jus-frais-detox-tonic",
-          "price": 49
+          "price": 49,
+          "description": "Citron, menthe et gingembre."
         },
         {
           "id": "boissons-fraiches-jus-frais-jus-de-fruits",
-          "price": 55
+          "price": 55,
+          "description": "Un fruit de saison au choix : fraise, pomme, banane ou mangue."
         },
         {
           "id": "boissons-fraiches-jus-frais-smoothie",
-          "price": 69
+          "price": 69,
+          "description": "Banane, fruits rouges et jus d’orange."
         }
       ]
     },
@@ -776,19 +930,23 @@
       "items": [
         {
           "id": "boissons-fraiches-milkshake-milkshake",
-          "price": 60
+          "price": 60,
+          "description": "2 boules de glace au choix mixées au lait, servies avec chantilly."
         },
         {
           "id": "boissons-fraiches-milkshake-oreo-shake",
-          "price": 65
+          "price": 65,
+          "description": "2 boules de crèmes glacées cookies et vanille mixées avec des biscuits Oreo, servies avec chantilly."
         },
         {
           "id": "boissons-fraiches-milkshake-milkshake-espresso-shake",
-          "price": 65
+          "price": 65,
+          "description": "2 boules de glace au choix avec espresso, mixées au lait et servies avec chantilly."
         },
         {
           "id": "boissons-fraiches-milkshake-milkshake-pistache-milano",
-          "price": 65
+          "price": 65,
+          "description": "2 boules de glace à la pistache et crème de pistache mixées au lait, servies avec chantilly."
         }
       ]
     },
@@ -797,51 +955,63 @@
       "items": [
         {
           "id": "boissons-fraiches-soda-coca-cola",
-          "price": 25
+          "price": 25,
+          "description": "Coca cola en canette."
         },
         {
           "id": "boissons-fraiches-soda-coca-cola-light",
-          "price": 25
+          "price": 25,
+          "description": "Coca cola Light en canette."
         },
         {
           "id": "boissons-fraiches-soda-coca-cola-zero",
-          "price": 25
+          "price": 25,
+          "description": "Coca cola zero en canette."
         },
         {
           "id": "boissons-fraiches-soda-fanta-citron",
-          "price": 25
+          "price": 25,
+          "description": "Fanta Citron en canette."
         },
         {
           "id": "boissons-fraiches-soda-fanta-orange",
-          "price": 25
+          "price": 25,
+          "description": "Fanta Orange en canette."
         },
         {
           "id": "boissons-fraiches-soda-huwai",
-          "price": 25
+          "price": 25,
+          "description": "Hawaï Tropical en canette."
         },
         {
           "id": "boissons-fraiches-soda-ice-tea",
-          "price": 25
+          "price": 25,
+          "description": "Lipton Ice Tea pêche en canette."
         },
         {
           "id": "boissons-fraiches-soda-orangina",
-          "price": 25
+          "price": 25,
+          "description": "Orangina en canette."
         },
         {
           "id": "boissons-fraiches-soda-poms",
-          "price": 25
+          "price": 25,
+          "description": "Poms en canette."
         },
         {
           "id": "boissons-fraiches-soda-schweppes-citron",
-          "price": 25
+          "price": 25,
+          "description": "Schweppes Citron en canette."
         },
         {
           "id": "boissons-fraiches-soda-schweppes-tonic",
-          "price": 25
+          "price": 25,
+          "description": "Schweppes Tonic en canette."
         },
         {
           "id": "boissons-fraiches-soda-sprite",
-          "price": 25
+          "price": 25,
+          "description": "Sprite en canette."
         }
       ]
     },
@@ -850,7 +1020,8 @@
       "items": [
         {
           "id": "formules-offre-gourmande-pause-gourmande",
-          "price": 55
+          "price": 55,
+          "description": "Une pâtisserie et une boisson chaude au choix."
         }
       ]
     },
@@ -859,21 +1030,31 @@
       "items": [
         {
           "id": "accompagnements-and-supplements-supplements-in-dish-amande",
-          "price": 10
+          "price": 10,
+          "description": "Amandes en supplément."
         },
         {
           "id": "accompagnements-and-supplements-supplements-in-dish-creme-chantilly",
-          "price": 10
+          "price": 10,
+          "description": "Supplément de crème chantilly."
         },
         {
           "id": "accompagnements-and-supplements-supplements-in-dish-noisette",
-          "price": 10
+          "price": 10,
+          "description": "Noisettes en supplément."
         },
         {
           "id": "accompagnements-and-supplements-supplements-in-dish-noix",
-          "price": 10
+          "price": 10,
+          "description": "Supplément de noix."
         }
       ]
     }
-  ]
+  ],
+  "verification": {
+    "count": 175,
+    "priceSumMAD": 8472,
+    "idFNV1a": "a8f3cc7b",
+    "descriptionFNV1a": "960227b7"
+  }
 }
