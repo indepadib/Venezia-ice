@@ -1,6 +1,8 @@
 import {getUser,verifyRequestOrigin} from "@netlify/identity";
 import {randomUUID} from "node:crypto";
 import {prepareRelease} from "../../server/catalog-release.mjs";
+import bundledMaster from "../../data/catalogs/master.json" with {type:"json"};
+import bundledBooks from "../../data/catalogs/store-pricebooks.json" with {type:"json"};
 const REPO="indepadib/Venezia-ice";
 const reply=(data,status=200)=>Response.json(data,{status,headers:{"Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
 async function github(token,path,method="GET",body){
@@ -17,7 +19,10 @@ export default async function handler(req){
   if(!user)return reply({error:"Connexion requise"},401);
   if(!user.roles?.includes("venezia-admin"))return reply({error:"Droits insuffisants"},403);
   const token=Netlify.env.get("VENEZIA_RELEASE_GITHUB_TOKEN"),base=Netlify.env.get("VENEZIA_RELEASE_BASE_BRANCH");
-  if(!token||!base||base==="main"||base==="master"||!base.startsWith("venezia/"))return reply({error:"Publication de test non configurée"},503);
+  if(!token||!base||base==="main"||base==="master"||!base.startsWith("venezia/")){
+   if(req.method==="GET")return reply({version:null,master:bundledMaster,books:bundledBooks,publicationReady:false});
+   return reply({error:"Publication non configurée. Exportez le brouillon."},503);
+  }
   const ref=await github(token,"/git/ref/heads/"+encodeURIComponent(base)),sha=ref.object.sha;
   const [master,books]=await Promise.all([readJson(token,"data/catalogs/master.json",sha),readJson(token,"data/catalogs/store-pricebooks.json",sha)]);
   if(req.method==="GET")return reply({version:sha,master,books});

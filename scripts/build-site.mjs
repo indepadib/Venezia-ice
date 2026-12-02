@@ -1,0 +1,15 @@
+import {execFileSync} from "node:child_process";
+import {mkdirSync,copyFileSync,rmSync,statSync} from "node:fs";
+import {dirname,extname,join} from "node:path";
+const files=execFileSync("git",["ls-files","-z"],{encoding:"utf8",maxBuffer:20*1024*1024}).split("\0").filter(Boolean);
+const allowed=new Set([".html",".css",".js",".mjs",".svg",".png",".jpg",".jpeg",".webp",".gif",".ico",".avif",".woff",".woff2",".ttf",".mp4",".webm",".pdf"]);
+const deny=/^(?:\.git(?:hub)?|node_modules|dist|docs|scripts|server|tests|netlify|data)(?:\/|$)/i;
+rmSync("dist",{recursive:true,force:true});
+for(const file of files){
+ if(file!=="data/previews/network-menu.json"&&(deny.test(file)||!allowed.has(extname(file).toLowerCase())))continue;
+ if(file.split("/").some(p=>p.startsWith(".")))continue;
+ if(!statSync(file).isFile())continue;
+ const out=join("dist",file);mkdirSync(dirname(out),{recursive:true});copyFileSync(file,out);
+}
+for(const required of ["index.html","menus/preview.html","admin/login.html","admin/catalog-draft.html","data/previews/network-menu.json"])statSync(join("dist",required));
+console.log("Public site staged; internal source catalogs excluded from static deployment.");

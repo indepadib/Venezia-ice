@@ -53,3 +53,9 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 ### Audit V6.2 — corrections
 - Les données incomplètes contiennent un objet tech vide, pas nécessairement absent : test adapté aux données réelles. Les modifications de fiche sont désormais incluses dans le filtre Modifiés et l'indicateur de ligne. Les données initiales n'ont pas été changées.
 - Vérification Netlify : les clés VENEZIA_RELEASE_GITHUB_TOKEN et VENEZIA_RELEASE_BASE_BRANCH ne sont pas présentes. L'accès et la publication authentifiés ne sont donc pas validés.
+
+## V7 — production de test demandée par le responsable
+- Les liens Identity reçus à la racine sont redirigés vers /admin/login.html avec le fragment préservé. Activation/invitation traitée par le widget Netlify seulement lorsqu'un jeton est présent; connexion habituelle par la fonction serveur.
+- Sans jeton GitHub, GET authentifié renvoie le catalogue embarqué dans la fonction; modifications de brouillon et export disponibles, publication serveur désactivée. Aucun contournement de la vérification du rôle.
+- Build Netlify vers dist: exclusion des sources internes, scripts, documentation et fichiers data sauf projection client. Le dépôt Git historique reste public; cette mesure ne change pas sa visibilité ni ne supprime les anciennes versions publiques.
+- Mise en production de test explicitement demandée; vérifier le déploiement, les QR, l'activation réelle et les fonctions avant toute exploitation.

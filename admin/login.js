@@ -9,3 +9,11 @@ $("login-form").addEventListener("submit",async e=>{
   location.assign("catalog-draft.html?mode=server");
  }catch(e){$("message").textContent=e.message}finally{$("submit").disabled=false}
 });
+
+const authParams=new URLSearchParams(location.hash.slice(1));
+if(["invite_token","recovery_token","confirmation_token"].some(k=>authParams.has(k))){
+ $("activation-note").hidden=false;
+ const script=document.createElement("script");script.src="https://identity.netlify.com/v1/netlify-identity-widget.js";
+ script.onload=()=>{const identity=window.netlifyIdentity;if(!identity){$("message").textContent="Activation indisponible.";return}identity.on("login",()=>{$("activation-note").hidden=true;history.replaceState(null,"",location.pathname);identity.close();$("message").textContent="Compte activé. Connectez-vous avec votre adresse e-mail et le mot de passe choisi."});$("activation-open").addEventListener("click",()=>identity.open());};
+ script.onerror=()=>{$("message").textContent="Impossible de charger l'activation. Réessayez depuis le lien d'invitation."};document.head.append(script);
+}
