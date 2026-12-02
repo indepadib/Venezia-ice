@@ -1,0 +1,50 @@
+name: Venezia catalog checks
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'Menu-*/**'
+      - 'data/**'
+      - 'admin/**'
+      - 'server/**'
+      - 'netlify/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'shared/**'
+      - 'menus/**'
+      - 'points-de-vente.html'
+      - 'package.json'
+      - '.github/workflows/venezia-catalog-checks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: venezia-checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check JavaScript syntax
+        run: |
+          node --check admin/catalog-draft.js
+          node --check admin/login.js
+          node --check shared/menu/menu.js
+          node --check netlify/functions/catalog-release.mjs
+          node --check netlify/functions/catalog-session.mjs
+      - name: Verify release logic
+        run: npm test
+      - name: Verify menu links and public catalog projection
+        run: |
+          python3 scripts/check-menu-links.py
+          python3 scripts/build-public-catalog.py --check
+      - name: Verify preserved Maârif baseline for initial migration
+        if: github.head_ref == 'venezia/reprise-p0-20261202'
+        run: |
+          python3 scripts/check-maarif.py
+          python3 scripts/build-public-catalog.py --check --check-reference
