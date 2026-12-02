@@ -1,0 +1,11 @@
+{
+  "name": "venezia-ice",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/catalog-release.test.mjs"
+  },
+  "dependencies": {
+    "@netlify/identity": "2.0.1"
+  }
+}
