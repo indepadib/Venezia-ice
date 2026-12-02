@@ -4,11 +4,11 @@ const $=id=>document.getElementById(id);
 const norm=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n;};
 const fmt=new Intl.NumberFormat("fr-MA",{maximumFractionDigits:2});
-let data,selected="all",activeCategory="all",currentStore=null;
+let data,selected="all",activeCategory="all",currentStore=null,searchTimer=0,compact=false;
 const network=document.body.dataset.network==="true";
 const reduceMotion=()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 function goMenu(){ $("menu-start")?.scrollIntoView({block:"start",behavior:reduceMotion()?"instant":"smooth"}); }
-function selectUniverse(id){selected=id;activeCategory="all";nav();render();if(network)goMenu();}
+function selectUniverse(id){clearTimeout(searchTimer);selected=id;activeCategory="all";nav();render();if(network)goMenu();}
 function searchTokens(value){return norm(value).trim().split(/[^a-z0-9]+/).filter(Boolean);}
 function matches(item,category,section,tokens){const hay=norm([item.name,item.description,category.name,section.name].join(" "));return tokens.every(t=>hay.includes(t));}
 function validate(d){
@@ -25,10 +25,12 @@ function validate(d){
 }
 function nav(){
  const all=[{id:"all",name:"Toute la carte"},...data.sections.filter(s=>data.categories.some(c=>c.sectionId===s.id&&c.items.length))];
- $("univers").replaceChildren(...all.map(s=>{
+ const univers=$("univers"),scroll=univers.scrollLeft,focused=univers.contains(document.activeElement);
+ univers.replaceChildren(...all.map(s=>{
  const b=el("button","",s.name);b.type="button";b.setAttribute("aria-pressed",String(selected===s.id));
  b.addEventListener("click",()=>selectUniverse(s.id));return b;
  }));
+ univers.scrollLeft=scroll;const active=univers.querySelector('[aria-pressed="true"]');if(active){if(focused)active.focus({preventScroll:true});const a=active.getBoundingClientRect(),n=univers.getBoundingClientRect();if(a.left<n.left||a.right>n.right)univers.scrollLeft+=a.left-n.left-(n.width-a.width)/2;}
  if(network){const area=$("subcategories");if(area){const cats=data.categories.filter(c=>c.sectionId===selected&&c.items.length);area.hidden=selected==="all"||cats.length<2;area.replaceChildren();if(!area.hidden){for(const c of [{id:"all",name:"Tout"},...cats]){const b=el("button","",c.name);b.type="button";b.setAttribute("aria-pressed",String(activeCategory===c.id));b.addEventListener("click",()=>{activeCategory=c.id;nav();render();goMenu()});area.append(b)}}}}
 }
 function product(i){
@@ -50,7 +52,7 @@ function render(){
    if(activeCategory!=="all"&&c.id!==activeCategory)continue;
    const items=c.items.filter(i=>matches(i,c,s,tokens));
    if(!items.length)continue;
-   const category=el("div","category"),grid=el("div","products");grid.append(...items.map(product));category.append(el("h3","",c.name),grid);section.append(category);sectionCount+=items.length;
+   const category=el("div","category"),grid=el("div","products");grid.append(...items.map(product));const heading=el("h3","",c.name);if(network)heading.append(el("span","category-count",String(items.length)));category.append(heading,grid);section.append(category);sectionCount+=items.length;
   }
   if(sectionCount){frag.append(section);count+=sectionCount;}
  }
@@ -74,11 +76,14 @@ function initNetwork(source){
    items.get(p.categoryId).push({...p,price});
   }
   data={currency:source.currency,sections:source.sections,categories:source.categories.map(c=>({...c,items:items.get(c.id)||[]})),verification:{count:Object.keys(store.prices).length}};
-  validate(data);currentStore=store;selected="all";activeCategory="all";$("search").value="";$("store-label").textContent=store.name;$("store-eyebrow").textContent=store.name;document.title="Venezia — "+store.name+" · Carte";nav();render();feature(store, index);$("wifi-button").hidden=store.id!=="maarif";syncSearch();
+  validate(data);currentStore=store;selected="all";activeCategory="all";$("search").value="";$("store-label").textContent=store.name;$("store-eyebrow").textContent=store.name;document.title="Venezia — "+store.name+" · Carte";nav();render();feature(store, index);updateHero(store,index);$("wifi-button").hidden=store.id!=="maarif";syncSearch();
  }
  openStore(requested);
  picker.addEventListener("change",()=>{try{openStore(picker.value);const url=new URL(location.href);url.searchParams.set("store",picker.value);history.replaceState(null,"",url)}catch(e){$("menu").replaceChildren();$("status").textContent="La carte est temporairement indisponible.";console.error(e)}});
 }
+function setView(value){compact=value;document.body.classList.toggle("compact-menu",compact);const b=$("view-toggle");if(b){b.textContent=compact?"Vue photos":"Vue compacte";b.setAttribute("aria-pressed",String(compact));}try{localStorage.setItem("venezia-menu-compact",compact?"1":"0")}catch{}}
+function addMenuControls(){const line=document.querySelector(".count-line"),b=el("button","view-toggle","Vue compacte");b.id="view-toggle";b.type="button";b.addEventListener("click",()=>setView(!compact));line.append(b);let pref=false;try{pref=localStorage.getItem("venezia-menu-compact")==="1"}catch{}setView(pref)}
+function updateHero(store,index){const photo=document.querySelector(".hero-photo"),img=photo?.querySelector("img"),label=photo?.querySelector("span");if(!photo||!img||!label)return;const preferred="glaces-coupes-signature-coupe-florence",available=Object.keys(store.prices);const p=[preferred,...available].filter(id=>Object.hasOwn(store.prices,id)).map(id=>index.get(id)).find(p=>p?.image&&/^\/Menu-Maarif\/Images\/[a-zA-Z0-9_-]+\/[a-zA-Z0-9_-]+\.webp$/.test(p.image));photo.hidden=!p;document.querySelector(".experience-hero").classList.toggle("hero-text-only",!p);if(p){img.src=p.image;img.alt=p.name;label.textContent=p.name;}$("glaces").hidden=!data.categories.some(c=>c.sectionId==="glaces"&&c.items.length)}
 function feature(store,index){
  const ids=["petit-dejeuner-brunch-brunch-bien-etre","glaces-cremes-glacees-boule-de-glace-pistache","gourmandise-desserts-fondant-gourmet","boissons-chaudes-specialites-spanish-latte","boissons-fraiches-jus-frais-jus-orange-presse"];
  const area=$("featured");area.replaceChildren();
@@ -88,6 +93,7 @@ function feature(store,index){
 function showProduct(i){const d=$("product-dialog"),content=$("detail-content");if(!d||!content)return;content.replaceChildren();if(/^\/Menu-Maarif\/Images\/[a-zA-Z0-9_-]+\/[a-zA-Z0-9_-]+\.webp$/.test(i.image)){const img=el("img","detail-photo");img.src=i.image;img.alt=i.name;img.addEventListener("error",()=>img.remove(),{once:true});content.append(img)}const body=el("div","detail-body"),title=el("h2","",i.name);title.id="detail-title";body.append(title,el("strong","detail-price",fmt.format(i.price)+" DH"));if(i.description)body.append(el("p","",i.description));if(i.tech?.composition&&i.tech.composition!==i.description)body.append(el("h3","","Composition"),el("p","",i.tech.composition));if(i.tech?.contains)body.append(el("p","", "Ingrédients mentionnés : "+i.tech.contains));body.append(el("p","allergen-note",i.tech?.allergens?"Allergènes renseignés : "+i.tech.allergens:"Allergènes non renseignés — demandez confirmation à notre équipe."));if(i.tech?.source?.includes("recette non détaillée"))body.append(el("p","allergen-note","Recette détaillée non disponible."));content.append(body);d.showModal();}
 function syncSearch(){if(!network)return;const searching=searchTokens($("search").value).length>0;$("clear-search").hidden=!$("search").value;document.body.classList.toggle("is-searching",searching);$("feature-section").hidden=searching||!$("featured").children.length;}
 function bindNetwork(){
+ addMenuControls();
  const go=id=>{$("search").value="";syncSearch();selectUniverse(id)};
  $("explore").addEventListener("click",()=>go("all"));$("glaces").addEventListener("click",()=>go("glaces"));
  $("reset").addEventListener("click",()=>{selected="all";activeCategory="all";$("search").value="";syncSearch();nav();render();window.scrollTo({top:0,behavior:reduceMotion()?"instant":"smooth"})});
@@ -103,9 +109,9 @@ async function init(){try{
  const response=await fetch(document.body.dataset.catalog,{cache:"no-cache"});if(!response.ok)throw Error("HTTP "+response.status);
  const source=await response.json();
  if(document.body.dataset.network==="true"){initNetwork(source);bindNetwork();}else{data=source;validate(data);nav();render();}
- $("search").addEventListener("input",()=>{if(network){selected="all";activeCategory="all";syncSearch();nav()}render()});
- if(network)$("search").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();$("search").blur();goMenu()}});
- }catch(e){$("status").textContent="La carte est temporairement indisponible.";console.error(e);}
+ $("search").addEventListener("input",()=>{clearTimeout(searchTimer);if(network){selected="all";activeCategory="all";syncSearch();nav();searchTimer=setTimeout(render,100)}else render()});
+ if(network)$("search").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();clearTimeout(searchTimer);render();$("search").blur();goMenu()}});
+ }catch(e){$("status").textContent="La carte est temporairement indisponible.";if(network){const box=el("div","empty-menu");box.append(el("h3","","Impossible de charger la carte"),el("p","","Vérifiez votre connexion puis réessayez."));const retry=el("button","outline","Réessayer");retry.type="button";retry.addEventListener("click",()=>location.reload());box.append(retry);$("menu").replaceChildren(box)}console.error(e);}
 }
 init();
 })();
