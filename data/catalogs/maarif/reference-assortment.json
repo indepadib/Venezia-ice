@@ -1,0 +1,879 @@
+{
+  "store": "maarif",
+  "currency": "MAD",
+  "source": "Venezia-ice-main 7.zip / Menu-Maarif/index.html",
+  "sourceDate": "2026-12-01",
+  "status": "reference-price-assortment-not-published",
+  "categories": [
+    {
+      "id": "petit-dejeuner-brunch",
+      "items": [
+        {
+          "id": "petit-dejeuner-brunch-brunch-bien-etre",
+          "price": 119
+        },
+        {
+          "id": "petit-dejeuner-brunch-le-brunch-signature",
+          "price": 159
+        }
+      ]
+    },
+    {
+      "id": "petit-dejeuner-formules",
+      "items": [
+        {
+          "id": "petit-dejeuner-formules-lexpress",
+          "price": 39
+        },
+        {
+          "id": "petit-dejeuner-formules-petit-dej-venezia-kids",
+          "price": 49
+        },
+        {
+          "id": "petit-dejeuner-formules-le-francais",
+          "price": 59
+        },
+        {
+          "id": "petit-dejeuner-formules-le-gourmand",
+          "price": 79
+        },
+        {
+          "id": "petit-dejeuner-formules-le-beldi",
+          "price": 89
+        },
+        {
+          "id": "petit-dejeuner-formules-l-anglais",
+          "price": 89
+        }
+      ]
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes",
+      "items": [
+        {
+          "id": "petit-dejeuner-oeufs-and-omelettes-omelette-au-khlie",
+          "price": 40
+        },
+        {
+          "id": "petit-dejeuner-oeufs-and-omelettes-omelette-champignons",
+          "price": 40
+        },
+        {
+          "id": "petit-dejeuner-oeufs-and-omelettes-omelette-fromage",
+          "price": 40
+        }
+      ]
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte",
+      "items": [
+        {
+          "id": "petit-dejeuner-a-la-carte-chia-pudding",
+          "price": 35
+        },
+        {
+          "id": "petit-dejeuner-a-la-carte-pancake-au-chocolat",
+          "price": 35
+        },
+        {
+          "id": "petit-dejeuner-a-la-carte-pancake-au-framboise",
+          "price": 35
+        },
+        {
+          "id": "petit-dejeuner-a-la-carte-croissant-sale-gourmand",
+          "price": 40
+        }
+      ]
+    },
+    {
+      "id": "petit-dejeuner-paniers-pain-viennoiserie",
+      "items": [
+        {
+          "id": "petit-dejeuner-paniers-pain-viennoiserie-panier-viennoiserie",
+          "price": 15
+        },
+        {
+          "id": "petit-dejeuner-paniers-pain-viennoiserie-panier-du-boulanger",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "id": "menu-midi-burger",
+      "items": [
+        {
+          "id": "menu-midi-burger-burger-gourmet-classique",
+          "price": 85
+        },
+        {
+          "id": "menu-midi-burger-burger-crispy-chicken",
+          "price": 85
+        },
+        {
+          "id": "menu-midi-burger-burger-le-supreme",
+          "price": 105
+        }
+      ]
+    },
+    {
+      "id": "menu-midi-croque-monsieur",
+      "items": [
+        {
+          "id": "menu-midi-croque-monsieur-croque-monsieur",
+          "price": 65
+        }
+      ]
+    },
+    {
+      "id": "menu-midi-entrees",
+      "items": [
+        {
+          "id": "menu-midi-entrees-salade-nicoise",
+          "price": 69
+        },
+        {
+          "id": "menu-midi-entrees-salade-cesar",
+          "price": 79
+        },
+        {
+          "id": "menu-midi-entrees-salade-quinoa",
+          "price": 89
+        }
+      ]
+    },
+    {
+      "id": "menu-midi-kids",
+      "items": [
+        {
+          "id": "menu-midi-kids-kids-venezia-kids-burger",
+          "price": 55
+        },
+        {
+          "id": "menu-midi-kids-kids-venezia-kids-pizza",
+          "price": 55
+        }
+      ]
+    },
+    {
+      "id": "menu-midi-pastas",
+      "items": [
+        {
+          "id": "menu-midi-pastas-linguine-bolognaise",
+          "price": 75
+        },
+        {
+          "id": "menu-midi-pastas-penne-bolognaise",
+          "price": 75
+        },
+        {
+          "id": "menu-midi-pastas-spaghetti-bolognaise",
+          "price": 75
+        },
+        {
+          "id": "menu-midi-pastas-linguine-alfredo",
+          "price": 80
+        },
+        {
+          "id": "menu-midi-pastas-penne-alfredo",
+          "price": 80
+        },
+        {
+          "id": "menu-midi-pastas-spaghetti-alfredo",
+          "price": 80
+        },
+        {
+          "id": "menu-midi-pastas-linguine-frutti-di-mare",
+          "price": 85
+        },
+        {
+          "id": "menu-midi-pastas-penne-frutti-di-mare",
+          "price": 85
+        },
+        {
+          "id": "menu-midi-pastas-spaghetti-frutti-di-mare",
+          "price": 85
+        }
+      ]
+    },
+    {
+      "id": "menu-midi-pizzas",
+      "items": [
+        {
+          "id": "menu-midi-pizzas-pizzas-margherita",
+          "price": 60
+        },
+        {
+          "id": "menu-midi-pizzas-pizza-italienne",
+          "price": 70
+        },
+        {
+          "id": "menu-midi-pizzas-pizzas-al-tonno",
+          "price": 70
+        },
+        {
+          "id": "menu-midi-pizzas-pizzas-bismarck",
+          "price": 80
+        },
+        {
+          "id": "menu-midi-pizzas-pizzas-poulet",
+          "price": 80
+        },
+        {
+          "id": "menu-midi-pizzas-pizzas-frutti-di-mare",
+          "price": 90
+        }
+      ]
+    },
+    {
+      "id": "menu-midi-sandwich",
+      "items": [
+        {
+          "id": "menu-midi-sandwich-sandwich-campagnard",
+          "price": 65
+        },
+        {
+          "id": "menu-midi-sandwich-sandwich-kefta",
+          "price": 65
+        },
+        {
+          "id": "menu-midi-sandwich-sandwich-poulet",
+          "price": 65
+        },
+        {
+          "id": "menu-midi-sandwich-menu-midi",
+          "price": 79
+        },
+        {
+          "id": "menu-midi-sandwich-sandwich-tuna-fraicheur",
+          "price": 65
+        }
+      ]
+    },
+    {
+      "id": "snacking-crepe-salee",
+      "items": [
+        {
+          "id": "snacking-crepe-salee-crepe-salee-parisienne",
+          "price": 59
+        },
+        {
+          "id": "snacking-crepe-salee-crepe-salee-forestiere",
+          "price": 69
+        },
+        {
+          "id": "snacking-crepe-salee-crepe-salee-scandinave",
+          "price": 79
+        },
+        {
+          "id": "snacking-crepe-salee-crepe-3-fromages",
+          "price": 59
+        }
+      ]
+    },
+    {
+      "id": "snacking-crepes-sucre",
+      "items": [
+        {
+          "id": "snacking-crepes-sucre-crepe-confiture",
+          "price": 39
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-nutella",
+          "price": 59
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-caramelo",
+          "price": 65
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-citron",
+          "price": 65
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-ferrero",
+          "price": 79
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-pistachio",
+          "price": 79
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-venezia",
+          "price": 79
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-supreme",
+          "price": 85
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-nature",
+          "price": 39
+        },
+        {
+          "id": "snacking-crepes-sucre-crepe-miel",
+          "price": 39
+        }
+      ]
+    },
+    {
+      "id": "glaces-coupes-signature",
+      "items": [
+        {
+          "id": "glaces-coupes-signature-coupe-bambino",
+          "price": 45
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-capri",
+          "price": 75
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-florence",
+          "price": 75
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-milano",
+          "price": 75
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-portofino",
+          "price": 75
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-roma",
+          "price": 75
+        },
+        {
+          "id": "glaces-coupes-signature-coupe-gran-venezia",
+          "price": 135
+        }
+      ]
+    },
+    {
+      "id": "glaces-cremes-glacees",
+      "items": [
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-cafe",
+          "price": 25
+        },
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-caramel",
+          "price": 25
+        },
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-chocolat",
+          "price": 25
+        },
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-noisette",
+          "price": 25
+        },
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-pistache",
+          "price": 25
+        },
+        {
+          "id": "glaces-cremes-glacees-boule-de-glace-vanille",
+          "price": 25
+        }
+      ]
+    },
+    {
+      "id": "glaces-parfums-speciaux",
+      "items": [
+        {
+          "id": "glaces-parfums-speciaux-boule-de-glace-cherry-mania",
+          "price": 25
+        },
+        {
+          "id": "glaces-parfums-speciaux-boule-de-glace-cookies",
+          "price": 25
+        },
+        {
+          "id": "glaces-parfums-speciaux-boule-de-glace-dolce-latte",
+          "price": 25
+        },
+        {
+          "id": "glaces-parfums-speciaux-boule-de-glace-ferrero",
+          "price": 25
+        },
+        {
+          "id": "glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-des-bois",
+          "price": 25
+        }
+      ]
+    },
+    {
+      "id": "glaces-sorbets",
+      "items": [
+        {
+          "id": "glaces-sorbets-boule-de-glace-ananas",
+          "price": 25
+        },
+        {
+          "id": "glaces-sorbets-boule-de-glace-fraise",
+          "price": 25
+        },
+        {
+          "id": "glaces-sorbets-boule-de-glace-framboise",
+          "price": 25
+        },
+        {
+          "id": "glaces-sorbets-boule-de-glace-mangue",
+          "price": 25
+        }
+      ]
+    },
+    {
+      "id": "gourmandise-desserts",
+      "items": [
+        {
+          "id": "gourmandise-desserts-tiramisu",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-desserts-panacota",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-desserts-cookie-gourmet",
+          "price": 55
+        },
+        {
+          "id": "gourmandise-desserts-parfait-yaourt-fruit-des-bois",
+          "price": 55
+        },
+        {
+          "id": "gourmandise-desserts-fondant-gourmet",
+          "price": 55
+        },
+        {
+          "id": "gourmandise-desserts-salade-fraicheur",
+          "price": 45
+        }
+      ]
+    },
+    {
+      "id": "gourmandise-moelleux",
+      "items": [
+        {
+          "id": "gourmandise-moelleux-macaron",
+          "price": 9
+        },
+        {
+          "id": "gourmandise-moelleux-muffin-chocolat",
+          "price": 25
+        },
+        {
+          "id": "gourmandise-moelleux-muffin-citron",
+          "price": 25
+        },
+        {
+          "id": "gourmandise-moelleux-muffin-vanille",
+          "price": 25
+        },
+        {
+          "id": "gourmandise-moelleux-cookie-chocolat",
+          "price": 30
+        },
+        {
+          "id": "gourmandise-moelleux-cookie-vanille",
+          "price": 30
+        },
+        {
+          "id": "gourmandise-moelleux-cookie-chocolat-amande",
+          "price": 30
+        },
+        {
+          "id": "gourmandise-moelleux-cookier-chocolat-dark-white",
+          "price": 30
+        },
+        {
+          "id": "gourmandise-moelleux-cookier-triple-chocolat",
+          "price": 30
+        },
+        {
+          "id": "gourmandise-moelleux-brownie",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-moelleux-fondant-chocolat",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-moelleux-moelleux",
+          "price": 35
+        }
+      ]
+    },
+    {
+      "id": "gourmandise-tarte",
+      "items": [
+        {
+          "id": "gourmandise-tarte-tarte-amandes",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-tarte-tarte-citron-meringuee",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-tarte-tarte-kunafah",
+          "price": 35
+        }
+      ]
+    },
+    {
+      "id": "gourmandise-patisseries",
+      "items": [
+        {
+          "id": "gourmandise-patisseries-brazilia",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-patisseries-cheesecake-citron",
+          "price": 45
+        },
+        {
+          "id": "gourmandise-patisseries-cheesecake-fruits-rouges",
+          "price": 45
+        },
+        {
+          "id": "gourmandise-patisseries-opera",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-patisseries-foret-noire",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-patisseries-casino-de-venize",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-patisseries-merveilleux-praline",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-patisseries-roule-au-chocolat",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-patisseries-fingers-chocolat",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-patisseries-royal-chocolat",
+          "price": 35
+        },
+        {
+          "id": "gourmandise-patisseries-charlotte-fruits-rouges",
+          "price": 45
+        }
+      ]
+    },
+    {
+      "id": "boissons-chaudes-cafe",
+      "items": [
+        {
+          "id": "boissons-chaudes-cafe-cafe-americain",
+          "price": 29
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-espresso",
+          "price": 25
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-cortado",
+          "price": 28
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-ness-ness",
+          "price": 28
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-cappuccino-italien",
+          "price": 30
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-creme",
+          "price": 30
+        },
+        {
+          "id": "boissons-chaudes-cafe-cafe-moka",
+          "price": 35
+        },
+        {
+          "id": "boissons-chaudes-cafe-double-espresso",
+          "price": 40
+        }
+      ]
+    },
+    {
+      "id": "boissons-chaudes-lait",
+      "items": [
+        {
+          "id": "boissons-chaudes-lait-lait-chocolat-chaud",
+          "price": 35
+        },
+        {
+          "id": "boissons-chaudes-lait-lait-chaud-froid",
+          "price": 25
+        }
+      ]
+    },
+    {
+      "id": "boissons-chaudes-specialites",
+      "items": [
+        {
+          "id": "boissons-chaudes-specialites-cafe-aromatise",
+          "price": 30
+        },
+        {
+          "id": "boissons-chaudes-specialites-caramel-macchiato",
+          "price": 35
+        },
+        {
+          "id": "boissons-chaudes-specialites-flat-white",
+          "price": 35
+        },
+        {
+          "id": "boissons-chaudes-specialites-spanish-latte",
+          "price": 35
+        },
+        {
+          "id": "boissons-chaudes-specialites-affogato",
+          "price": 40
+        },
+        {
+          "id": "boissons-chaudes-specialites-chocolat-chaud-venezia",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": "boissons-chaudes-the",
+      "items": [
+        {
+          "id": "boissons-chaudes-the-the-a-la-menthe",
+          "price": 25
+        },
+        {
+          "id": "boissons-chaudes-the-the-infusion",
+          "price": 30
+        },
+        {
+          "id": "boissons-chaudes-the-verveine",
+          "price": 25
+        }
+      ]
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace",
+      "items": [
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-americano",
+          "price": 39
+        },
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-latte",
+          "price": 39
+        },
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-caramel-macchiato",
+          "price": 39
+        },
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-spanish-latte",
+          "price": 39
+        },
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-nutella-latte",
+          "price": 49
+        },
+        {
+          "id": "boissons-fraiches-cafe-glace-iced-pistachio-latte",
+          "price": 49
+        }
+      ]
+    },
+    {
+      "id": "boissons-fraiches-cocktail",
+      "items": [
+        {
+          "id": "boissons-fraiches-cocktail-cocktail-lenergetique",
+          "price": 69
+        },
+        {
+          "id": "boissons-fraiches-cocktail-virgin-mojito-fruit-de-la-passion",
+          "price": 70
+        },
+        {
+          "id": "boissons-fraiches-cocktail-virgin-mojito-nature",
+          "price": 60
+        },
+        {
+          "id": "boissons-fraiches-cocktail-cocktail-pina-colada",
+          "price": 70
+        },
+        {
+          "id": "boissons-fraiches-cocktail-dolce-vita",
+          "price": 70
+        },
+        {
+          "id": "boissons-fraiches-cocktail-sunrise-tropical",
+          "price": 70
+        },
+        {
+          "id": "boissons-fraiches-cocktail-cocktail-hawaii",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "boissons-fraiches-eau",
+      "items": [
+        {
+          "id": "boissons-fraiches-eau-eau-gazeuse-50cl",
+          "price": 18
+        },
+        {
+          "id": "boissons-fraiches-eau-eau-plate-50cl",
+          "price": 18
+        }
+      ]
+    },
+    {
+      "id": "boissons-fraiches-jus-frais",
+      "items": [
+        {
+          "id": "boissons-fraiches-jus-frais-jus-citron",
+          "price": 35
+        },
+        {
+          "id": "boissons-fraiches-jus-frais-jus-orange-presse",
+          "price": 35
+        },
+        {
+          "id": "boissons-fraiches-jus-frais-detox",
+          "price": 49
+        },
+        {
+          "id": "boissons-fraiches-jus-frais-detox-tonic",
+          "price": 49
+        },
+        {
+          "id": "boissons-fraiches-jus-frais-jus-de-fruits",
+          "price": 55
+        },
+        {
+          "id": "boissons-fraiches-jus-frais-smoothie",
+          "price": 69
+        }
+      ]
+    },
+    {
+      "id": "boissons-fraiches-milkshake",
+      "items": [
+        {
+          "id": "boissons-fraiches-milkshake-milkshake",
+          "price": 60
+        },
+        {
+          "id": "boissons-fraiches-milkshake-oreo-shake",
+          "price": 65
+        },
+        {
+          "id": "boissons-fraiches-milkshake-milkshake-espresso-shake",
+          "price": 65
+        },
+        {
+          "id": "boissons-fraiches-milkshake-milkshake-pistache-milano",
+          "price": 65
+        }
+      ]
+    },
+    {
+      "id": "boissons-fraiches-soda",
+      "items": [
+        {
+          "id": "boissons-fraiches-soda-coca-cola",
+          "price": 25
+        },
+        {
+          "id": "boissons-fraiches-soda-coca-cola-light",
+          "price": 25
+        },
+        {
+          "id": "boissons-fraiches-soda-coca-cola-zero",
+          "price": 25
+        },
+        {
+          "id": "boissons-fraiches-soda-fanta-citron",
+          "price": 25
+        },
+        {
+          "id": "boissons-fraiches-soda-fanta-orange",
+          "price": 25
+        },
+        {
+          "id": "boissons-fraiches-soda-huwai",
+          "price": 25
+        },
+        {
+          "id": "boissons-fraiches-soda-ice-tea",
+          "price": 25
+        },
+        {
+          "id": "boissons-fraiches-soda-orangina",
+          "price": 25
+        },
+        {
+          "id": "boissons-fraiches-soda-poms",
+          "price": 25
+        },
+        {
+          "id": "boissons-fraiches-soda-schweppes-citron",
+          "price": 25
+        },
+        {
+          "id": "boissons-fraiches-soda-schweppes-tonic",
+          "price": 25
+        },
+        {
+          "id": "boissons-fraiches-soda-sprite",
+          "price": 25
+        }
+      ]
+    },
+    {
+      "id": "formules-offre-gourmande",
+      "items": [
+        {
+          "id": "formules-offre-gourmande-pause-gourmande",
+          "price": 55
+        }
+      ]
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish",
+      "items": [
+        {
+          "id": "accompagnements-and-supplements-supplements-in-dish-amande",
+          "price": 10
+        },
+        {
+          "id": "accompagnements-and-supplements-supplements-in-dish-creme-chantilly",
+          "price": 10
+        },
+        {
+          "id": "accompagnements-and-supplements-supplements-in-dish-noisette",
+          "price": 10
+        },
+        {
+          "id": "accompagnements-and-supplements-supplements-in-dish-noix",
+          "price": 10
+        }
+      ]
+    }
+  ]
+}
