@@ -76,3 +76,8 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 
 ### Audit V7.3 — corrections
 - Cache-busting du moteur client corrigé; brouillon déjà publié ignoré à la reconnexion, abandon explicite avec contrôle ETag, blocage des interactions pendant la publication pour éviter une perte d'éditions locales. Les fichiers de référence n'ont pas été modifiés.
+
+## V7.4 — diffusion QR et raccordement des anciens menus
+- 12 entrées historiques vérifiées dans le dépôt. 12 adresses stables /m/{id}, redirections exactes 302 forcées vers le moteur commun (36 règles), sans capture des images. Les HTML historiques restent dans Git et le retour arrière consiste à retirer les règles. Les anciens QR utilisant d'autres domaines ne sont pas couverts.
+- Génération PNG 768 px et SVG avec marge de 4 modules, sans service QR externe. Écran administrateur avec recherche, lien, copie, téléchargements et impression A4. Pas d'invocation ou stockage supplémentaire à chaque QR créé.
+- Raccordement de production de test sur demande du responsable; 11 assortiments hors Maârif restent non validés métier. Contrôle des URLs réelles et scan physique nécessaires avant impression en série.
