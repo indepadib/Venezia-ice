@@ -48,3 +48,83 @@ jobs:
         run: |
           python3 scripts/check-maarif.py
           python3 scripts/build-public-catalog.py --check --check-reference
+
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install isolated browser test dependencies
+        run: |
+          npm install --prefix /tmp/venezia-browser --no-audit --no-fund playwright@1.56.1
+          /tmp/venezia-browser/node_modules/.bin/playwright install chromium
+      - name: Browser smoke test and visual evidence
+        run: |
+          mkdir -p /tmp/venezia-evidence
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/venezia-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/menus/preview.html >/dev/null && break; sleep 1; done
+          cat >/tmp/venezia-browser/smoke.cjs <<'JS'
+          const { chromium } = require('playwright');
+          const assert = require('node:assert/strict');
+          const url = 'http://127.0.0.1:8765/menus/preview.html?store=maarif';
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            try {
+              for(const width of [320,390,768,1440]){
+                const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
+                const errors=[];
+                page.on('pageerror',e=>errors.push(e.message));
+                await page.goto(url);
+                await page.waitForFunction(()=>document.querySelectorAll('#menu .product').length===175);
+                assert.equal(await page.locator('#gallery-items .gallery-tile').count(),9);
+                assert.equal(await page.locator('#store-picker option').count(),12);
+                const bounds=await page.evaluate(()=>({viewport:innerWidth,document:document.documentElement.scrollWidth}));
+                assert.ok(bounds.document<=bounds.viewport+1,'Horizontal overflow at '+width+': '+JSON.stringify(bounds));
+                assert.equal(await page.locator('.hero-photo img').evaluate(i=>i.complete&&i.naturalWidth>0),true);
+                await page.screenshot({path:'/tmp/venezia-evidence/menu-'+width+'.png'});
+                await page.locator('#gallery-items .gallery-tile').first().click();
+                assert.ok(await page.locator('#menu .product').count()<175);
+                await page.locator('#search').fill('brunch bien');
+                await page.waitForFunction(()=>document.querySelectorAll('#menu .product').length===1);
+                const card=page.locator('#menu .product').first();
+                assert.match(await card.innerText(),/119\s*DH/);
+                await card.locator('.view-product').click();
+                await page.locator('#product-dialog[open]').waitFor();
+                await page.locator('#product-dialog .select-item').click();
+                await page.locator('#detail-close').click();
+                await page.locator('#selection-bar').click();
+                await page.locator('#selection-dialog[open]').waitFor();
+                assert.match(await page.locator('#selection-dialog-total').innerText(),/119\s*DH/);
+                await page.locator('#selection-dialog .quantity-control button').last().click();
+                assert.match(await page.locator('#selection-dialog-total').innerText(),/238\s*DH/);
+                await page.screenshot({path:'/tmp/venezia-evidence/selection-'+width+'.png'});
+                await page.locator('#selection-close').click();
+                await page.reload();
+                await page.locator('#selection-bar').waitFor();
+                assert.match(await page.locator('#selection-total').innerText(),/238\s*DH/);
+                await page.locator('#store-picker').selectOption('tahiti');
+                await page.waitForFunction(()=>document.querySelectorAll('#menu .product').length===261);
+                assert.equal(await page.locator('#selection-bar').isVisible(),false);
+                await page.locator('#view-toggle').click();
+                assert.equal(await page.locator('body').evaluate(b=>b.classList.contains('compact-menu')),true);
+                assert.deepEqual(errors,[]);
+                await page.close();
+                console.log('PASS browser '+width+'px: catalog, overflow, search, details, selection, store switch.');
+              }
+            } finally { await browser.close(); }
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+          node /tmp/venezia-browser/smoke.cjs
+      - name: Upload visual evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: venezia-browser-evidence
+          path: /tmp/venezia-evidence/
+          retention-days: 5
+          if-no-files-found: ignore
