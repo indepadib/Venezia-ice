@@ -1,4 +1,5 @@
 // Pure validation and projection; also used by automated tests.
+import {preparePhoto} from './catalog-photo.mjs';
 export function prepareRelease(master, baseline, changes, productChanges=[]) {
  if(master.schemaVersion!==1||baseline.schemaVersion!==1||master.currency!=="MAD"||baseline.currency!=="MAD")throw Error("Schéma invalide");
  if(!Array.isArray(changes)||!Array.isArray(productChanges)||(!changes.length&&!productChanges.length)||changes.length>10000||productChanges.length>500)throw Error("Liste de modifications invalide");
@@ -6,13 +7,13 @@ export function prepareRelease(master, baseline, changes, productChanges=[]) {
  if(products.size!==master.products.length||categories.size!==master.categories.length||sections.size!==master.sections.length)throw Error("Identifiants dupliqués");
  const internal=new Set(master.products.filter(p=>categories.get(p.categoryId)?.sectionId==="personnel").map(p=>p.id));
  const nextMaster=structuredClone(master);
- const mutable=new Map(nextMaster.products.map(p=>[p.id,p])),edited=new Set();
+ const mutable=new Map(nextMaster.products.map(p=>[p.id,p])),edited=new Set(),assets=new Map();let photoBudget=0;
  const limits={name:180,description:2000,composition:4000,contains:2000,allergens:1000,source:500};
  for(const edit of productChanges){
   if(!edit||typeof edit!=="object"||Array.isArray(edit)||!mutable.has(edit.id)||internal.has(edit.id)||edited.has(edit.id))throw Error("Fiche inconnue, interne ou dupliquée");
-  if(Object.keys(edit).some(k=>k!=="id"&&!Object.hasOwn(limits,k)))throw Error("Champ produit non autorisé");
+  if(Object.keys(edit).some(k=>k!=="id"&&k!=="photoData"&&!Object.hasOwn(limits,k)))throw Error("Champ produit non autorisé");
   const p=mutable.get(edit.id),before=JSON.stringify(p);
-  for(const [k,v] of Object.entries(edit)){if(k==="id")continue;if(typeof v!=="string"||v.length>limits[k]||v!==v.trim()||k==="name"&&!v)throw Error("Contenu produit invalide : "+k);
+  for(const [k,v] of Object.entries(edit)){if(k==="id")continue;if(k==="photoData"){const asset=preparePhoto(v);photoBudget+=v.length;if(photoBudget>850000)throw Error("Brouillon photo trop volumineux : enregistrez en plusieurs lots");p.image="/"+asset.path;p.imageStatus="approved-source";assets.set(asset.path,asset);continue}if(typeof v!=="string"||v.length>limits[k]||v!==v.trim()||k==="name"&&!v)throw Error("Contenu produit invalide : "+k);
    if(k==="name"||k==="description")p[k]=v;else{p.tech={...(p.tech||{}),[k]:v};}
   }
   if(JSON.stringify(p)===before)throw Error("Fiche sans modification");
@@ -37,5 +38,5 @@ export function prepareRelease(master, baseline, changes, productChanges=[]) {
  for(const p of products.values())if(!categories.has(p.categoryId)||typeof p.name!=="string"||!p.name||typeof p.description!=="string")throw Error("Produit invalide");
  const publicProducts=nextMaster.products.filter(p=>!internal.has(p.id)),publicIds=new Set(publicProducts.map(p=>p.id));
  const preview={schemaVersion:1,currency:"MAD",sections:master.sections.filter(s=>s.id!=="personnel"),categories:master.categories.filter(c=>c.sectionId!=="personnel"),products:publicProducts.map(({id,categoryId,name,description,tech,contentStatus,image,imageStatus})=>({id,categoryId,name,description,...(tech&&contentStatus!=="legacy-needs-review"?{tech:{composition:tech.composition||"",contains:tech.contains||"",allergens:tech.allergens||"",source:tech.source||""}}:{}),...(imageStatus==="approved-source"&&typeof image==="string"&&image.startsWith("/Menu-Maarif/Images/")?{image}:{})})),stores:next.stores.map(s=>({id:s.id,name:s.name,menuPath:s.menuPath,prices:Object.fromEntries(Object.entries(s.listings).filter(([id,l])=>l.visible&&publicIds.has(id)).map(([id,l])=>[id,l.price]))}))};
- return {next,master:nextMaster,preview,count:seen.size+edited.size};
+ return {next,master:nextMaster,preview,assets:[...assets.values()],count:seen.size+edited.size};
 }

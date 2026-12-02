@@ -63,3 +63,8 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 ## V7.1 — autorisation administrateur
 - La connexion réussie suivie d'un refus ne permettait pas de distinguer session absente et rôle absent. Messages séparés.
 - Une seule politique serveur commune au contrôle de session et à l'API catalogue : rôle Identity venezia-admin ou adresse exacte présente dans VENEZIA_ADMIN_EMAILS (configuration Functions). Une session Identity authentifiée reste obligatoire, aucun accès anonyme ou par domaine générique. Tests de refus des utilisateurs non autorisés ajoutés.
+
+## V7.2 — photographie produit
+- Ajout/remplacement depuis la fiche réseau, formats JPG/PNG/WebP convertis et comprimés en WebP sans recadrage. Prévisualisation, annulation, export/import de brouillon, contrôle des écarts. Les photos approuvées restent inchangées jusqu'à validation.
+- Serveur: validation structure RIFF/WebP et tailles, noms de fichiers dérivés de SHA-256, écriture des blobs et de la projection dans un commit de brouillon unique. Aucun chargement d'URL arbitraire. Limite 450 ko par fichier, budget de requête contrôlé. Pas de nouvelle dépendance ou tâche planifiée.
+- Sans les paramètres GitHub de publication, l'export de brouillon demeure le mode disponible; la sauvegarde serveur et le rendu sur navigateur restent à tester. Un contrôle visuel humain du contenu de chaque photo est requis avant fusion.

@@ -33,7 +33,8 @@ export default async function handler(req){
   if(!payload||payload.version!==sha)return reply({error:"Version obsolète : recharger avant de modifier"},409);
   let release;try{release=prepareRelease(master,books,payload.changes,payload.productChanges??[])}catch(e){return reply({error:e.message},422)}
   const parent=await github(token,"/git/commits/"+sha);
-  const tree=await github(token,"/git/trees","POST",{base_tree:parent.tree.sha,tree:[{path:"data/catalogs/master.json",mode:"100644",type:"blob",content:JSON.stringify(release.master,null,2)+"\n"},{path:"data/catalogs/store-pricebooks.json",mode:"100644",type:"blob",content:JSON.stringify(release.next,null,2)+"\n"},{path:"data/previews/network-menu.json",mode:"100644",type:"blob",content:JSON.stringify(release.preview)+"\n"}]});
+  const imageEntries=[];for(const asset of release.assets){const blob=await github(token,"/git/blobs","POST",{content:asset.base64,encoding:"base64"});imageEntries.push({path:asset.path,mode:"100644",type:"blob",sha:blob.sha})}
+  const tree=await github(token,"/git/trees","POST",{base_tree:parent.tree.sha,tree:[...imageEntries,{path:"data/catalogs/master.json",mode:"100644",type:"blob",content:JSON.stringify(release.master,null,2)+"\n"},{path:"data/catalogs/store-pricebooks.json",mode:"100644",type:"blob",content:JSON.stringify(release.next,null,2)+"\n"},{path:"data/previews/network-menu.json",mode:"100644",type:"blob",content:JSON.stringify(release.preview)+"\n"}]});
   const commit=await github(token,"/git/commits","POST",{message:"catalog: "+release.count+" changement(s) en brouillon — Venezia admin "+user.id,tree:tree.sha,parents:[sha]});
   const head="venezia/release/"+randomUUID();
   // Branch and preview are saved together; never write directly to production.
