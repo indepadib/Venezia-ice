@@ -5,7 +5,9 @@ const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefine
 const norm=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const fmt=new Intl.NumberFormat("fr-MA",{maximumFractionDigits:2});
 let master,books,baseline,products,internal,selected=new Set(),mode="store",history=[];
-const serverMode=new URLSearchParams(location.search).get("mode")==="server";
+// Hosted administration always uses the authenticated API. Offline prototype is opt-in on localhost only.
+const offlineMode=["localhost","127.0.0.1","[::1]"].includes(location.hostname)&&new URLSearchParams(location.search).get("mode")==="local";
+const serverMode=!offlineMode;
 let serverVersion=null,saving=false,savedSignature=null;
 const clone=x=>JSON.parse(JSON.stringify(x));
 const current=()=>books.stores.find(s=>s.id===$("store").value);
