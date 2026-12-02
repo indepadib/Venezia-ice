@@ -1,0 +1,45 @@
+name: Venezia Maârif one-time import
+on:
+  push:
+    branches: ['venezia/reprise-p0-20261202']
+    paths: ['.venezia-import/*.json']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore verified menu bytes
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, json, pathlib
+          root = pathlib.Path.cwd()
+          parts = sorted((root / '.venezia-import').glob('*.json'))
+          assert len(parts) == 22, f'Expected 22 parts, got {len(parts)}'
+          files = {}
+          for part in parts:
+              for e in json.loads(part.read_text()):
+                  path = pathlib.PurePosixPath(e['path'])
+                  assert path.parts[0] == 'Menu-Maarif' and '..' not in path.parts and not path.is_absolute()
+                  b = base64.b64decode(e['base64'], validate=True)
+                  sha = hashlib.sha1(b'blob ' + str(len(b)).encode() + b'\0' + b).hexdigest()
+                  assert sha == e['sha'], str(path)
+                  assert path not in files, str(path)
+                  files[path] = b
+          assert len(files) == 187, f'Expected 187 files, got {len(files)}'
+          for p, b in files.items():
+              target = root / p
+              target.parent.mkdir(parents=True, exist_ok=True)
+              target.write_bytes(b)
+          for p in parts:
+              p.unlink()
+          print(f'Verified and restored {len(files)} files')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- Menu-Maarif .venezia-import
+          git commit -m 'feat: import exact Maârif reference menu and original images'
+          git push origin HEAD:venezia/reprise-p0-20261202
