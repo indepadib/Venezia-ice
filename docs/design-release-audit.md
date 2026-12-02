@@ -49,3 +49,7 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 - Validation serveur: champs autorisés uniquement, longueur et types, références internes interdites, doublons et no-op rejetés, source technique requise. Projection et référentiel sauvegardés dans le même commit de brouillon. Aucune écriture directe en production.
 - Photos existantes préservées; upload et remplacement non implémentés. Ne pas inventer des recettes ni des allergènes.
 - Tests unitaires ajoutés; exécution et authentification réelle à confirmer. CI étendue aux PR vers les branches venezia. Aucun changement des données existantes ou du hero.
+
+### Audit V6.2 — corrections
+- Les données incomplètes contiennent un objet tech vide, pas nécessairement absent : test adapté aux données réelles. Les modifications de fiche sont désormais incluses dans le filtre Modifiés et l'indicateur de ligne. Les données initiales n'ont pas été changées.
+- Vérification Netlify : les clés VENEZIA_RELEASE_GITHUB_TOKEN et VENEZIA_RELEASE_BASE_BRANCH ne sont pas présentes. L'accès et la publication authentifiés ne sont donc pas validés.
