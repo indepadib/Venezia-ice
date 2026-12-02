@@ -93,28 +93,25 @@ jobs:
                 await page.waitForFunction(()=>document.querySelectorAll('#menu .product').length===1);
                 const card=page.locator('#menu .product').first();
                 assert.match(await card.innerText(),/119\s*DH/);
-                await card.locator('.view-product').click();
+                assert.equal(await card.locator('p').count(),0);
+                assert.equal(await page.locator('#selection-bar, #selection-dialog, .select-item, [data-selection-id]').count(),0);
+                await card.locator('.product-card-link').click();
                 await page.locator('#product-dialog[open]').waitFor();
-                await page.locator('#product-dialog .select-item').click();
+                assert.match(await page.locator('#detail-title').innerText(),/Brunch/i);
+                assert.match(await page.locator('.detail-price').innerText(),/119\s*DH/);
+                assert.ok((await page.locator('#detail-content').innerText()).length>40);
+                await page.screenshot({path:'/tmp/venezia-evidence/details-'+width+'.png'});
                 await page.locator('#detail-close').click();
-                await page.locator('#selection-bar').click();
-                await page.locator('#selection-dialog[open]').waitFor();
-                assert.match(await page.locator('#selection-dialog-total').innerText(),/119\s*DH/);
-                await page.locator('#selection-dialog .quantity-control button').last().click();
-                assert.match(await page.locator('#selection-dialog-total').innerText(),/238\s*DH/);
-                await page.screenshot({path:'/tmp/venezia-evidence/selection-'+width+'.png'});
-                await page.locator('#selection-close').click();
                 await page.reload();
-                await page.locator('#selection-bar').waitFor();
-                assert.match(await page.locator('#selection-total').innerText(),/238\s*DH/);
+                await page.waitForFunction(()=>document.querySelectorAll('#menu .product').length===175);
                 await page.locator('#store-picker').selectOption('tahiti');
                 await page.waitForFunction(()=>document.querySelectorAll('#menu .product').length===261);
-                assert.equal(await page.locator('#selection-bar').isVisible(),false);
+                assert.equal(await page.locator('#selection-bar, .select-item').count(),0);
                 await page.locator('#view-toggle').click();
                 assert.equal(await page.locator('body').evaluate(b=>b.classList.contains('compact-menu')),true);
                 assert.deepEqual(errors,[]);
                 await page.close();
-                console.log('PASS browser '+width+'px: catalog, overflow, search, details, selection, store switch.');
+                console.log('PASS browser '+width+'px: catalog, overflow, search, details, read-only menu, store switch.');
               }
             } finally { await browser.close(); }
           })().catch(e=>{console.error(e);process.exitCode=1});
