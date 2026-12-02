@@ -24,7 +24,9 @@
           "image": "./Images/visuels-valides/petit-dejeuner-brunch-le-brunch-signature.webp",
           "barcode": "F02S0300000000526"
         }
-      ]
+      ],
+      "name": "Brunch",
+      "sectionId": "petit-dejeuner"
     },
     {
       "id": "petit-dejeuner-formules",
@@ -77,7 +79,9 @@
           "image": "./Images/visuels-20261201/l-anglais-09ef7d.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "Formules",
+      "sectionId": "petit-dejeuner"
     },
     {
       "id": "petit-dejeuner-oeufs-and-omelettes",
@@ -106,7 +110,9 @@
           "image": "./Images/visuels-20261201/omelette-au-choix-a86baa.webp",
           "barcode": "F02S03CP04CSP020000500"
         }
-      ]
+      ],
+      "name": "Oeufs & Omelettes",
+      "sectionId": "petit-dejeuner"
     },
     {
       "id": "petit-dejeuner-a-la-carte",
@@ -143,7 +149,9 @@
           "image": "./Images/visuels-20261201/croissant-sale-gourmand-b2fee3.webp",
           "barcode": "F02S03CP04000000666"
         }
-      ]
+      ],
+      "name": "À la carte",
+      "sectionId": "petit-dejeuner"
     },
     {
       "id": "petit-dejeuner-paniers-pain-viennoiserie",
@@ -164,7 +172,9 @@
           "image": "./Images/visuels-20261201/panier-du-boulanger-b02834.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "Paniers Pain/Viennoiserie",
+      "sectionId": "petit-dejeuner"
     },
     {
       "id": "menu-midi-burger",
@@ -193,7 +203,9 @@
           "image": "./Images/visuels-20261201/burger-supreme-180c16.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "Burger",
+      "sectionId": "menu-midi"
     },
     {
       "id": "menu-midi-croque-monsieur",
@@ -206,7 +218,9 @@
           "image": "./Images/visuels-20261201/sandwich-croque-monsieur-fc7b68.webp",
           "barcode": "F0200CM03CSM060000456"
         }
-      ]
+      ],
+      "name": "Croque Monsieur",
+      "sectionId": "menu-midi"
     },
     {
       "id": "menu-midi-entrees",
@@ -235,7 +249,9 @@
           "image": "./Images/visuels-20261201/salade-quinoa-saumon-7da23b.webp",
           "barcode": "F0200CM03CSM03GG0700730"
         }
-      ]
+      ],
+      "name": "Entrées",
+      "sectionId": "menu-midi"
     },
     {
       "id": "menu-midi-kids",
@@ -256,7 +272,9 @@
           "image": "./Images/visuels-valides/menu-midi-kids-kids-venezia-kids-pizza.webp",
           "barcode": "F0200CB02CSM040000431"
         }
-      ]
+      ],
+      "name": "Kids",
+      "sectionId": "menu-midi"
     },
     {
       "id": "menu-midi-pastas",
@@ -333,7 +351,9 @@
           "image": "./Images/visuels-valides/menu-midi-pastas-spaghetti-frutti-di-mare.webp",
           "barcode": "F0200CM02CSM02GG0600373"
         }
-      ]
+      ],
+      "name": "Pastas",
+      "sectionId": "menu-midi"
     },
     {
       "id": "menu-midi-pizzas",
@@ -386,7 +406,9 @@
           "image": "./Images/visuels-20261201/pizza-frutti-di-mare-19248f.webp",
           "barcode": "F0200CM02CSM010000384"
         }
-      ]
+      ],
+      "name": "Pizzas",
+      "sectionId": "menu-midi"
     },
     {
       "id": "menu-midi-sandwich",
@@ -431,7 +453,9 @@
           "image": "./Images/visuels-20261201/sandwich-tuna-fraicheur-92e589.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "Sandwich",
+      "sectionId": "menu-midi"
     },
     {
       "id": "snacking-crepe-salee",
@@ -468,7 +492,9 @@
           "image": "./Images/visuels-20261201/crepe-3-fromages-556e25.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "Crêpe Salée",
+      "sectionId": "snacking"
     },
     {
       "id": "snacking-crepes-sucre",
@@ -553,7 +579,9 @@
           "image": "./Images/visuels-20261201/crepe-miel-4b9d0a.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "Crêpes Sucré",
+      "sectionId": "snacking"
     },
     {
       "id": "glaces-coupes-signature",
@@ -614,7 +642,9 @@
           "image": "./Images/visuels-valides/glaces-coupes-signature-coupe-gran-venezia.webp",
           "barcode": "F02S06CG02000000691"
         }
-      ]
+      ],
+      "name": "Coupes signature",
+      "sectionId": "glaces"
     },
     {
       "id": "glaces-cremes-glacees",
@@ -667,7 +697,9 @@
           "image": "./Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-vanille.webp",
           "barcode": "F02S06CG01CSG0100GP41L01236"
         }
-      ]
+      ],
+      "name": "Crèmes glacées",
+      "sectionId": "glaces"
     },
     {
       "id": "glaces-parfums-speciaux",
@@ -712,7 +744,9 @@
           "image": "./Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-des-bois.webp",
           "barcode": "F02S06CG01CSG0200GP06L01243"
         }
-      ]
+      ],
+      "name": "Parfums Spéciaux",
+      "sectionId": "glaces"
     },
     {
       "id": "glaces-sorbets",
@@ -749,7 +783,9 @@
           "image": "./Images/visuels-valides/glaces-sorbets-boule-de-glace-mangue.webp",
           "barcode": "F02S06CG01CSG0300GP51L01250"
         }
-      ]
+      ],
+      "name": "Sorbets",
+      "sectionId": "glaces"
     },
     {
       "id": "gourmandise-desserts",
@@ -802,7 +838,9 @@
           "image": "./Images/visuels-valides/gourmandise-desserts-salade-fraicheur.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "Desserts",
+      "sectionId": "gourmandise"
     },
     {
       "id": "gourmandise-moelleux",
@@ -903,7 +941,9 @@
           "image": "./Images/visuels-valides/gourmandise-moelleux-moelleux.webp",
           "barcode": "F02S05CG02CSGS020000682"
         }
-      ]
+      ],
+      "name": "Moelleux",
+      "sectionId": "gourmandise"
     },
     {
       "id": "gourmandise-tarte",
@@ -932,7 +972,9 @@
           "image": "./Images/visuels-20261201/tarte-kunafa-pistache-1424ea.webp",
           "barcode": "F02S0500CSPI0300GP700329"
         }
-      ]
+      ],
+      "name": "Tarte",
+      "sectionId": "gourmandise"
     },
     {
       "id": "gourmandise-patisseries",
@@ -1025,7 +1067,9 @@
           "image": "./Images/visuels-20261201/charlotte-aux-fruits-rouges-e3309b.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "Pâtisseries",
+      "sectionId": "gourmandise"
     },
     {
       "id": "boissons-chaudes-cafe",
@@ -1094,7 +1138,9 @@
           "image": "./Images/visuels-20261201/double-espresso-9f8452.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "Cafe",
+      "sectionId": "boissons-chaudes"
     },
     {
       "id": "boissons-chaudes-lait",
@@ -1115,7 +1161,9 @@
           "image": "./Images/visuels-valides/boissons-chaudes-lait-lait-chaud-froid.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "Lait",
+      "sectionId": "boissons-chaudes"
     },
     {
       "id": "boissons-chaudes-specialites",
@@ -1168,7 +1216,9 @@
           "image": "./Images/visuels-20261201/chocolat-chaud-d63ea6.webp",
           "barcode": "F01S01CB02000000715"
         }
-      ]
+      ],
+      "name": "Spécialités",
+      "sectionId": "boissons-chaudes"
     },
     {
       "id": "boissons-chaudes-the",
@@ -1197,7 +1247,9 @@
           "image": "./Images/visuels-20261201/verveine-7e2637.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "The",
+      "sectionId": "boissons-chaudes"
     },
     {
       "id": "boissons-fraiches-cafe-glace",
@@ -1250,7 +1302,9 @@
           "image": "./Images/visuels-20261201/iced-latte-pistachio-19c08c.webp",
           "barcode": "F01S02CB03000000721"
         }
-      ]
+      ],
+      "name": "Café Glacé",
+      "sectionId": "boissons-fraiches"
     },
     {
       "id": "boissons-fraiches-cocktail",
@@ -1311,7 +1365,9 @@
           "image": "./Images/visuels-20261201/hawaii-c30d14.webp",
           "barcode": ""
         }
-      ]
+      ],
+      "name": "Cocktail",
+      "sectionId": "boissons-fraiches"
     },
     {
       "id": "boissons-fraiches-eau",
@@ -1332,7 +1388,9 @@
           "image": "./Images/visuels-valides/boissons-fraiches-eau-eau-plate-50cl.webp",
           "barcode": "F01S02CB08CSB0600T0500039"
         }
-      ]
+      ],
+      "name": "Eau",
+      "sectionId": "boissons-fraiches"
     },
     {
       "id": "boissons-fraiches-jus-frais",
@@ -1385,7 +1443,9 @@
           "image": "./Images/visuels-20261201/smoothie-eefc46.webp",
           "barcode": "F01S0200CSB040000723"
         }
-      ]
+      ],
+      "name": "Jus frais",
+      "sectionId": "boissons-fraiches"
     },
     {
       "id": "boissons-fraiches-milkshake",
@@ -1422,7 +1482,9 @@
           "image": "./Images/visuels-20261201/milkshake-pistachio-888b40.webp",
           "barcode": "F01S0200000000729"
         }
-      ]
+      ],
+      "name": "Milkshake",
+      "sectionId": "boissons-fraiches"
     },
     {
       "id": "boissons-fraiches-soda",
@@ -1523,7 +1585,9 @@
           "image": "./Images/visuels-valides/boissons-fraiches-soda-sprite.webp",
           "barcode": "F01S02CB08000000054"
         }
-      ]
+      ],
+      "name": "Soda",
+      "sectionId": "boissons-fraiches"
     },
     {
       "id": "formules-offre-gourmande",
@@ -1536,7 +1600,9 @@
           "image": "./Images/visuels-valides/formules-offre-gourmande-pause-gourmande.webp",
           "barcode": "F03F01OG01000000588"
         }
-      ]
+      ],
+      "name": "Offre Gourmande",
+      "sectionId": "formules"
     },
     {
       "id": "accompagnements-and-supplements-supplements-in-dish",
@@ -1573,7 +1639,9 @@
           "image": "./Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-noix.webp",
           "barcode": "F0200AS02000000740"
         }
-      ]
+      ],
+      "name": "Supplements (In Dish)",
+      "sectionId": "accompagnements-and-supplements"
     }
   ],
   "verification": {
@@ -1584,5 +1652,52 @@
     "nameFNV1a": "806b9e46",
     "imagePathFNV1a": "dd5d8cfe"
   },
-  "imageRoot": "/Menu-Maarif/"
+  "imageRoot": "/Menu-Maarif/",
+  "sections": [
+    {
+      "id": "petit-dejeuner",
+      "name": "Petit Déjeuner",
+      "subtitle": "Formules généreuses, brunchs et assiettes du matin"
+    },
+    {
+      "id": "menu-midi",
+      "name": "Menu midi",
+      "subtitle": "Burgers, pizzas, pastas et plats du jour"
+    },
+    {
+      "id": "snacking",
+      "name": "Snacking",
+      "subtitle": "Crêpes salées et sucrées à partager sans modération"
+    },
+    {
+      "id": "glaces",
+      "name": "Glaces",
+      "subtitle": "Coupes signature, boules et parfums iconiques"
+    },
+    {
+      "id": "gourmandise",
+      "name": "Gourmandise",
+      "subtitle": "Desserts, moelleux et douceurs maison"
+    },
+    {
+      "id": "boissons-chaudes",
+      "name": "Boissons Chaudes",
+      "subtitle": "Cafés, thés et spécialités chaudes"
+    },
+    {
+      "id": "boissons-fraiches",
+      "name": "Boissons Fraîches",
+      "subtitle": "Jus, cocktails, milkshakes et boissons glacées"
+    },
+    {
+      "id": "formules",
+      "name": "Formules",
+      "subtitle": "Combos pensés pour le déjeuner"
+    },
+    {
+      "id": "accompagnements-and-supplements",
+      "name": "Accompagnements & Suppléments",
+      "subtitle": "Les petits plus qui finalisent la commande"
+    }
+  ]
 }
