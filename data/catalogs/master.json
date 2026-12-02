@@ -1,0 +1,4789 @@
+{
+  "schemaVersion": 1,
+  "currency": "MAD",
+  "sections": [
+    {
+      "id": "petit-dejeuner",
+      "name": "Petit Déjeuner",
+      "subtitle": "Formules généreuses, brunchs et assiettes du matin"
+    },
+    {
+      "id": "menu-midi",
+      "name": "Menu midi",
+      "subtitle": "Burgers, pizzas, pastas et plats du jour"
+    },
+    {
+      "id": "snacking",
+      "name": "Snacking",
+      "subtitle": "Crêpes salées et sucrées à partager sans modération"
+    },
+    {
+      "id": "glaces",
+      "name": "Glaces",
+      "subtitle": "Coupes signature, boules et parfums iconiques"
+    },
+    {
+      "id": "gourmandise",
+      "name": "Gourmandise",
+      "subtitle": "Desserts, moelleux et douceurs maison"
+    },
+    {
+      "id": "boissons-chaudes",
+      "name": "Boissons Chaudes",
+      "subtitle": "Cafés, thés et spécialités chaudes"
+    },
+    {
+      "id": "boissons-fraiches",
+      "name": "Boissons Fraîches",
+      "subtitle": "Jus, cocktails, milkshakes et boissons glacées"
+    },
+    {
+      "id": "formules",
+      "name": "Formules",
+      "subtitle": "Combos pensés pour le déjeuner"
+    },
+    {
+      "id": "accompagnements-and-supplements",
+      "name": "Accompagnements & Suppléments",
+      "subtitle": "Les petits plus qui finalisent la commande"
+    },
+    {
+      "id": "personnel",
+      "name": "Personnel",
+      "subtitle": ""
+    }
+  ],
+  "categories": [
+    {
+      "id": "petit-dejeuner-brunch",
+      "sectionId": "petit-dejeuner",
+      "name": "Brunch"
+    },
+    {
+      "id": "petit-dejeuner-extra",
+      "sectionId": "petit-dejeuner",
+      "name": "Extra"
+    },
+    {
+      "id": "petit-dejeuner-formules",
+      "sectionId": "petit-dejeuner",
+      "name": "Formules"
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes",
+      "sectionId": "petit-dejeuner",
+      "name": "Oeufs & Omelettes"
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte",
+      "sectionId": "petit-dejeuner",
+      "name": "À la carte"
+    },
+    {
+      "id": "petit-dejeuner-paniers-pain-viennoiserie",
+      "sectionId": "petit-dejeuner",
+      "name": "Paniers Pain/Viennoiserie"
+    },
+    {
+      "id": "petit-dejeuner-accompagnements-et-fraicheurs",
+      "sectionId": "petit-dejeuner",
+      "name": "Accompagnements Et Fraicheurs"
+    },
+    {
+      "id": "menu-midi-burger",
+      "sectionId": "menu-midi",
+      "name": "Burger"
+    },
+    {
+      "id": "menu-midi-croque-monsieur",
+      "sectionId": "menu-midi",
+      "name": "Croque Monsieur"
+    },
+    {
+      "id": "menu-midi-entrees",
+      "sectionId": "menu-midi",
+      "name": "Entrées"
+    },
+    {
+      "id": "menu-midi-kids",
+      "sectionId": "menu-midi",
+      "name": "Kids"
+    },
+    {
+      "id": "menu-midi-panini",
+      "sectionId": "menu-midi",
+      "name": "Panini"
+    },
+    {
+      "id": "menu-midi-pastas",
+      "sectionId": "menu-midi",
+      "name": "Pastas"
+    },
+    {
+      "id": "menu-midi-pizzas",
+      "sectionId": "menu-midi",
+      "name": "Pizzas"
+    },
+    {
+      "id": "menu-midi-plats-du-jour",
+      "sectionId": "menu-midi",
+      "name": "Plats du Jour"
+    },
+    {
+      "id": "menu-midi-sandwich",
+      "sectionId": "menu-midi",
+      "name": "Sandwich"
+    },
+    {
+      "id": "menu-midi-extras",
+      "sectionId": "menu-midi",
+      "name": "Extras"
+    },
+    {
+      "id": "snacking-crepe-salee",
+      "sectionId": "snacking",
+      "name": "Crêpe Salée"
+    },
+    {
+      "id": "snacking-crepes-sucre",
+      "sectionId": "snacking",
+      "name": "Crêpes Sucré"
+    },
+    {
+      "id": "glaces-coupes-signature",
+      "sectionId": "glaces",
+      "name": "Coupes signature"
+    },
+    {
+      "id": "glaces-cremes-glacees",
+      "sectionId": "glaces",
+      "name": "Crèmes glacées"
+    },
+    {
+      "id": "glaces-parfums-speciaux",
+      "sectionId": "glaces",
+      "name": "Parfums Spéciaux"
+    },
+    {
+      "id": "glaces-sorbets",
+      "sectionId": "glaces",
+      "name": "Sorbets"
+    },
+    {
+      "id": "glaces-venezia-junior",
+      "sectionId": "glaces",
+      "name": "Venezia Junior"
+    },
+    {
+      "id": "glaces-entremets-individuels",
+      "sectionId": "glaces",
+      "name": "Entremets individuels"
+    },
+    {
+      "id": "glaces-entremets-glacees",
+      "sectionId": "glaces",
+      "name": "Entremets glacées"
+    },
+    {
+      "id": "glaces-glace-au-kg",
+      "sectionId": "glaces",
+      "name": "Glace au kg"
+    },
+    {
+      "id": "gourmandise-desserts",
+      "sectionId": "gourmandise",
+      "name": "Desserts"
+    },
+    {
+      "id": "gourmandise-moelleux",
+      "sectionId": "gourmandise",
+      "name": "Moelleux"
+    },
+    {
+      "id": "gourmandise-tarte",
+      "sectionId": "gourmandise",
+      "name": "Tarte"
+    },
+    {
+      "id": "gourmandise-patisseries",
+      "sectionId": "gourmandise",
+      "name": "Pâtisseries"
+    },
+    {
+      "id": "gourmandise-gateaux-et-entremets",
+      "sectionId": "gourmandise",
+      "name": "Gateaux et Entremets"
+    },
+    {
+      "id": "boissons-chaudes-cafe",
+      "sectionId": "boissons-chaudes",
+      "name": "Cafe"
+    },
+    {
+      "id": "boissons-chaudes-lait",
+      "sectionId": "boissons-chaudes",
+      "name": "Lait"
+    },
+    {
+      "id": "boissons-chaudes-specialites",
+      "sectionId": "boissons-chaudes",
+      "name": "Spécialités"
+    },
+    {
+      "id": "boissons-chaudes-the",
+      "sectionId": "boissons-chaudes",
+      "name": "The"
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace",
+      "sectionId": "boissons-fraiches",
+      "name": "Café Glacé"
+    },
+    {
+      "id": "boissons-fraiches-cocktail",
+      "sectionId": "boissons-fraiches",
+      "name": "Cocktail"
+    },
+    {
+      "id": "boissons-fraiches-eau",
+      "sectionId": "boissons-fraiches",
+      "name": "Eau"
+    },
+    {
+      "id": "boissons-fraiches-jus-frais",
+      "sectionId": "boissons-fraiches",
+      "name": "Jus frais"
+    },
+    {
+      "id": "boissons-fraiches-milkshake",
+      "sectionId": "boissons-fraiches",
+      "name": "Milkshake"
+    },
+    {
+      "id": "boissons-fraiches-soda",
+      "sectionId": "boissons-fraiches",
+      "name": "Soda"
+    },
+    {
+      "id": "formules-combo-midi",
+      "sectionId": "formules",
+      "name": "Combo midi"
+    },
+    {
+      "id": "formules-offre-gourmande",
+      "sectionId": "formules",
+      "name": "Offre Gourmande"
+    },
+    {
+      "id": "formules-combo-petit-dejeuner",
+      "sectionId": "formules",
+      "name": "Combo Petit Déjeuner"
+    },
+    {
+      "id": "formules-combo-snacking",
+      "sectionId": "formules",
+      "name": "Combo Snacking"
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish",
+      "sectionId": "accompagnements-and-supplements",
+      "name": "Supplements (In Dish)"
+    },
+    {
+      "id": "personnel-jus-frais-pers",
+      "sectionId": "personnel",
+      "name": "Jus frais Pers"
+    },
+    {
+      "id": "personnel-formules-pers",
+      "sectionId": "personnel",
+      "name": "Formules Pers"
+    },
+    {
+      "id": "personnel-viennoiserie-pers",
+      "sectionId": "personnel",
+      "name": "Viennoiserie Pers"
+    },
+    {
+      "id": "personnel-oeufs-omelettes-pers",
+      "sectionId": "personnel",
+      "name": "Oeufs & Omelettes Pers"
+    },
+    {
+      "id": "personnel-supplements-in-dish-pers",
+      "sectionId": "personnel",
+      "name": "Supplements (In Dish) Pers"
+    },
+    {
+      "id": "personnel-sandwich-pers",
+      "sectionId": "personnel",
+      "name": "Sandwich Pers"
+    },
+    {
+      "id": "personnel-burger-pers",
+      "sectionId": "personnel",
+      "name": "Burger Pers"
+    },
+    {
+      "id": "personnel-pizzas-pers",
+      "sectionId": "personnel",
+      "name": "Pizzas Pers"
+    },
+    {
+      "id": "personnel-plats-du-jour-pers",
+      "sectionId": "personnel",
+      "name": "Plats du Jour Pers"
+    }
+  ],
+  "products": [
+    {
+      "id": "petit-dejeuner-brunch-brunch-bien-etre",
+      "categoryId": "petit-dejeuner-brunch",
+      "name": "Brunch Bien etre",
+      "description": "Tartine saumon-avocat, chia pudding et fruits, avec boisson chaude et jus frais ou détox.",
+      "barcode": "F02S0300000000659",
+      "image": "/Menu-Maarif/Images/visuels-20261201/le-bien-etre-9f7142.webp",
+      "legacyImage": "/assets/brunch-bien-etre.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-brunch-le-brunch-signature",
+      "categoryId": "petit-dejeuner-brunch",
+      "name": "Le Brunch Signature",
+      "description": "Un brunch à partager : viennoiseries, pains, omelette, pancakes, yaourts et boissons.",
+      "barcode": "F02S0300000000526",
+      "image": "/Menu-Maarif/Images/visuels-valides/petit-dejeuner-brunch-le-brunch-signature.webp",
+      "legacyImage": "/assets/brunch-duo-signature.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-extra-extra-salade-de-fruit",
+      "categoryId": "petit-dejeuner-extra",
+      "name": "Extra salade de fruit",
+      "description": "",
+      "barcode": "F02S03CP04000000663",
+      "image": null,
+      "legacyImage": "/assets/extra-salade-de-fruit.png",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-extra-extra-assortiment-marocain",
+      "categoryId": "petit-dejeuner-extra",
+      "name": "Extra Assortiment marocain",
+      "description": "",
+      "barcode": "F02S03CP04000000661",
+      "image": null,
+      "legacyImage": "/assets/",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-extra-extra-omelette-nature",
+      "categoryId": "petit-dejeuner-extra",
+      "name": "Extra Omelette nature",
+      "description": "",
+      "barcode": "F02S03CP04000000662",
+      "image": null,
+      "legacyImage": "/assets/omelette-au-choix.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-formules-lexpress",
+      "categoryId": "petit-dejeuner-formules",
+      "name": "Lexpress",
+      "description": "Boisson chaude, jus et 3 mini-viennoiseries.",
+      "barcode": "F02S03CP01000000528",
+      "image": "/Menu-Maarif/Images/visuels-20261201/l-express-dac9ed.webp",
+      "legacyImage": "/assets/l-express.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-formules-petit-dej-venezia-kids",
+      "categoryId": "petit-dejeuner-formules",
+      "name": "Petit Dej Venezia Kids",
+      "description": "Chocolat chaud, cornflakes au yaourt, fruits et pancakes au Nutella.",
+      "barcode": "F02S03CP01000000738",
+      "image": "/Menu-Maarif/Images/visuels-valides/petit-dejeuner-formules-petit-dej-venezia-kids.webp",
+      "legacyImage": "/assets/panier-du-boulanger.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-formules-le-francais",
+      "categoryId": "petit-dejeuner-formules",
+      "name": "Le Francais",
+      "description": "Boisson chaude, jus, viennoiserie, croque parisien et yaourt au granola.",
+      "barcode": "F02S03CP01000000658",
+      "image": "/Menu-Maarif/Images/visuels-20261201/le-francais-bab68e.webp",
+      "legacyImage": "/assets/le-francais.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-formules-le-gourmand",
+      "categoryId": "petit-dejeuner-formules",
+      "name": "Le Gourmand",
+      "description": "Corbeille gourmande, omelette et yaourt au granola, avec boisson chaude et jus.",
+      "barcode": "F02S03CP01000000535",
+      "image": "/Menu-Maarif/Images/visuels-20261201/le-gourmand-4f78cb.webp",
+      "legacyImage": "/assets/le-gourmand.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-formules-le-beldi",
+      "categoryId": "petit-dejeuner-formules",
+      "name": "Le Beldi",
+      "description": "Œufs au khlii, pains marocains et yaourt aux amandes, avec boisson chaude et jus.",
+      "barcode": "F02S03CP01000000529",
+      "image": "/Menu-Maarif/Images/visuels-20261201/le-beldi-7ceda6.webp",
+      "legacyImage": "/assets/le-beldi.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-formules-l-anglais",
+      "categoryId": "petit-dejeuner-formules",
+      "name": "L'anglais",
+      "description": "Assiette anglaise avec œufs, saucisse de bœuf et jambon de dinde, boisson chaude et jus.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/l-anglais-09ef7d.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-formules-le-champion",
+      "categoryId": "petit-dejeuner-formules",
+      "name": "Le Champion",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-formules-le-healthy",
+      "categoryId": "petit-dejeuner-formules",
+      "name": "Le Healthy",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-formules-l-espagnol",
+      "categoryId": "petit-dejeuner-formules",
+      "name": "L'Espagnol",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes-oeufs-au-plat",
+      "categoryId": "petit-dejeuner-oeufs-and-omelettes",
+      "name": "Oeufs au plat",
+      "description": "",
+      "barcode": "F02S03CP04CSP020000743",
+      "image": null,
+      "legacyImage": "/assets/omelette-au-choix.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes-oeufs-bouilles",
+      "categoryId": "petit-dejeuner-oeufs-and-omelettes",
+      "name": "Oeufs Bouilles",
+      "description": "",
+      "barcode": "F02S03CP04CSP020000742",
+      "image": null,
+      "legacyImage": "/assets/omelette-au-choix.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes-omelette-nature",
+      "categoryId": "petit-dejeuner-oeufs-and-omelettes",
+      "name": "Omelette nature",
+      "description": "",
+      "barcode": "F02S03CP04CSP020000741",
+      "image": null,
+      "legacyImage": "/assets/omelette-au-choix.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes-omelette-au-khlie",
+      "categoryId": "petit-dejeuner-oeufs-and-omelettes",
+      "name": "Omelette au khlie",
+      "description": "Omelette au khlii.",
+      "barcode": "F02S03CP04CSP020000502",
+      "image": "/Menu-Maarif/Images/visuels-20261201/omelette-khlii-a91ed7.webp",
+      "legacyImage": "/assets/omelette-au-choix.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes-omelette-champignons",
+      "categoryId": "petit-dejeuner-oeufs-and-omelettes",
+      "name": "Omelette Champignons",
+      "description": "Omelette aux champignons.",
+      "barcode": "F02S03CP04CSP020000499",
+      "image": "/Menu-Maarif/Images/visuels-20261201/omelette-au-choix-a86baa.webp",
+      "legacyImage": "/assets/omelette-au-choix.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes-omelette-fromage",
+      "categoryId": "petit-dejeuner-oeufs-and-omelettes",
+      "name": "Omelette Fromage",
+      "description": "Omelette au fromage.",
+      "barcode": "F02S03CP04CSP020000500",
+      "image": "/Menu-Maarif/Images/visuels-20261201/omelette-au-choix-a86baa.webp",
+      "legacyImage": "/assets/omelette-au-choix.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes-omelette-western",
+      "categoryId": "petit-dejeuner-oeufs-and-omelettes",
+      "name": "Omelette Western",
+      "description": "",
+      "barcode": "F02S03CP04CSP020000501",
+      "image": null,
+      "legacyImage": "/assets/omelette-au-choix.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-chia-pudding",
+      "categoryId": "petit-dejeuner-a-la-carte",
+      "name": "chia pudding",
+      "description": "Chia pudding accompagné de son coulis de framboise.",
+      "barcode": "F02S03CP04000000664",
+      "image": "/Menu-Maarif/Images/visuels-20261201/chia-pudding-03e60c.webp",
+      "legacyImage": "/assets/chia-pudding.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-pancake-au-chocolat",
+      "categoryId": "petit-dejeuner-a-la-carte",
+      "name": "Pancake au Chocolat",
+      "description": "Pancakes accompagnés d’un coulis au chocolat.",
+      "barcode": "F02S03CP04000000665",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pancakes-a3fca5.webp",
+      "legacyImage": "/assets/pancake-au-choix.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-pancake-au-framboise",
+      "categoryId": "petit-dejeuner-a-la-carte",
+      "name": "Pancake au Framboise",
+      "description": "Pancakes accompagnés d’un coulis de framboise.",
+      "barcode": "F02S03CP040000GP530665",
+      "image": "/Menu-Maarif/Images/visuels-valides/petit-dejeuner-a-la-carte-pancake-au-framboise.webp",
+      "legacyImage": "/assets/",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-croissant-sale-gourmand",
+      "categoryId": "petit-dejeuner-a-la-carte",
+      "name": "Croissant sale gourmand",
+      "description": "Croissant fourré d’une omelette au fromage et à la ciboulette.",
+      "barcode": "F02S03CP04000000666",
+      "image": "/Menu-Maarif/Images/visuels-20261201/croissant-sale-gourmand-b2fee3.webp",
+      "legacyImage": "/assets/croissant-sale-gourmand.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-croissant-simple",
+      "categoryId": "petit-dejeuner-a-la-carte",
+      "name": "Croissant simple",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-pain-chocolat",
+      "categoryId": "petit-dejeuner-a-la-carte",
+      "name": "Pain Chocolat",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-msmen-nature-classique",
+      "categoryId": "petit-dejeuner-a-la-carte",
+      "name": "Msmen Nature Classique",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-toast-au-fromage",
+      "categoryId": "petit-dejeuner-a-la-carte",
+      "name": "Toast au fromage",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-mini-viennoiserie-mini-pain-chocolat",
+      "categoryId": "petit-dejeuner-a-la-carte",
+      "name": "Mini Viennoiserie — Mini Pain chocolat",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-paniers-pain-viennoiserie-panier-viennoiserie",
+      "categoryId": "petit-dejeuner-paniers-pain-viennoiserie",
+      "name": "Panier Viennoiserie",
+      "description": "Assortiment de mini-croissant, mini-pain au chocolat et mini-pain aux raisins.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/corbeille-mini-viennoiseries-ceffba.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-paniers-pain-viennoiserie-panier-du-boulanger",
+      "categoryId": "petit-dejeuner-paniers-pain-viennoiserie",
+      "name": "Panier du boulanger",
+      "description": "Deux pistolets et trois accompagnements au choix.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/panier-du-boulanger-b02834.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "petit-dejeuner-accompagnements-et-fraicheurs-jben-beurre-miel-confiture",
+      "categoryId": "petit-dejeuner-accompagnements-et-fraicheurs",
+      "name": "Jben/Beurre/Miel/Confiture",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-burger-moroccan-burger",
+      "categoryId": "menu-midi-burger",
+      "name": "Moroccan Burger",
+      "description": "",
+      "barcode": "F0200CM03CSM070000449",
+      "image": null,
+      "legacyImage": "/assets/burger-crispy-chicken.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-burger-burger-gourmet-classique",
+      "categoryId": "menu-midi-burger",
+      "name": "Burger Gourmet Classique",
+      "description": "Steak haché, cheddar, champignons et oignons caramélisés. Avec frites.",
+      "barcode": "F0200CM03CSM0700T0700448",
+      "image": "/Menu-Maarif/Images/visuels-20261201/burger-gourmet-6e3679.webp",
+      "legacyImage": "/assets/burger-gourmet-burger-supreme.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-burger-burger-crispy-chicken",
+      "categoryId": "menu-midi-burger",
+      "name": "Burger Crispy Chicken",
+      "description": "Poulet croustillant, cheddar, crudités et sauce césar maison. Avec frites.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/burger-chicken-crispy-e052cb.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-burger-burger-le-supreme",
+      "categoryId": "menu-midi-burger",
+      "name": "Burger Le Supreme",
+      "description": "Double steak haché, jambon de dinde, cheddar et champignons. Avec frites.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/burger-supreme-180c16.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-croque-monsieur-croque-monsieur",
+      "categoryId": "menu-midi-croque-monsieur",
+      "name": "Croque Monsieur",
+      "description": "Pain de mie toasté, béchamel, jambon de dinde et fromage gratiné. Servi avec des frites.",
+      "barcode": "F0200CM03CSM060000456",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-croque-monsieur-fc7b68.webp",
+      "legacyImage": "/assets/croque-monsieur.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-entrees-salade-nicoise",
+      "categoryId": "menu-midi-entrees",
+      "name": "Salade Nicoise",
+      "description": "Mesclun de salade, thon, œuf mollet, oignon, haricots verts, pommes grenailles, olives noires, concombre et vinaigrette maison.",
+      "barcode": "F0200CM03CSM03GG0700402",
+      "image": "/Menu-Maarif/Images/visuels-20261201/salade-nicoise-5ce03f.webp",
+      "legacyImage": "/assets/salade-nicoise.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-entrees-salade-cesar",
+      "categoryId": "menu-midi-entrees",
+      "name": "Salade Cesar",
+      "description": "Salade romaine, poulet croustillant, œuf de caille, croûtons, parmesan et sauce césar maison.",
+      "barcode": "F0200CM03CSM03GG0700394",
+      "image": "/Menu-Maarif/Images/visuels-20261201/salade-cesar-66405c.webp",
+      "legacyImage": "/assets/salade-cesar.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-entrees-fraicheur-aux-gambas",
+      "categoryId": "menu-midi-entrees",
+      "name": "Fraicheur aux gambas",
+      "description": "",
+      "barcode": "F0200CM03CSM03GG0700396",
+      "image": null,
+      "legacyImage": "/assets/tuna-fraicheur.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-entrees-salade-quinoa",
+      "categoryId": "menu-midi-entrees",
+      "name": "Salade Quinoa",
+      "description": "Quinoa, saumon, avocat, mangue, concombre et sauce asiatique.",
+      "barcode": "F0200CM03CSM03GG0700730",
+      "image": "/Menu-Maarif/Images/visuels-20261201/salade-quinoa-saumon-7da23b.webp",
+      "legacyImage": "/assets/salade-quinoa.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-kids-venezia-kids-spaghetti",
+      "categoryId": "menu-midi-kids",
+      "name": "Venezia Kids Spaghetti",
+      "description": "",
+      "barcode": "F0200CB02CSM040000744",
+      "image": null,
+      "legacyImage": "/assets/combo-midi.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-kids-kids-venezia-kids-burger",
+      "categoryId": "menu-midi-kids",
+      "name": "Kids Venezia Kids Burger",
+      "description": "Mini-burger accompagné d’une eau et d’une boule de glace.",
+      "barcode": "F0200CB02CSM040000430",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-kids-kids-venezia-kids-burger.webp",
+      "legacyImage": "/assets/burger-crispy-chicken.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-kids-kids-venezia-kids-pizza",
+      "categoryId": "menu-midi-kids",
+      "name": "Kids Venezia Kids Pizza",
+      "description": "Pizza à la viande hachée, eau et boule de glace.",
+      "barcode": "F0200CB02CSM040000431",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-kids-kids-venezia-kids-pizza.webp",
+      "legacyImage": "/assets/pizza.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-panini-panini-thon",
+      "categoryId": "menu-midi-panini",
+      "name": "Panini Thon",
+      "description": "",
+      "barcode": "F0200CM03CSM080000461",
+      "image": null,
+      "legacyImage": "/assets/tuna-fraicheur.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-panini-panini-3-fromages",
+      "categoryId": "menu-midi-panini",
+      "name": "Panini 3 fromages",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-panini-panini-poulet",
+      "categoryId": "menu-midi-panini",
+      "name": "Panini Poulet",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-panini-panini-viande-hachee",
+      "categoryId": "menu-midi-panini",
+      "name": "Panini Viande Hachée",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pastas-linguine-bolognaise",
+      "categoryId": "menu-midi-pastas",
+      "name": "Linguine Bolognaise",
+      "description": "Linguine, sauce tomate, viande hachée et basilic.",
+      "barcode": "F0200CM02CSM02GG0400355",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-linguine-bolognaise.webp",
+      "legacyImage": "/assets/pate-bolognaise.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pastas-penne-bolognaise",
+      "categoryId": "menu-midi-pastas",
+      "name": "Penne Bolognaise",
+      "description": "Penne, sauce tomate, viande hachée et basilic.",
+      "barcode": "F0200CM02CSM02GG0500363",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-penne-bolognaise.webp",
+      "legacyImage": "/assets/pate-bolognaise.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pastas-spaghetti-bolognaise",
+      "categoryId": "menu-midi-pastas",
+      "name": "Spaghetti Bolognaise",
+      "description": "Spaghetti, sauce tomate, viande hachée et basilic.",
+      "barcode": "F0200CM02CSM02GG0600371",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pates-bolognaise-7c6ba6.webp",
+      "legacyImage": "/assets/pate-bolognaise.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pastas-linguine-alfredo",
+      "categoryId": "menu-midi-pastas",
+      "name": "Linguine Alfredo",
+      "description": "Linguine, sauce Alfredo, poulet, champignons de Paris et parmesan.",
+      "barcode": "F0200CM02CSM02GG0400731",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-linguine-alfredo.webp",
+      "legacyImage": "/assets/pate-alfredo.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pastas-penne-alfredo",
+      "categoryId": "menu-midi-pastas",
+      "name": "Penne Alfredo",
+      "description": "Penne, sauce Alfredo, poulet, champignons de Paris et parmesan.",
+      "barcode": "F0200CM02CSM02GG0500732",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pates-alfredo-c5f123.webp",
+      "legacyImage": "/assets/pate-alfredo.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pastas-spaghetti-alfredo",
+      "categoryId": "menu-midi-pastas",
+      "name": "Spaghetti Alfredo",
+      "description": "Spaghetti, sauce Alfredo, poulet, champignons de Paris et parmesan.",
+      "barcode": "F0200CM02CSM02GG0600733",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-spaghetti-alfredo.webp",
+      "legacyImage": "/assets/pate-alfredo.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pastas-linguine-frutti-di-mare",
+      "categoryId": "menu-midi-pastas",
+      "name": "Linguine Frutti di Mare",
+      "description": "Linguine, sauce rose et cocktail de fruits de mer.",
+      "barcode": "F0200CM02CSM02GG0400357",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pates-frutti-di-mare-737d0f.webp",
+      "legacyImage": "/assets/pate-frutti-di-mare.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pastas-penne-frutti-di-mare",
+      "categoryId": "menu-midi-pastas",
+      "name": "Penne Frutti di Mare",
+      "description": "Penne, sauce rose et cocktail de fruits de mer.",
+      "barcode": "F0200CM02CSM02GG0500365",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-penne-frutti-di-mare.webp",
+      "legacyImage": "/assets/pate-frutti-di-mare.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pastas-spaghetti-frutti-di-mare",
+      "categoryId": "menu-midi-pastas",
+      "name": "Spaghetti Frutti di Mare",
+      "description": "Spaghetti, sauce rose et cocktail de fruits de mer.",
+      "barcode": "F0200CM02CSM02GG0600373",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-spaghetti-frutti-di-mare.webp",
+      "legacyImage": "/assets/pate-frutti-di-mare.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pizzas-pizzas-margherita",
+      "categoryId": "menu-midi-pizzas",
+      "name": "Pizzas Margherita",
+      "description": "Sauce tomate, mozzarella et origan.",
+      "barcode": "F0200CM02CSM010000385",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-margherita-ee6574.webp",
+      "legacyImage": "/assets/pizza.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pizzas-pizza-italienne",
+      "categoryId": "menu-midi-pizzas",
+      "name": "Pizza Italienne",
+      "description": "Sauce tomate, légumes grillés, mozzarella et origan.",
+      "barcode": "F0200CM02CSM010000734",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-italienne-940ac4.webp",
+      "legacyImage": "/assets/pizza.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pizzas-pizzas-al-tonno",
+      "categoryId": "menu-midi-pizzas",
+      "name": "Pizzas Al Tonno",
+      "description": "Sauce tomate, thon, olives noires, oignons, poivrons, mozzarella et origan.",
+      "barcode": "F0200CM02CSM010000379",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-al-tonno-6e05be.webp",
+      "legacyImage": "/assets/pizza.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pizzas-pizzas-bismarck",
+      "categoryId": "menu-midi-pizzas",
+      "name": "Pizzas Bismarck",
+      "description": "Sauce tomate, viande hachée, champignons frais, oignons, mozzarella et origan.",
+      "barcode": "F0200CM02CSM010000380",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-bismarck-f92d3b.webp",
+      "legacyImage": "/assets/pizza.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pizzas-pizzas-poulet",
+      "categoryId": "menu-midi-pizzas",
+      "name": "Pizzas Poulet",
+      "description": "Sauce tomate, poulet mariné, poivrons, champignons frais, mozzarella et origan.",
+      "barcode": "F0200CM02CSM010000745",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-con-pollo-funghi-7b4b9d.webp",
+      "legacyImage": "/assets/pizza.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pizzas-pizzas-quatro-fromaggi",
+      "categoryId": "menu-midi-pizzas",
+      "name": "Pizzas Quatro Fromaggi",
+      "description": "",
+      "barcode": "F0200CM02CSM010000387",
+      "image": null,
+      "legacyImage": "/assets/pizza.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-pizzas-pizzas-frutti-di-mare",
+      "categoryId": "menu-midi-pizzas",
+      "name": "Pizzas Frutti di Mare",
+      "description": "Sauce tomate, fruits de mer en persillade, mozzarella et origan.",
+      "barcode": "F0200CM02CSM010000384",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-frutti-di-mare-19248f.webp",
+      "legacyImage": "/assets/pizza.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-plats-du-jour-couscous-poulet",
+      "categoryId": "menu-midi-plats-du-jour",
+      "name": "Couscous Poulet",
+      "description": "",
+      "barcode": "F0200CM05CSM120000405",
+      "image": null,
+      "legacyImage": "/assets/",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-plats-du-jour-couscous-viande",
+      "categoryId": "menu-midi-plats-du-jour",
+      "name": "Couscous Viande",
+      "description": "",
+      "barcode": "F0200CM05CSM120000406",
+      "image": null,
+      "legacyImage": "/assets/",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-plats-du-jour-rfissa-du-mercredi",
+      "categoryId": "menu-midi-plats-du-jour",
+      "name": "Rfissa du Mercredi",
+      "description": "",
+      "barcode": "F0200CM05CSM120000735",
+      "image": null,
+      "legacyImage": "/assets/",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-sandwich-sandwich-campagnard",
+      "categoryId": "menu-midi-sandwich",
+      "name": "Sandwich Campagnard",
+      "description": "Baguette au sésame, blanc de poulet mariné, Édam, tomates, cornichons et mayonnaise. Servi avec des frites.",
+      "barcode": "F0200CM03CSM050000464",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-campagnard-2bd5b2.webp",
+      "legacyImage": "/assets/campagnard.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-sandwich-sandwich-kefta",
+      "categoryId": "menu-midi-sandwich",
+      "name": "Sandwich Kefta",
+      "description": "Baguette à l’ancienne, kefta, oignons, tomates et poivrons sautés, sauce légèrement poivrée. Servi avec des frites.",
+      "barcode": "F0200CM03CSM050000468",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-marocain-kefta-51a8bf.webp",
+      "legacyImage": "/assets/marocain-kefta.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-sandwich-sandwich-poulet",
+      "categoryId": "menu-midi-sandwich",
+      "name": "Sandwich Poulet",
+      "description": "Baguette à l’ancienne, poulet, oignons, tomates et poivrons sautés, sauce légèrement poivrée. Servi avec des frites.",
+      "barcode": "F0200CM03CSM050000472",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-marocain-poulet-663214.webp",
+      "legacyImage": "/assets/marocain-poulet.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-sandwich-menu-midi",
+      "categoryId": "menu-midi-sandwich",
+      "name": "Menu Midi",
+      "description": "Un sandwich, ses frites et un soda au choix.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-sandwich-menu-midi.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-sandwich-sandwich-tuna-fraicheur",
+      "categoryId": "menu-midi-sandwich",
+      "name": "Sandwich Tuna fraicheur",
+      "description": "Pain ciabatta, rillette au thon, poivrons rouges grillés et roquette. Servi avec des frites.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-tuna-fraicheur-92e589.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-sandwich-club-sandwich",
+      "categoryId": "menu-midi-sandwich",
+      "name": "Club Sandwich",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "menu-midi-extras-extra-frite",
+      "categoryId": "menu-midi-extras",
+      "name": "Extra Frite",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepe-salee-crepe-salee-parisienne",
+      "categoryId": "snacking-crepe-salee",
+      "name": "Crepe Salee Parisienne",
+      "description": "Crêpe garnie de béchamel, jambon de dinde et fromage.",
+      "barcode": "F02S04CS02CSC010000573",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-parisienne-2db71b.webp",
+      "legacyImage": "/assets/crepe-parisienne.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepe-salee-crepe-salee-forestiere",
+      "categoryId": "snacking-crepe-salee",
+      "name": "Crepe salee Forestiere",
+      "description": "Crêpe garnie de béchamel, poulet, champignons et fromage.",
+      "barcode": "F02S04CS02CSC010000673",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-forestiere-a280f2.webp",
+      "legacyImage": "/assets/crepe-forestiere.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepe-salee-crepe-salee-scandinave",
+      "categoryId": "snacking-crepe-salee",
+      "name": "Crepe salee Scandinave",
+      "description": "Crêpe garnie de cream cheese, saumon, avocat et roquette.",
+      "barcode": "F02S04CS02CSC010000674",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-scandinave-a218fe.webp",
+      "legacyImage": "/assets/crepe-scandinave.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepe-salee-crepe-3-fromages",
+      "categoryId": "snacking-crepe-salee",
+      "name": "Crepe 3 fromages",
+      "description": "Crêpe garnie de béchamel, Édam, mozzarella et cheddar.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-3-fromages-556e25.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-sucre",
+      "categoryId": "snacking-crepes-sucre",
+      "name": "Crepe Sucre",
+      "description": "",
+      "barcode": "F02S04CS02CSC020000672",
+      "image": null,
+      "legacyImage": "/assets/crepe-nature.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-confiture",
+      "categoryId": "snacking-crepes-sucre",
+      "name": "Crepe Confiture",
+      "description": "Crêpe accompagnée de confiture.",
+      "barcode": "F02S04CS02CSC0200GP830578",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-confiture-1716a1.webp",
+      "legacyImage": "/assets/crepe-confiture.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-nutella",
+      "categoryId": "snacking-crepes-sucre",
+      "name": "Crepe Nutella",
+      "description": "Crêpe au Nutella, banane, noix et amandes effilées.",
+      "barcode": "F02S04CS02CSC0200GP850582",
+      "image": "/Menu-Maarif/Images/visuels-valides/snacking-crepes-sucre-crepe-nutella.webp",
+      "legacyImage": "/assets/crepe-nutella-banane.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-caramelo",
+      "categoryId": "snacking-crepes-sucre",
+      "name": "Crepe Caramelo",
+      "description": "Crêpe à la sauce caramel, banane et glace nougat.",
+      "barcode": "F02S04CS02CSC020000669",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-caramelo-f373dc.webp",
+      "legacyImage": "/assets/crepe-caramel.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-citron",
+      "categoryId": "snacking-crepes-sucre",
+      "name": "Crepe Citron",
+      "description": "Crêpe au crémeux citron, sorbet citron et biscuit crumble.",
+      "barcode": "F02S04CS02CSC0200GP490667",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-citron-422e1b.webp",
+      "legacyImage": "/assets/crepe-citron.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-ferrero",
+      "categoryId": "snacking-crepes-sucre",
+      "name": "Crepe Ferrero",
+      "description": "Crêpe au Nutella, Ferrero, noisettes concassées et glace vanille.",
+      "barcode": "F02S04CS02CSC0200GP460668",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-ferrero-2c01a5.webp",
+      "legacyImage": "/assets/crepe-ferrero.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-pistachio",
+      "categoryId": "snacking-crepes-sucre",
+      "name": "Crepe Pistachio",
+      "description": "Crêpe au crémeux pistache, sauce chocolat au lait et glace vanille.",
+      "barcode": "F02S04CS02CSC020000670",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-pistachio-e634cd.webp",
+      "legacyImage": "/assets/crepe-pistachio.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-venezia",
+      "categoryId": "snacking-crepes-sucre",
+      "name": "Crepe Venezia",
+      "description": "Crêpe au coulis de fruits rouges, chantilly et glace au yaourt fruits des bois.",
+      "barcode": "F02S04CS02CSC020000671",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-venezia-0613a2.webp",
+      "legacyImage": "/assets/crepe-venezia.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-supreme",
+      "categoryId": "snacking-crepes-sucre",
+      "name": "Crepe Supreme",
+      "description": "Crêpe au Nutella, banane, amandes grillées, fruits de saison et boule de glace vanille.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-supreme-1a8374.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-nature",
+      "categoryId": "snacking-crepes-sucre",
+      "name": "Crepe nature",
+      "description": "Crêpe nature.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-nature-d42770.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-miel",
+      "categoryId": "snacking-crepes-sucre",
+      "name": "Crepe miel",
+      "description": "Crêpe accompagnée de miel.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-miel-4b9d0a.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-au-choix",
+      "categoryId": "glaces-coupes-signature",
+      "name": "Coupe au choix",
+      "description": "",
+      "barcode": "F02S06CG02000000696",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-bambino",
+      "categoryId": "glaces-coupes-signature",
+      "name": "Coupe Bambino",
+      "description": "2 boules de glace : chocolat et vanille ou fraise, coulis de framboise et chantilly.",
+      "barcode": "F02S06CG02000000695",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-bambino.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-capri",
+      "categoryId": "glaces-coupes-signature",
+      "name": "Coupe Capri",
+      "description": "3 boules de glace : vanille, chocolat et fraise, servies avec une banane et de la chantilly.",
+      "barcode": "F02S06CG02000000694",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-capri.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-florence",
+      "categoryId": "glaces-coupes-signature",
+      "name": "Coupe Florence",
+      "description": "3 boules de glace : yaourt fruits des bois, vanille et cherry mania, coulis de framboise et chantilly.",
+      "barcode": "F02S06CG02000000689",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-florence.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-milano",
+      "categoryId": "glaces-coupes-signature",
+      "name": "Coupe Milano",
+      "description": "3 boules de glace : dolce latte, cookie et noisette, sauce chocolat et chantilly.",
+      "barcode": "F02S06CG02000000693",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-milano.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-portofino",
+      "categoryId": "glaces-coupes-signature",
+      "name": "Coupe Portofino",
+      "description": "3 boules de sorbet : fraise, ananas et mangue, tranches de fruits de saison, coulis de framboise et chantilly.",
+      "barcode": "F02S06CG02000000690",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-portofino.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-roma",
+      "categoryId": "glaces-coupes-signature",
+      "name": "Coupe Roma",
+      "description": "3 boules de glace : vanille, corne de gazelle et café, sauce caramel et chantilly.",
+      "barcode": "F02S06CG02000000692",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-roma.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-gran-venezia",
+      "categoryId": "glaces-coupes-signature",
+      "name": "Coupe Gran venezia",
+      "description": "Six boules au choix, fruits de saison et chantilly, à partager.",
+      "barcode": "F02S06CG02000000691",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-gran-venezia.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-coupes-signature-3-boules-de-glace",
+      "categoryId": "glaces-coupes-signature",
+      "name": "3 Boules de Glace",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-cafe",
+      "categoryId": "glaces-cremes-glacees",
+      "name": "Boule de glace Cafe",
+      "description": "Une boule de glace, parfum cafe.",
+      "barcode": "F02S06CG01CSG0100GP38L01232",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-cafe.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-caramel",
+      "categoryId": "glaces-cremes-glacees",
+      "name": "Boule de glace Caramel",
+      "description": "Une boule de glace, parfum caramel.",
+      "barcode": "F02S06CG01CSG0100GP43L01238",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-caramel.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-chocolat",
+      "categoryId": "glaces-cremes-glacees",
+      "name": "Boule de glace Chocolat",
+      "description": "Une boule de glace, parfum chocolat.",
+      "barcode": "F02S06CG01CSG0100GP44L01239",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-chocolat.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-noisette",
+      "categoryId": "glaces-cremes-glacees",
+      "name": "Boule de glace Noisette",
+      "description": "Une boule de glace, parfum noisette.",
+      "barcode": "F02S06CG01CSG0100GP39L01233",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-noisette.webp",
+      "legacyImage": "/assets/entremet-glace-dome-nougat-noisette.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-nougat",
+      "categoryId": "glaces-cremes-glacees",
+      "name": "Boule de glace Nougat",
+      "description": "",
+      "barcode": "F02S06CG01CSG0100GP23L01234",
+      "image": null,
+      "legacyImage": "/assets/entremet-glace-dome-nougat-noisette.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-pistache",
+      "categoryId": "glaces-cremes-glacees",
+      "name": "Boule de glace Pistache",
+      "description": "Une boule de glace, parfum pistache.",
+      "barcode": "F02S06CG01CSG0100GP40L01235",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-pistache.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-vanille",
+      "categoryId": "glaces-cremes-glacees",
+      "name": "Boule de glace Vanille",
+      "description": "Une boule de glace, parfum vanille.",
+      "barcode": "F02S06CG01CSG0100GP41L01236",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-vanille.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-yaourt-nature",
+      "categoryId": "glaces-cremes-glacees",
+      "name": "Boule de glace Yaourt Nature",
+      "description": "",
+      "barcode": "F02S06CG01CSG0100GP42L01237",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-cherry-mania",
+      "categoryId": "glaces-parfums-speciaux",
+      "name": "Boule de glace Cherry Mania",
+      "description": "Une boule de glace, parfum cherry mania.",
+      "barcode": "F02S06CG01CSG0200GP45L01240",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-cherry-mania.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-cookies",
+      "categoryId": "glaces-parfums-speciaux",
+      "name": "Boule de glace Cookies",
+      "description": "Une boule de glace, parfum cookies.",
+      "barcode": "F02S06CG01CSG0200GP21L01241",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-cookies.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-dolce-latte",
+      "categoryId": "glaces-parfums-speciaux",
+      "name": "Boule de glace Dolce latte",
+      "description": "Une boule de glace, parfum dolce latte.",
+      "barcode": "F02S06CG01CSG0200GP22L01246",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-dolce-latte.webp",
+      "legacyImage": "/assets/entremet-glace-dolce-latte.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-ferrero",
+      "categoryId": "glaces-parfums-speciaux",
+      "name": "Boule de glace Ferrero",
+      "description": "Une boule de glace, parfum ferrero.",
+      "barcode": "F02S06CG01CSG0200GP46L01242",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-ferrero.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-stracciatella",
+      "categoryId": "glaces-parfums-speciaux",
+      "name": "Boule de glace Stracciatella",
+      "description": "",
+      "barcode": "F02S06CG01CSG0200GP47L01244",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-tiramisu",
+      "categoryId": "glaces-parfums-speciaux",
+      "name": "Boule de glace Tiramisu",
+      "description": "",
+      "barcode": "F02S06CG01CSG0200GP25L01247",
+      "image": null,
+      "legacyImage": "/assets/tiramisu.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-de-la-passion",
+      "categoryId": "glaces-parfums-speciaux",
+      "name": "Boule de glace Yaourt fruits de la passion",
+      "description": "",
+      "barcode": "F02S06CG01CSG0200GP48L01245",
+      "image": null,
+      "legacyImage": "/assets/entremet-glace-yaourt-tropical.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-des-bois",
+      "categoryId": "glaces-parfums-speciaux",
+      "name": "Boule de glace Yaourt fruits des bois",
+      "description": "Une boule de glace, parfum yaourt fruits des bois.",
+      "barcode": "F02S06CG01CSG0200GP06L01243",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-des-bois.webp",
+      "legacyImage": "/assets/entremet-glace-yaourt-fruit-des-bois.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-ananas",
+      "categoryId": "glaces-sorbets",
+      "name": "Boule de glace Ananas",
+      "description": "Une boule de sorbet ananas.",
+      "barcode": "F02S06CG01CSG0300GP54L01253",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-ananas.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-chocolat-light",
+      "categoryId": "glaces-sorbets",
+      "name": "Boule de glace Chocolat Light",
+      "description": "",
+      "barcode": "F02S06CG01CSG0300GP44L03257",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-citron",
+      "categoryId": "glaces-sorbets",
+      "name": "Boule de glace Citron",
+      "description": "",
+      "barcode": "F02S06CG01CSG0300GP49L01248",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-fraise",
+      "categoryId": "glaces-sorbets",
+      "name": "Boule de glace Fraise",
+      "description": "Une boule de sorbet fraise.",
+      "barcode": "F02S06CG01CSG0300GP50L01249",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-fraise.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-fraise-light",
+      "categoryId": "glaces-sorbets",
+      "name": "Boule de glace Fraise Light",
+      "description": "",
+      "barcode": "F02S06CG01CSG0300GP50L03256",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-framboise",
+      "categoryId": "glaces-sorbets",
+      "name": "Boule de glace Framboise",
+      "description": "Une boule de sorbet framboise.",
+      "barcode": "F02S06CG01CSG0300GP53L01252",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-framboise.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-fruits-de-la-passion",
+      "categoryId": "glaces-sorbets",
+      "name": "Boule de glace Fruits de la passion",
+      "description": "",
+      "barcode": "F02S06CG01CSG0300GP52L01251",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-mangue",
+      "categoryId": "glaces-sorbets",
+      "name": "Boule de glace Mangue",
+      "description": "Une boule de sorbet mangue.",
+      "barcode": "F02S06CG01CSG0300GP51L01250",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-mangue.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-mangue-light",
+      "categoryId": "glaces-sorbets",
+      "name": "Boule de glace Mangue Light",
+      "description": "",
+      "barcode": "F02S06CG01CSG0300GP51L03259",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-vanille-light",
+      "categoryId": "glaces-sorbets",
+      "name": "Boule de glace Vanille Light",
+      "description": "",
+      "barcode": "F02S06CG01CSG0300GP41L03258",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-venezia-junior-boule-de-glace-azzuro-bleu-ciel-junior",
+      "categoryId": "glaces-venezia-junior",
+      "name": "Boule de glace Azzuro Bleu Ciel Junior",
+      "description": "",
+      "barcode": "F02S06CG01CSG0400GP55L02254",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-venezia-junior-boule-de-glace-bubble-kinder-junior",
+      "categoryId": "glaces-venezia-junior",
+      "name": "Boule de glace Bubble Kinder Junior",
+      "description": "",
+      "barcode": "F02S06CG01CSG0400GP56L02255",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-entremets-individuels-entremet-yaourt-fruits-des-bois",
+      "categoryId": "glaces-entremets-individuels",
+      "name": "Entremet Yaourt Fruits des Bois",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-entremets-glacees-gg-8p-yaourt-fruits-des-bois",
+      "categoryId": "glaces-entremets-glacees",
+      "name": "GG 8p Yaourt Fruits des Bois",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-entremets-glacees-gg-8p-dolce-latte",
+      "categoryId": "glaces-entremets-glacees",
+      "name": "GG 8p Dolce Latte",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-entremets-glacees-gg-8p-hawaienne",
+      "categoryId": "glaces-entremets-glacees",
+      "name": "GG 8p Hawaienne",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-entremets-glacees-gg-yaourt-exotique-8p",
+      "categoryId": "glaces-entremets-glacees",
+      "name": "GG Yaourt exotique 8p",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-glace-au-kg-creme-glacee-au-kg",
+      "categoryId": "glaces-glace-au-kg",
+      "name": "Creme glacee au kg",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-glace-au-kg-glace-light-au-kg",
+      "categoryId": "glaces-glace-au-kg",
+      "name": "Glace Light au kg",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-glace-au-kg-sorbet-au-kg",
+      "categoryId": "glaces-glace-au-kg",
+      "name": "Sorbet au kg",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "glaces-glace-au-kg-variegato-au-kg",
+      "categoryId": "glaces-glace-au-kg",
+      "name": "Variegato au kg",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-desserts-tiramisu",
+      "categoryId": "gourmandise-desserts",
+      "name": "Tiramisu",
+      "description": "Biscuit au café, crème mascarpone et fine poudre de cacao.",
+      "barcode": "F02S05CG01000000297",
+      "image": "/Menu-Maarif/Images/visuels-20261201/tiramisu-a5cdad.webp",
+      "legacyImage": "/assets/tiramisu.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-desserts-mousse-chocolat",
+      "categoryId": "gourmandise-desserts",
+      "name": "Mousse chocolat",
+      "description": "",
+      "barcode": "F02S05CG010000GP440684",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-desserts-panacota",
+      "categoryId": "gourmandise-desserts",
+      "name": "Panacota",
+      "description": "Crème vanillée accompagnée d’un coulis de framboise.",
+      "barcode": "F02S05CG01000000274",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-panacota.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-desserts-cookie-gourmet",
+      "categoryId": "gourmandise-desserts",
+      "name": "Cookie Gourmet",
+      "description": "Cookie au choix accompagné d’une boule de glace vanille et de sauces caramel et chocolat.",
+      "barcode": "F02S05CG010000GP780683",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-cookie-gourmet.webp",
+      "legacyImage": "/assets/cookie-au-chocolat.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-desserts-parfait-yaourt-fruit-des-bois",
+      "categoryId": "gourmandise-desserts",
+      "name": "Parfait Yaourt Fruit des bois",
+      "description": "2 boules de glace au yaourt fruits des bois, coulis de framboise et biscuit crumble.",
+      "barcode": "F02S05CG01000000685",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-parfait-yaourt-fruit-des-bois.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-desserts-fondant-gourmet",
+      "categoryId": "gourmandise-desserts",
+      "name": "Fondant Gourmet",
+      "description": "Fondant au choix accompagné d’une boule de glace vanille et de sauces caramel et chocolat.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-fondant-gourmet.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-desserts-salade-fraicheur",
+      "categoryId": "gourmandise-desserts",
+      "name": "Salade Fraicheur",
+      "description": "Fruits frais découpés et boule de glace vanille.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-salade-fraicheur.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-macaron",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Macaron",
+      "description": "Un macaron au choix.",
+      "barcode": "F02S05CG02CSGS030000352",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-macaron.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-muffin-chocolat",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Muffin Chocolat",
+      "description": "Muffin Chocolat.",
+      "barcode": "F02S05CG02CSGS0200GP440347",
+      "image": "/Menu-Maarif/Images/visuels-20261201/muffin-chocolat-2f6bf3.webp",
+      "legacyImage": "/assets/muffin-chocolat.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-muffin-citron",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Muffin Citron",
+      "description": "Muffin Citron.",
+      "barcode": "F02S05CG02CSGS0200GP490681",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-muffin-citron.webp",
+      "legacyImage": "/assets/muffin-chocolat.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-muffin-vanille",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Muffin Vanille",
+      "description": "Muffin Vanille.",
+      "barcode": "F02S05CG02CSGS0200GP410349",
+      "image": "/Menu-Maarif/Images/visuels-20261201/muffin-aux-pepites-de-chocolat-b39c2f.webp",
+      "legacyImage": "/assets/muffin-chocolat.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-cookie-chocolat",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Cookie Chocolat",
+      "description": "Cookie Chocolat.",
+      "barcode": "F02S05CG02CSGS0200GP440342",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cookie-au-chocolat-aa2ab8.webp",
+      "legacyImage": "/assets/cookie-au-chocolat.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-cookie-vanille",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Cookie Vanille",
+      "description": "Cookie Vanille.",
+      "barcode": "F02S05CG02CSGS0200GP410343",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cookie-vanille-0e4ecb.webp",
+      "legacyImage": "/assets/cookie-vanille.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-cookie-chocolat-amande",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Cookie Chocolat Amande",
+      "description": "Cookie Chocolat Amande.",
+      "barcode": "F02S05CG02CSGS020000678",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookie-chocolat-amande.webp",
+      "legacyImage": "/assets/cookie-au-chocolat.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-cookier-chocolat-dark-white",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Cookier Chocolat Dark White",
+      "description": "Cookier Chocolat Dark White.",
+      "barcode": "F02S05CG02CSGS020000680",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookier-chocolat-dark-white.webp",
+      "legacyImage": "/assets/cookie-au-chocolat.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-cookier-triple-chocolat",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Cookier Triple Chocolat",
+      "description": "Cookier Triple Chocolat.",
+      "barcode": "F02S05CG02CSGS020000679",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookier-triple-chocolat.webp",
+      "legacyImage": "/assets/cookie-au-chocolat.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-brownie",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Brownie",
+      "description": "Une part de brownie au chocolat.",
+      "barcode": "F02S05CG02CSGS020000341",
+      "image": "/Menu-Maarif/Images/visuels-20261201/brownie-6d5605.webp",
+      "legacyImage": "/assets/brownie.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-fondant-chocolat",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Fondant Chocolat",
+      "description": "Fondant au chocolat.",
+      "barcode": "F02S05CG02CSGS0200GP440344",
+      "image": "/Menu-Maarif/Images/visuels-20261201/fondant-au-chocolat-e0ec89.webp",
+      "legacyImage": "/assets/fondant-au-chocolat.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-fondant-framboise",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Fondant Framboise",
+      "description": "",
+      "barcode": "F02S05CG02CSGS0200GP530345",
+      "image": null,
+      "legacyImage": "/assets/fondant-au-chocolat.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-moelleux-moelleux",
+      "categoryId": "gourmandise-moelleux",
+      "name": "Moelleux",
+      "description": "Une part de moelleux au chocolat.",
+      "barcode": "F02S05CG02CSGS020000682",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-moelleux.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-tarte-tarte-amandes",
+      "categoryId": "gourmandise-tarte",
+      "name": "Tarte amandes",
+      "description": "Tarte amandine.",
+      "barcode": "F02S0500CSPI0300GP630323",
+      "image": "/Menu-Maarif/Images/visuels-20261201/tarte-amandine-f02462.webp",
+      "legacyImage": "/assets/tarte-amandine.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-tarte-tarte-caramel-beurre-sale",
+      "categoryId": "gourmandise-tarte",
+      "name": "Tarte Caramel Beurre Sale",
+      "description": "",
+      "barcode": "F02S0500CSPI0300GP660324",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-tarte-tarte-citron-meringuee",
+      "categoryId": "gourmandise-tarte",
+      "name": "Tarte Citron Meringuee",
+      "description": "Tarte au citron.",
+      "barcode": "F02S0500CSPI0300GP680327",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-tarte-tarte-citron-meringuee.webp",
+      "legacyImage": "/assets/tarte-citron.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-tarte-tarte-framboise-pistache",
+      "categoryId": "gourmandise-tarte",
+      "name": "Tarte Framboise pistache",
+      "description": "",
+      "barcode": "F02S0500CSPI0300GP720331",
+      "image": null,
+      "legacyImage": "/assets/tarte-kunaffa-pistache.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-tarte-tarte-kunafah",
+      "categoryId": "gourmandise-tarte",
+      "name": "Tarte Kunafah",
+      "description": "Tarte kunafa à la pistache.",
+      "barcode": "F02S0500CSPI0300GP700329",
+      "image": "/Menu-Maarif/Images/visuels-20261201/tarte-kunafa-pistache-1424ea.webp",
+      "legacyImage": "/assets/tarte-kunaffa-pistache.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-roule-citron",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Roule citron",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-brazilia",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Brazilia",
+      "description": "Biscuit amande garni d’une crème au café.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/brazilia-e1c4f1.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-cheesecake-citron",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Cheesecake Citron",
+      "description": "Biscuit crumble recouvert d’une crème au fromage blanc, déclinaison citron.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cheesecake-citron-6f768d.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-cheesecake-creme-brulee",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Cheesecake Creme brulee",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-cheesecake-fruits-rouges",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Cheesecake Fruits rouges",
+      "description": "Biscuit crumble recouvert d’une crème au fromage blanc, déclinaison fruits rouges.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cheesecake-fruits-rouges-1ba0cc.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-cheesecake-oreo",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Cheesecake Oreo",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-opera",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Opera",
+      "description": "Biscuit amande garni d’une ganache au chocolat et au café.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/opera-66532d.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-foret-noire",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Foret noire",
+      "description": "Génoise au chocolat garnie d’une crème montée à la vanille.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/foret-noire-c5a29e.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-saint-michel",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Saint michel",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-supreme-vanille-fruit-rouge",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Supreme vanille fruit rouge",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-casino-de-venize",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Casino de Venize",
+      "description": "Biscuit amande garni d’une crème noisette et caramel.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/casino-de-venise-8bcca8.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-merveilleux-chocolat",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Merveilleux Chocolat",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-merveilleux-praline",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Merveilleux Praliné",
+      "description": "Merveilleux au praliné.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/merveilleux-au-praline-ac8bff.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-roule-au-chocolat",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Roule au chocolat",
+      "description": "Biscuit au chocolat avec une crème au beurre au chocolat noir.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-patisseries-roule-au-chocolat.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-fingers-chocolat",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Fingers Chocolat",
+      "description": "Biscuit au chocolat, mousse au chocolat, glaçage au chocolat et éclats de noisettes.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/finger-au-chocolat-3569e6.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-foret-blanche",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Forêt Blanche",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-layer-cake-chocolat",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Layer Cake Chocolat",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-layer-cake-citron",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Layer Cake Citron",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-layer-cake-oreo",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Layer Cake Oreo",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-layer-cake-vanille",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Layer Cake Vanille",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-royal-chocolat",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Royal chocolat",
+      "description": "Biscuit au chocolat garni d’une ganache chocolatée et recouvert d’un glaçage au chocolat.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-patisseries-royal-chocolat.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-patisseries-charlotte-fruits-rouges",
+      "categoryId": "gourmandise-patisseries",
+      "name": "Charlotte fruits rouges",
+      "description": "Biscuit à la cuillère recouvert d’une crème mousseline à la vanille et d’un coulis de fruits rouges.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/charlotte-aux-fruits-rouges-e3309b.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-gateaux-et-entremets-e-10p-dolce-latte",
+      "categoryId": "gourmandise-gateaux-et-entremets",
+      "name": "E. 10p Dolce Latte",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-gateaux-et-entremets-e-10p-exotique",
+      "categoryId": "gourmandise-gateaux-et-entremets",
+      "name": "E. 10p Exotique",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gourmandise-gateaux-et-entremets-e-10p-tarte-citron",
+      "categoryId": "gourmandise-gateaux-et-entremets",
+      "name": "E. 10p Tarte Citron",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-americain",
+      "categoryId": "boissons-chaudes-cafe",
+      "name": "Cafe americain",
+      "description": "Café allongé.",
+      "barcode": "F01S01CB01CSB010000001",
+      "image": "/Menu-Maarif/Images/visuels-20261201/allonge-4786c3.webp",
+      "legacyImage": "/assets/espresso-allonge-double-espresso.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-espresso",
+      "categoryId": "boissons-chaudes-cafe",
+      "name": "Cafe Espresso",
+      "description": "Espresso.",
+      "barcode": "F01S01CB01CSB010000006",
+      "image": "/Menu-Maarif/Images/visuels-20261201/espresso-07df87.webp",
+      "legacyImage": "/assets/espresso-allonge-double-espresso.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-cortado",
+      "categoryId": "boissons-chaudes-cafe",
+      "name": "Cafe Cortado",
+      "description": "Cortado.",
+      "barcode": "F01S01CB01CSB010000706",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cortado-881281.webp",
+      "legacyImage": "/assets/cafe-amoratise-cortado.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-ness-ness",
+      "categoryId": "boissons-chaudes-cafe",
+      "name": "Cafe Ness Ness",
+      "description": "Ness Ness.",
+      "barcode": "F01S01CB01CSB010000707",
+      "image": "/Menu-Maarif/Images/visuels-20261201/ness-ness-58eab9.webp",
+      "legacyImage": "/assets/lait-ness-ness-the-infusion.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-cappuccino-italien",
+      "categoryId": "boissons-chaudes-cafe",
+      "name": "Cafe Cappuccino Italien",
+      "description": "Cappuccino.",
+      "barcode": "F01S01CB01CSB010000004",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cappuccino-93d1c9.webp",
+      "legacyImage": "/assets/cafe-creme-spanish-latte-flat-white-capuccino.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-creme",
+      "categoryId": "boissons-chaudes-cafe",
+      "name": "Cafe creme",
+      "description": "Café crème.",
+      "barcode": "F01S01CB01CSB010000003",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cafe-creme-233c7d.webp",
+      "legacyImage": "/assets/cafe-creme-spanish-latte-flat-white-capuccino.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-moka",
+      "categoryId": "boissons-chaudes-cafe",
+      "name": "Cafe Moka",
+      "description": "Café moka.",
+      "barcode": "F01S01CB01CSB010000008",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cafe-moka-2672f5.webp",
+      "legacyImage": "/assets/caramel-macchiato-cafe-moka.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-cafe-double-espresso",
+      "categoryId": "boissons-chaudes-cafe",
+      "name": "Double Espresso",
+      "description": "Double espresso.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/double-espresso-9f8452.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-capsule",
+      "categoryId": "boissons-chaudes-cafe",
+      "name": "Cafe Capsule",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-lait-lait-chocolat-chaud",
+      "categoryId": "boissons-chaudes-lait",
+      "name": "Lait Chocolat chaud",
+      "description": "Chocolat chaud classique.",
+      "barcode": "F01S01CB01CSB020000009",
+      "image": "/Menu-Maarif/Images/visuels-20261201/chocolat-chaud-d63ea6.webp",
+      "legacyImage": "/assets/chocolat-chaud.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-lait-lait-chaud-froid",
+      "categoryId": "boissons-chaudes-lait",
+      "name": "Lait Chaud/Froid",
+      "description": "Lait servi chaud ou froid, au choix.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-chaudes-lait-lait-chaud-froid.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-specialites-cafe-aromatise",
+      "categoryId": "boissons-chaudes-specialites",
+      "name": "Cafe Aromatise",
+      "description": "Café aromatisé à la vanille ou au caramel, au choix.",
+      "barcode": "F01S01CB02000000710",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cafe-aromatise-713b55.webp",
+      "legacyImage": "/assets/cafe-amoratise-cortado.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-specialites-caramel-macchiato",
+      "categoryId": "boissons-chaudes-specialites",
+      "name": "Caramel macchiato",
+      "description": "Caramel macchiato.",
+      "barcode": "F01S01CB02000000713",
+      "image": "/Menu-Maarif/Images/visuels-20261201/caramel-macchiato-4ea491.webp",
+      "legacyImage": "/assets/caramel-macchiato-cafe-moka.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-specialites-flat-white",
+      "categoryId": "boissons-chaudes-specialites",
+      "name": "Flat white",
+      "description": "Flat white.",
+      "barcode": "F01S01CB02000000711",
+      "image": "/Menu-Maarif/Images/visuels-20261201/flat-white-85cc36.webp",
+      "legacyImage": "/assets/cafe-creme-spanish-latte-flat-white-capuccino.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-specialites-spanish-latte",
+      "categoryId": "boissons-chaudes-specialites",
+      "name": "Spanish latte",
+      "description": "Spanish latte.",
+      "barcode": "F01S01CB02000000712",
+      "image": "/Menu-Maarif/Images/visuels-20261201/spanish-latte-305ef9.webp",
+      "legacyImage": "/assets/cafe-creme-spanish-latte-flat-white-capuccino.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-specialites-affogato",
+      "categoryId": "boissons-chaudes-specialites",
+      "name": "Affogato",
+      "description": "Un espresso et une boule de glace au choix.",
+      "barcode": "F01S01CB02000000714",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-chaudes-specialites-affogato.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-specialites-chocolat-chaud-venezia",
+      "categoryId": "boissons-chaudes-specialites",
+      "name": "Chocolat chaud venezia",
+      "description": "Chocolat chaud servi avec une boule de glace et de la crème chantilly.",
+      "barcode": "F01S01CB02000000715",
+      "image": "/Menu-Maarif/Images/visuels-20261201/chocolat-chaud-d63ea6.webp",
+      "legacyImage": "/assets/chocolat-chaud.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-the-the-a-la-menthe",
+      "categoryId": "boissons-chaudes-the",
+      "name": "The a la menthe",
+      "description": "Thé à la menthe.",
+      "barcode": "F01S01CB01CSB030000708",
+      "image": "/Menu-Maarif/Images/visuels-20261201/the-a-la-menthe-9e3fb6.webp",
+      "legacyImage": "/assets/lait-ness-ness-the-infusion.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-the-the-infusion",
+      "categoryId": "boissons-chaudes-the",
+      "name": "The Infusion",
+      "description": "Infusion au choix.",
+      "barcode": "F01S01CB01CSB030000709",
+      "image": "/Menu-Maarif/Images/visuels-20261201/infusion-au-choix-f19b0a.webp",
+      "legacyImage": "/assets/lait-ness-ness-the-infusion.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-chaudes-the-verveine",
+      "categoryId": "boissons-chaudes-the",
+      "name": "Verveine",
+      "description": "Infusion de verveine.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/verveine-7e2637.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-americano",
+      "categoryId": "boissons-fraiches-cafe-glace",
+      "name": "Iced americano",
+      "description": "Iced americano.",
+      "barcode": "F01S02CB03000000716",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-americano-687d13.webp",
+      "legacyImage": "/assets/iced-americano.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-latte",
+      "categoryId": "boissons-fraiches-cafe-glace",
+      "name": "Iced latte",
+      "description": "Iced latte.",
+      "barcode": "F01S02CB03000000717",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-latte-e73af6.webp",
+      "legacyImage": "/assets/iced-latte-iced-spanish-latte.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-caramel-macchiato",
+      "categoryId": "boissons-fraiches-cafe-glace",
+      "name": "Iced Caramel macchiato",
+      "description": "Iced Caramel macchiato.",
+      "barcode": "F01S02CB03000000719",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-caramel-macchiato-aed2e2.webp",
+      "legacyImage": "/assets/iced-caramel-macchiato.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-spanish-latte",
+      "categoryId": "boissons-fraiches-cafe-glace",
+      "name": "Iced Spanish latte",
+      "description": "Iced Spanish latte.",
+      "barcode": "F01S02CB03000000718",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-spanish-latte-3ad31a.webp",
+      "legacyImage": "/assets/iced-latte-iced-spanish-latte.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-nutella-latte",
+      "categoryId": "boissons-fraiches-cafe-glace",
+      "name": "Iced Nutella latte",
+      "description": "Iced Nutella latte.",
+      "barcode": "F01S02CB03000000720",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-latte-nutella-033586.webp",
+      "legacyImage": "/assets/iced-nutella-latte.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-pistachio-latte",
+      "categoryId": "boissons-fraiches-cafe-glace",
+      "name": "Iced pistachio latte",
+      "description": "Iced pistachio latte.",
+      "barcode": "F01S02CB03000000721",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-latte-pistachio-19c08c.webp",
+      "legacyImage": "/assets/iced-pistachio-latte-milkhshake-pistachio-shake.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cocktail-cocktail-lenergetique",
+      "categoryId": "boissons-fraiches-cocktail",
+      "name": "Cocktail LEnergetique",
+      "description": "Lait, avocat, banane, dattes, fruits secs et miel.",
+      "barcode": "F01S02CB05000000025",
+      "image": "/Menu-Maarif/Images/visuels-20261201/jus-energetique-585aea.webp",
+      "legacyImage": "/assets/jus-energetique.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cocktail-virgin-mojito-fruit-de-la-passion",
+      "categoryId": "boissons-fraiches-cocktail",
+      "name": "Virgin mojito Fruit de la passion",
+      "description": "Citron vert, menthe fraîche, sucre de canne, soda et coulis de fruit de la passion.",
+      "barcode": "F01S02CB05000000726",
+      "image": "/Menu-Maarif/Images/visuels-20261201/virgin-mojito-passion-db537f.webp",
+      "legacyImage": "/assets/mocktail-mojito-et-mojito-fruit-de-la-passion.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cocktail-virgin-mojito-nature",
+      "categoryId": "boissons-fraiches-cocktail",
+      "name": "Virgin mojito Nature",
+      "description": "Citron vert, menthe fraîche, sucre de canne et soda.",
+      "barcode": "F01S02CB050000GP640727",
+      "image": "/Menu-Maarif/Images/visuels-20261201/virgin-mojito-classic-5e1a8b.webp",
+      "legacyImage": "/assets/mocktail-mojito-et-mojito-fruit-de-la-passion.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cocktail-cocktail-pina-colada",
+      "categoryId": "boissons-fraiches-cocktail",
+      "name": "Cocktail Pina Colada",
+      "description": "Jus d’ananas, ananas frais et lait de coco.",
+      "barcode": "F01S02CB05000000028",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pina-colada-d93df6.webp",
+      "legacyImage": "/assets/mocktail-pina-colada.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cocktail-dolce-vita",
+      "categoryId": "boissons-fraiches-cocktail",
+      "name": "Dolce vita",
+      "description": "Jus d’orange, fraise, mangue et framboise.",
+      "barcode": "F01S02CB05000000724",
+      "image": "/Menu-Maarif/Images/visuels-20261201/dolce-vita-575c2a.webp",
+      "legacyImage": "/assets/mocktail-dolce-vita.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cocktail-sunrise-tropical",
+      "categoryId": "boissons-fraiches-cocktail",
+      "name": "Sunrise tropical",
+      "description": "Jus d’orange, jus d’ananas et sirop de grenadine.",
+      "barcode": "F01S02CB05000000725",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sunrise-tropical-e10bc6.webp",
+      "legacyImage": "/assets/mocktail-sunrise-tropical.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-cocktail-cocktail-hawaii",
+      "categoryId": "boissons-fraiches-cocktail",
+      "name": "Cocktail Hawaii",
+      "description": "Ananas, mangue, banane et jus d’orange.",
+      "barcode": "",
+      "image": "/Menu-Maarif/Images/visuels-20261201/hawaii-c30d14.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-eau-eau-gazeuse-50cl",
+      "categoryId": "boissons-fraiches-eau",
+      "name": "Eau Gazeuse 50cl",
+      "description": "Eau minérale gazeuse Oulmès 50 cl.",
+      "barcode": "F01S02CB08CSB0600T0500035",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-eau-eau-gazeuse-50cl.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-eau-eau-plate-50cl",
+      "categoryId": "boissons-fraiches-eau",
+      "name": "Eau Plate 50cl",
+      "description": "Eau minérale plate Sidi Ali 50 cl.",
+      "barcode": "F01S02CB08CSB0600T0500039",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-eau-eau-plate-50cl.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-eau-eau-plate-33cl",
+      "categoryId": "boissons-fraiches-eau",
+      "name": "Eau Plate 33cl",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-jus-carotte-orange",
+      "categoryId": "boissons-fraiches-jus-frais",
+      "name": "Jus Carotte Orange",
+      "description": "",
+      "barcode": "F01S0200CSB04GG0200069",
+      "image": null,
+      "legacyImage": "/assets/jus-d-orange-et-carotte.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-jus-citron",
+      "categoryId": "boissons-fraiches-jus-frais",
+      "name": "Jus Citron",
+      "description": "Jus de citron.",
+      "barcode": "F01S0200CSB04GG0200070",
+      "image": "/Menu-Maarif/Images/visuels-20261201/jus-citron-cb1945.webp",
+      "legacyImage": "/assets/jus-citron-jus-tonic.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-jus-orange-presse",
+      "categoryId": "boissons-fraiches-jus-frais",
+      "name": "Jus Orange Presse",
+      "description": "Jus d’orange pressé.",
+      "barcode": "F01S0200CSB04GG0200076",
+      "image": "/Menu-Maarif/Images/visuels-20261201/jus-orange-cd656b.webp",
+      "legacyImage": "/assets/jus-d-orange-et-carotte.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-detox",
+      "categoryId": "boissons-fraiches-jus-frais",
+      "name": "Detox",
+      "description": "Pomme verte, concombre et menthe.",
+      "barcode": "F01S0200CSB04GG0100722",
+      "image": "/Menu-Maarif/Images/visuels-20261201/jus-detox-232619.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-detox-tonic",
+      "categoryId": "boissons-fraiches-jus-frais",
+      "name": "Detox Tonic",
+      "description": "Citron, menthe et gingembre.",
+      "barcode": "F01S0200CSB04GG0100064",
+      "image": "/Menu-Maarif/Images/visuels-20261201/jus-tonic-0e1d64.webp",
+      "legacyImage": "/assets/jus-citron-jus-tonic.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-jus-de-fruits",
+      "categoryId": "boissons-fraiches-jus-frais",
+      "name": "Jus de fruits",
+      "description": "Un fruit de saison au choix : fraise, pomme, banane ou mangue.",
+      "barcode": "F01S0200CSB04GG0200073",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-jus-frais-jus-de-fruits.webp",
+      "legacyImage": "/assets/jus-de-fruits-smoothie.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-smoothie",
+      "categoryId": "boissons-fraiches-jus-frais",
+      "name": "Smoothie",
+      "description": "Banane, fruits rouges et jus d’orange.",
+      "barcode": "F01S0200CSB040000723",
+      "image": "/Menu-Maarif/Images/visuels-20261201/smoothie-eefc46.webp",
+      "legacyImage": "/assets/jus-de-fruits-smoothie.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-mini-jus-orange",
+      "categoryId": "boissons-fraiches-jus-frais",
+      "name": "Mini Jus Orange",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-mini-carotte-orange",
+      "categoryId": "boissons-fraiches-jus-frais",
+      "name": "Mini Carotte Orange",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-milkshake-milkshake",
+      "categoryId": "boissons-fraiches-milkshake",
+      "name": "Milkshake",
+      "description": "2 boules de glace au choix mixées au lait, servies avec chantilly.",
+      "barcode": "F01S0200000000079",
+      "image": "/Menu-Maarif/Images/visuels-20261201/milkshake-classique-b10d5d.webp",
+      "legacyImage": "/assets/milkshake-classique.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-milkshake-orange-shake",
+      "categoryId": "boissons-fraiches-milkshake",
+      "name": "Orange Shake",
+      "description": "",
+      "barcode": "F01S0200000000080",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-milkshake-oreo-shake",
+      "categoryId": "boissons-fraiches-milkshake",
+      "name": "Oreo Shake",
+      "description": "2 boules de crèmes glacées cookies et vanille mixées avec des biscuits Oreo, servies avec chantilly.",
+      "barcode": "F01S0200000000081",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-milkshake-oreo-shake.webp",
+      "legacyImage": "/assets/milkshake-espresso-oreoshake.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-milkshake-milkshake-espresso-shake",
+      "categoryId": "boissons-fraiches-milkshake",
+      "name": "Milkshake Espresso shake",
+      "description": "2 boules de glace au choix avec espresso, mixées au lait et servies avec chantilly.",
+      "barcode": "F01S0200000000728",
+      "image": "/Menu-Maarif/Images/visuels-20261201/espresso-shake-974f86.webp",
+      "legacyImage": "/assets/milkshake-espresso-oreoshake.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-milkshake-milkshake-pistache-milano",
+      "categoryId": "boissons-fraiches-milkshake",
+      "name": "Milkshake Pistache milano",
+      "description": "2 boules de glace à la pistache et crème de pistache mixées au lait, servies avec chantilly.",
+      "barcode": "F01S0200000000729",
+      "image": "/Menu-Maarif/Images/visuels-20261201/milkshake-pistachio-888b40.webp",
+      "legacyImage": "/assets/iced-pistachio-latte-milkhshake-pistachio-shake.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-redbull",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Redbull",
+      "description": "",
+      "barcode": "F01S02CB08000000051",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-coca-cola",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Coca cola",
+      "description": "Coca cola en canette.",
+      "barcode": "F01S02CB08000000041",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-coca-cola-light",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Coca cola Light",
+      "description": "Coca cola Light en canette.",
+      "barcode": "F01S02CB08000000042",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola-light.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-coca-cola-zero",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Coca cola zero",
+      "description": "Coca cola zero en canette.",
+      "barcode": "F01S02CB08000000043",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola-zero.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-fanta-citron",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Fanta Citron",
+      "description": "Fanta Citron en canette.",
+      "barcode": "F01S02CB08000000044",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-fanta-citron.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-fanta-orange",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Fanta Orange",
+      "description": "Fanta Orange en canette.",
+      "barcode": "F01S02CB08000000045",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-fanta-orange.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-huwai",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Huwai",
+      "description": "Hawaï Tropical en canette.",
+      "barcode": "F01S02CB08000000046",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-huwai.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-ice-tea",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Ice Tea",
+      "description": "Lipton Ice Tea pêche en canette.",
+      "barcode": "F01S02CB08000000047",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-ice-tea.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-oasis",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Oasis",
+      "description": "",
+      "barcode": "F01S02CB08000000048",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-orangina",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Orangina",
+      "description": "Orangina en canette.",
+      "barcode": "F01S02CB08000000049",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-orangina.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-poms",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Poms",
+      "description": "Poms en canette.",
+      "barcode": "F01S02CB08000000050",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-poms.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-schweppes-citron",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Schweppes Citron",
+      "description": "Schweppes Citron en canette.",
+      "barcode": "F01S02CB08000000052",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-schweppes-citron.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-schweppes-tonic",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Schweppes Tonic",
+      "description": "Schweppes Tonic en canette.",
+      "barcode": "F01S02CB08000000053",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-schweppes-tonic.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "boissons-fraiches-soda-sprite",
+      "categoryId": "boissons-fraiches-soda",
+      "name": "Sprite",
+      "description": "Sprite en canette.",
+      "barcode": "F01S02CB08000000054",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-sprite.webp",
+      "legacyImage": null,
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "formules-combo-midi-combo-midi",
+      "categoryId": "formules-combo-midi",
+      "name": "Combo midi",
+      "description": "",
+      "barcode": "F03F01OG01000000737",
+      "image": null,
+      "legacyImage": "/assets/combo-midi.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "formules-combo-midi-pack-duo-supports",
+      "categoryId": "formules-combo-midi",
+      "name": "Pack Duo Supports",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "formules-offre-gourmande-pause-gourmande",
+      "categoryId": "formules-offre-gourmande",
+      "name": "Pause gourmande",
+      "description": "Une pâtisserie et une boisson chaude au choix.",
+      "barcode": "F03F01OG01000000588",
+      "image": "/Menu-Maarif/Images/visuels-valides/formules-offre-gourmande-pause-gourmande.webp",
+      "legacyImage": "/assets/dejeuner-gourmand.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "formules-combo-petit-dejeuner-petit-dej-des-champions",
+      "categoryId": "formules-combo-petit-dejeuner",
+      "name": "Petit Dej des Champions",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "formules-combo-snacking-mi-temps-gourmande",
+      "categoryId": "formules-combo-snacking",
+      "name": "Mi-temps Gourmande",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish-amande",
+      "categoryId": "accompagnements-and-supplements-supplements-in-dish",
+      "name": "Amande",
+      "description": "Amandes en supplément.",
+      "barcode": "F0200AS02000000739",
+      "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-amande.webp",
+      "legacyImage": "/assets/corbeille-mini-viennoiserie.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish-banane",
+      "categoryId": "accompagnements-and-supplements-supplements-in-dish",
+      "name": "Banane",
+      "description": "",
+      "barcode": "F0200AS02000000595",
+      "image": null,
+      "legacyImage": "/assets/corbeille-mini-viennoiserie.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish-creme-chantilly",
+      "categoryId": "accompagnements-and-supplements-supplements-in-dish",
+      "name": "Creme Chantilly",
+      "description": "Supplément de crème chantilly.",
+      "barcode": "F0200AS02000000592",
+      "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-creme-chantilly.webp",
+      "legacyImage": "/assets/corbeille-mini-viennoiserie.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish-noisette",
+      "categoryId": "accompagnements-and-supplements-supplements-in-dish",
+      "name": "Noisette",
+      "description": "Noisettes en supplément.",
+      "barcode": "F0200AS02000000593",
+      "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-noisette.webp",
+      "legacyImage": "/assets/entremet-glace-dome-nougat-noisette.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish-noix",
+      "categoryId": "accompagnements-and-supplements-supplements-in-dish",
+      "name": "Noix",
+      "description": "Supplément de noix.",
+      "barcode": "F0200AS02000000740",
+      "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-noix.webp",
+      "legacyImage": "/assets/corbeille-mini-viennoiserie.webp",
+      "contentStatus": "reference-enriched-photo-pending",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish-nutella",
+      "categoryId": "accompagnements-and-supplements-supplements-in-dish",
+      "name": "Nutella",
+      "description": "",
+      "barcode": "F0200AS02000000594",
+      "image": null,
+      "legacyImage": "/assets/corbeille-mini-viennoiserie.webp",
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-jus-frais-pers-jus-avocat",
+      "categoryId": "personnel-jus-frais-pers",
+      "name": "Jus Avocat",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-jus-frais-pers-jus-mangue",
+      "categoryId": "personnel-jus-frais-pers",
+      "name": "Jus Mangue",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-formules-pers-le-tradition",
+      "categoryId": "personnel-formules-pers",
+      "name": "Le Tradition",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-formules-pers-lamericain",
+      "categoryId": "personnel-formules-pers",
+      "name": "Lamericain",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-viennoiserie-pers-chausson-aux-pommes",
+      "categoryId": "personnel-viennoiserie-pers",
+      "name": "Chausson aux pommes",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-viennoiserie-pers-croissant-jambon",
+      "categoryId": "personnel-viennoiserie-pers",
+      "name": "Croissant Jambon",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-viennoiserie-pers-pain-suisse",
+      "categoryId": "personnel-viennoiserie-pers",
+      "name": "Pain Suisse",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-viennoiserie-pers-shneik",
+      "categoryId": "personnel-viennoiserie-pers",
+      "name": "Shneik",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-oeufs-omelettes-pers-deux-oeufs",
+      "categoryId": "personnel-oeufs-omelettes-pers",
+      "name": "Deux Oeufs",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-supplements-in-dish-pers-pain-grille",
+      "categoryId": "personnel-supplements-in-dish-pers",
+      "name": "Pain Grille",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-sandwich-pers-sandwich-nicois",
+      "categoryId": "personnel-sandwich-pers",
+      "name": "Sandwich Nicois",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-sandwich-pers-sandwich-marocain",
+      "categoryId": "personnel-sandwich-pers",
+      "name": "Sandwich Marocain",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-burger-pers-burger-cheese",
+      "categoryId": "personnel-burger-pers",
+      "name": "Burger Cheese",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-pizzas-pers-pizzas-vegetariana",
+      "categoryId": "personnel-pizzas-pers",
+      "name": "Pizzas Vegetariana",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-pizzas-pers-pizzas-viande-hachee",
+      "categoryId": "personnel-pizzas-pers",
+      "name": "Pizzas Viande Hachee",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-plats-du-jour-pers-couscous-du-vendredi-poulet",
+      "categoryId": "personnel-plats-du-jour-pers",
+      "name": "Couscous du Vendredi Poulet",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    },
+    {
+      "id": "personnel-plats-du-jour-pers-couscous-du-vendredi-viande",
+      "categoryId": "personnel-plats-du-jour-pers",
+      "name": "Couscous du Vendredi Viande",
+      "description": "",
+      "barcode": "",
+      "image": null,
+      "legacyImage": null,
+      "contentStatus": "legacy-needs-review",
+      "tech": {
+        "composition": "",
+        "contains": "",
+        "allergens": "",
+        "notes": ""
+      }
+    }
+  ],
+  "source": "Union of 12 existing GitHub menus; enriched content from validated Maârif reference. Photo binaries not yet imported. Legacy data requires review."
+}
