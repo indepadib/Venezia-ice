@@ -33,3 +33,7 @@ Chaque version doit avoir un audit daté, des écarts identifiés et une liste d
 
 ### Statut
 Revue statique réalisée. Recette navigateur, captures et mesure de performance restent à exécuter/consulter. Le succès du build ne vaut pas validation artistique.
+
+### Audit statique V6 — correction immédiate
+- Contraste estimé (couleurs CSS unies, hors composition réelle): texte crème/bordeaux 10.31:1; nom produit/crème 13.42:1; prix/rose 8.72:1; texte secondaire/rose 5.27:1. Point faible détecté: rose du titre sur extrémité claire du gradient 3.74:1 (suffisant pour grand texte mais perfectible). Extrémité assombrie; nouveau rapport 5.18:1. Contraste effectif à contrôler sur capture, notamment sur textures et verre dépoli.
+- Fichier maison.css autonome, sans nouveau paquet d'exécution; motif intégré. Contrôles CSS et menu en lecture seule effectués statiquement.
