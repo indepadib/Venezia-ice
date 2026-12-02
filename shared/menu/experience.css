@@ -425,3 +425,39 @@
 @media(max-width:340px){.editorial-v5 .products{grid-template-columns:1fr}.editorial-v5 .gallery-items{grid-auto-columns:44%}.editorial-v5 .official-brand img{width:95px}}
 @media(prefers-reduced-transparency:reduce){.editorial-v5 .masthead,.editorial-v5 .tools{background:#fffaf6;backdrop-filter:none;-webkit-backdrop-filter:none}}
 @media(prefers-reduced-motion:reduce){.editorial-v5 *{transition:none!important;animation:none!important}}
+
+/* V5.1: bring useful content above the fold on the QR-code journey. */
+.editorial-v5 .gallery-tile,.editorial-v5 .feature-card{transition:transform .2s ease,box-shadow .2s ease}
+.editorial-v5 .gallery-tile:focus-visible,.editorial-v5 .product-media:focus-visible{outline:3px solid #9a567a;outline-offset:-3px}
+.editorial-v5 .gallery-items{overscroll-behavior-x:contain}
+.editorial-v5 .gallery-copy strong{min-height:2.4em;display:flex;align-items:center}
+.editorial-v5 .product-media{position:relative}
+.editorial-v5 .product-media:focus-visible{z-index:1}
+.editorial-v5 .product .price{font-variant-numeric:tabular-nums}
+.editorial-v5 .hero-text-only .hero-copy{max-width:800px}
+.editorial-v5 .product-media img{background:#fff}
+@media(min-width:361px) and (max-width:650px){
+ .editorial-v5 .experience-hero{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:stretch;min-height:222px;margin:13px 0 24px}
+ .editorial-v5 .hero-copy{padding:20px 6px 19px 16px;justify-content:center}
+ .editorial-v5 .hero-copy .hero-kicker{font-size:8px;letter-spacing:.09em;margin-bottom:10px}
+ .editorial-v5 .hero-copy h1{font-size:clamp(29px,7.8vw,45px);letter-spacing:-.055em;margin:0 0 11px}
+ .editorial-v5 .hero-copy .hero-intro{font-size:11px;line-height:1.5;margin-bottom:12px}
+ .editorial-v5 .hero-actions{gap:6px}
+ .editorial-v5 .hero-actions button{font-size:10px;min-height:44px;padding:6px 11px}
+ .editorial-v5 .hero-actions .outline{padding-inline:8px}
+ .editorial-v5 .location{margin-top:10px}
+ .editorial-v5 .hero-photo{height:auto;min-height:0;margin:8px 8px 8px 0;align-self:stretch;background:#fff}
+ .editorial-v5 .hero-photo img{height:100%;width:100%;object-fit:contain}
+ .editorial-v5 .hero-photo span{max-width:calc(100% - 12px);right:6px;bottom:7px;font-size:9px;padding:5px 8px;overflow-wrap:anywhere}
+ .editorial-v5 .hero-text-only{grid-template-columns:1fr}
+ .editorial-v5 .hero-text-only .hero-copy{padding:24px 20px}
+ .editorial-v5 .universe-gallery{margin-bottom:24px}
+}
+@media(max-width:650px){
+ .editorial-v5 .product p{font-size:12px;line-height:1.45}
+ .editorial-v5 .product .content{padding:10px 9px 8px}
+ .editorial-v5 .gallery-copy strong{font-size:11px}
+ .editorial-v5 .view-toggle{min-height:44px}
+ .editorial-v5 .head-actions select,.editorial-v5 .head-actions button{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){.editorial-v5 .gallery-tile,.editorial-v5 .feature-card{transition:none}}
