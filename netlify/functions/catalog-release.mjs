@@ -25,15 +25,15 @@ export default async function handler(req){
   const raw=await req.text();if(raw.length>1000000)return reply({error:"Requête trop volumineuse"},413);
   let payload;try{payload=JSON.parse(raw)}catch{return reply({error:"JSON invalide"},400)}
   if(!payload||payload.version!==sha)return reply({error:"Version obsolète : recharger avant de modifier"},409);
-  let release;try{release=prepareRelease(master,books,payload.changes)}catch(e){return reply({error:e.message},422)}
+  let release;try{release=prepareRelease(master,books,payload.changes,payload.productChanges??[])}catch(e){return reply({error:e.message},422)}
   const parent=await github(token,"/git/commits/"+sha);
-  const tree=await github(token,"/git/trees","POST",{base_tree:parent.tree.sha,tree:[{path:"data/catalogs/store-pricebooks.json",mode:"100644",type:"blob",content:JSON.stringify(release.next,null,2)+"\n"},{path:"data/previews/network-menu.json",mode:"100644",type:"blob",content:JSON.stringify(release.preview)+"\n"}]});
-  const commit=await github(token,"/git/commits","POST",{message:"catalog: "+release.count+" changement(s) validé(s) — Venezia admin "+user.id,tree:tree.sha,parents:[sha]});
+  const tree=await github(token,"/git/trees","POST",{base_tree:parent.tree.sha,tree:[{path:"data/catalogs/master.json",mode:"100644",type:"blob",content:JSON.stringify(release.master,null,2)+"\n"},{path:"data/catalogs/store-pricebooks.json",mode:"100644",type:"blob",content:JSON.stringify(release.next,null,2)+"\n"},{path:"data/previews/network-menu.json",mode:"100644",type:"blob",content:JSON.stringify(release.preview)+"\n"}]});
+  const commit=await github(token,"/git/commits","POST",{message:"catalog: "+release.count+" changement(s) en brouillon — Venezia admin "+user.id,tree:tree.sha,parents:[sha]});
   const head="venezia/release/"+randomUUID();
   // Branch and preview are saved together; never write directly to production.
   await github(token,"/git/refs","POST",{ref:"refs/heads/"+head,sha:commit.sha});
   try{
-   const pr=await github(token,"/pulls","POST",{title:"Venezia — "+release.count+" modification(s) tarifaires",head,base,body:"Brouillon créé par l'administration. Contrôler les écarts avant fusion. Aucune publication automatique.",draft:true});
+   const pr=await github(token,"/pulls","POST",{title:"Venezia — "+release.count+" modification(s) du catalogue",head,base,body:"Brouillon créé par l'administration. Contrôler les écarts avant fusion. Aucune publication automatique.",draft:true});
    return reply({state:"draft",url:pr.html_url,number:pr.number,version:commit.sha},201);
   }catch{return reply({state:"branch-saved",branch:head,version:commit.sha,message:"Brouillon sauvegardé sur GitHub, pull request à ouvrir manuellement."},202)}
  }catch(e){console.error("Venezia release error",e.name);return reply({error:"Service temporairement indisponible"},503)}

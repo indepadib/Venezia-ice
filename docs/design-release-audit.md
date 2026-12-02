@@ -43,3 +43,9 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 - Audit des données: 278 références dont 17 internes, 261 publiques. Maârif: 175 visibles, 175 photos approuvées et 175 compositions renseignées. 11 autres établissements: 261 visibles chacun, 175 photos et compositions, 86 références à enrichir. Aucun tarif public manquant constaté dans le référentiel actuel; présence d'une composition ≠ validation des allergènes.
 - Management Center: couverture documentaire par établissement, liens vers les références à compléter, filtres photo/contenu. Fonctionnalités limitées à la lecture de la qualité et à la navigation; édition des contenus produits non encore implémentée.
 - Tests adaptés au hero sans produit. Validation du rendu navigateur, login Identity, sauvegarde authentifiée et séparation des fichiers internes encore nécessaires. Ne pas confondre couverture documentaire et autorisation de publication.
+
+## V6.2 — Management Center, édition de contenu
+- Fiches réseau éditables: nom, description, composition, ingrédients mentionnés, allergènes et source. Prévisualisation locale, annulation, export/import de brouillon, revue des changements et sauvegarde serveur versionnée.
+- Validation serveur: champs autorisés uniquement, longueur et types, références internes interdites, doublons et no-op rejetés, source technique requise. Projection et référentiel sauvegardés dans le même commit de brouillon. Aucune écriture directe en production.
+- Photos existantes préservées; upload et remplacement non implémentés. Ne pas inventer des recettes ni des allergènes.
+- Tests unitaires ajoutés; exécution et authentification réelle à confirmer. CI étendue aux PR vers les branches venezia. Aucun changement des données existantes ou du hero.

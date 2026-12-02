@@ -1,7 +1,7 @@
 name: Venezia catalog checks
 on:
   pull_request:
-    branches: [main]
+    branches: [main, 'venezia/**']
     paths:
       - 'Menu-*/**'
       - 'data/**'
