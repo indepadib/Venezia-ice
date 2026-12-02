@@ -12,3 +12,8 @@
     X-Robots-Tag = "noindex, nofollow"
     Cache-Control = "no-store"
     Referrer-Policy = "no-referrer"
+
+[[redirects]]
+  from = "/Menu-Maarif/Images/uploads/*"
+  to = "/.netlify/functions/catalog-photo?file=:splat"
+  status = 200

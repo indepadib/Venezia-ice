@@ -123,7 +123,7 @@ function bindNetwork(){
  $("wifi-button").addEventListener("click",()=>$("wifi").showModal());$("wifi-close").addEventListener("click",()=>$("wifi").close());
 }
 async function init(){try{
- const response=await fetch(document.body.dataset.catalog,{cache:"no-cache"});if(!response.ok)throw Error("HTTP "+response.status);
+ const catalogUrl=document.body.dataset.network==="true"&&location.hostname==="venezia-ice.netlify.app"?"/.netlify/functions/catalog-public":document.body.dataset.catalog;const response=await fetch(catalogUrl,{cache:"no-cache"});if(!response.ok)throw Error("HTTP "+response.status);
  const source=await response.json();
  if(document.body.dataset.network==="true"){initNetwork(source);bindNetwork();}else{data=source;validate(data);nav();render();}
  $("search").addEventListener("input",()=>{clearTimeout(searchTimer);if(network){selected="all";activeCategory="all";syncSearch();nav();searchTimer=setTimeout(render,100)}else render()});
