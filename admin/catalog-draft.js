@@ -1,39 +1,33 @@
 "use strict";
 (() => {
 const $=id=>document.getElementById(id);
-const node=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e};
-const normalize=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-let master,books,dirty=false;
-function current(){return books.stores.find(s=>s.id===$("store").value)}
-function status(){const s=current(),rows=Object.values(s.listings);$("summary").textContent=rows.filter(r=>r.visible).length+" / "+master.products.length+" articles visibles · "+rows.filter(r=>r.price===null).length+" tarifs manquants";$("dirty").textContent=dirty?"Brouillon modifié — non publié":"Aucune modification"}
-function change(){dirty=true;status()}
-function render(){
- const s=current(),q=normalize($("query").value).trim(),mode=$("filter").value,category=$("category").value;
- const frag=document.createDocumentFragment();
- for(const p of master.products){const listing=s.listings[p.id];if(!listing)continue;
- if(q&&!normalize([p.name,p.id,p.barcode].join(" ")).includes(q))continue;
- if(category&&p.categoryId!==category)continue;
- if(mode==="visible"&&!listing.visible||mode==="hidden"&&listing.visible||mode==="missing"&&listing.price!==null)continue;
- const tr=node("tr"),name=node("td",p.name),code=node("small",p.id);name.append(node("br"),code);
- const priceCell=node("td"),price=node("input");price.type="number";price.min="0";price.step="0.01";price.value=listing.price??"";price.setAttribute("aria-label","Prix "+p.name);
- price.addEventListener("change",()=>{const n=price.value===""?null:Number(price.value);if(n!==null&&(!Number.isFinite(n)||n<0)){price.value=listing.price??"";return}listing.price=n;if(n===null)listing.visible=false;change();render()});
- priceCell.append(price);
- const visCell=node("td"),vis=node("input");vis.type="checkbox";vis.checked=listing.visible;vis.disabled=listing.price===null;vis.setAttribute("aria-label","Afficher "+p.name);
- vis.addEventListener("change",()=>{listing.visible=vis.checked;change();if(mode!=="all")render()});visCell.append(vis);
- tr.append(name,priceCell,visCell);frag.append(tr);
- }
- $("rows").replaceChildren(frag);status();
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
+const norm=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const fmt=new Intl.NumberFormat("fr-MA",{maximumFractionDigits:2});
+let master,books,baseline,products,internal,selected=new Set(),mode="store",history=[];
+const clone=x=>JSON.parse(JSON.stringify(x));
+const current=()=>books.stores.find(s=>s.id===$("store").value);
+const safePrice=v=>v===null||typeof v==="number"&&Number.isFinite(v)&&v>=0&&Math.abs(v*100-Math.round(v*100))<1e-7;
+function changes(){const out=[];for(const s of books.stores){const before=baseline.stores.find(b=>b.id===s.id);for(const [id,l] of Object.entries(s.listings)){const b=before.listings[id];if(l.price!==b.price||l.visible!==b.visible)out.push({store:s.id,id,before:b,after:l})}}return out}
+function validate(candidate){
+ if(candidate.schemaVersion!==baseline.schemaVersion||candidate.currency!==baseline.currency||!Array.isArray(candidate.stores)||candidate.stores.length!==baseline.stores.length)throw Error("Structure du fichier invalide");
+ const seen=new Set();for(const s of candidate.stores){const original=baseline.stores.find(b=>b.id===s.id);if(!original||seen.has(s.id)||!s.listings||Object.keys(s.listings).length!==products.size)throw Error("Établissement invalide");seen.add(s.id);
+ for(const [id,l] of Object.entries(s.listings)){if(!products.has(id)||!l||!safePrice(l.price)||typeof l.visible!=="boolean"||l.visible&&l.price===null)throw Error("Association invalide : "+id)}}
 }
-function exportDraft(){const payload={...books,stores:books.stores.map(s=>({...s,listings:s.listings}))};const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)+"\n"],{type:"application/json"}));const a=node("a");a.href=url;a.download="store-pricebooks.draft.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-async function load(){
- try{const responses=await Promise.all([fetch("../data/catalogs/master.json"),fetch("../data/catalogs/store-pricebooks.json")]);if(responses.some(r=>!r.ok))throw Error("Chargement impossible");
- [master,books]=await Promise.all(responses.map(r=>r.json()));
- for(const s of books.stores){const o=node("option",s.name);o.value=s.id;$("store").append(o)}
- for(const c of master.categories){const o=node("option",c.name);o.value=c.id;$("category").append(o)}
- for(const id of ["store","filter","category"])$(id).addEventListener("change",render);
- $("query").addEventListener("input",render);$("export").addEventListener("click",exportDraft);$("export").disabled=false;render();
- window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
- }catch(e){$("summary").textContent="Catalogue indisponible";console.error(e)}
-}
+function message(t){$("message").textContent=t}
+function status(){const s=current(),rows=Object.entries(s.listings),diff=changes();$("k-total").textContent=master.products.length;$("k-visible").textContent=rows.filter(([id,r])=>r.visible&&!internal.has(id)).length;$("k-missing").textContent=rows.filter(([,r])=>r.price===null).length;$("k-changes").textContent=diff.length;$("dirty").textContent=diff.length?diff.length+" modification(s) non publiée(s)":"Aucune modification";$("undo").disabled=!history.length;$("export").disabled=!diff.length;$("selection-count").textContent=selected.size+" sélectionné(s)";$("bulk").disabled=!selected.size}
+function snapshot(){history.push(clone(books));if(history.length>15)history.shift()}
+function apply(s,id,patch){const l=s.listings[id];const next={...l,...patch};if(!safePrice(next.price))throw Error("Prix invalide (MAD, deux décimales maximum)");if(next.visible&&next.price===null)throw Error("Renseigner le prix avant d'activer");if(next.price===l.price&&next.visible===l.visible)return false;Object.assign(l,next);return true}
+function filtered(){const s=current(),q=norm($("query").value).trim(),f=$("filter").value,cat=$("category").value;return master.products.filter(p=>{const l=s.listings[p.id];return (!q||norm([p.name,p.id,p.barcode].join(" ")).includes(q))&&(!cat||p.categoryId===cat)&&(f==="all"||f==="visible"&&l.visible&&!internal.has(p.id)||f==="hidden"&&!l.visible||f==="missing"&&l.price===null||f==="internal"&&internal.has(p.id))})}
+function cellPrice(s,p){const td=el("td"),input=el("input");input.type="number";input.min="0";input.step="0.01";input.value=s.listings[p.id].price??"";input.setAttribute("aria-label",s.name+" : prix "+p.name);input.addEventListener("change",()=>{try{const v=input.value===""?null:Number(input.value);snapshot();apply(s,p.id,v===null?{price:null,visible:false}:{price:v});message("");render()}catch(e){history.pop();input.value=s.listings[p.id].price??"";message(e.message)}});td.append(input);return td}
+function cellVisible(s,p){const td=el("td"),input=el("input");input.type="checkbox";input.checked=s.listings[p.id].visible;input.disabled=s.listings[p.id].price===null||internal.has(p.id);input.setAttribute("aria-label","Afficher "+p.name);input.addEventListener("change",()=>{snapshot();apply(s,p.id,{visible:input.checked});render()});td.append(input);return td}
+function render(){const rows=filtered(),s=current();$("store").disabled=false;$("table").classList.toggle("matrix",mode==="matrix");$("thead").replaceChildren();const header=el("tr");if(mode==="store"){const th=el("th"),check=el("input");check.type="checkbox";check.checked=rows.length>0&&rows.every(p=>selected.has(p.id));check.setAttribute("aria-label","Sélectionner les résultats");check.addEventListener("change",()=>{for(const p of rows)check.checked?selected.add(p.id):selected.delete(p.id);render()});th.append(check);header.append(th)}header.append(el("th","Produit","product-col"));if(mode==="store")header.append(el("th","Prix DH"),el("th","Visible"));else for(const b of books.stores)header.append(el("th",b.name));$("thead").append(header);
+const frag=document.createDocumentFragment();for(const p of rows){const tr=el("tr");if(mode==="store"){const td=el("td"),check=el("input");check.type="checkbox";check.checked=selected.has(p.id);check.setAttribute("aria-label","Sélectionner "+p.name);check.addEventListener("change",()=>{check.checked?selected.add(p.id):selected.delete(p.id);status()});td.append(check);tr.append(td)}const name=el("td",undefined,"product-col");name.append(el("strong",p.name),el("small",internal.has(p.id)?"Interne · Personnel":p.barcode||p.id));if(!p.description)name.append(el("small","Descriptif à compléter","missing"));tr.append(name);if(mode==="store")tr.append(cellPrice(s,p),cellVisible(s,p));else for(const b of books.stores){const td=cellPrice(b,p);td.append(el("small",internal.has(p.id)?"Interne":b.listings[p.id].visible?"Visible":"Masqué"));tr.append(td)}frag.append(tr)}$("rows").replaceChildren(frag);$("result-count").textContent=rows.length+" résultat(s)";$("bulk-panel").hidden=mode!=="store";status()}
+function bulk(){const s=current(),ids=[...selected],op=$("operation").value;const raw=$("amount").value,amount=Number(raw);try{if(!ids.length)throw Error("Sélection vide");if(["fixed","delta","percent"].includes(op)&&(raw.trim()===""||!Number.isFinite(amount)))throw Error("Montant requis");const patches=[];for(const id of ids){const l=s.listings[id];if(op==="show"&&internal.has(id))continue;let patch;if(op==="show"||op==="hide")patch={visible:op==="show"};else{if(op!=="fixed"&&l.price===null)throw Error("Prix manquant : "+products.get(id).name);const p=op==="fixed"?amount:op==="delta"?l.price+amount:l.price*(1+amount/100);patch={price:Math.round(p*100)/100}}const next={...l,...patch};if(!safePrice(next.price)||next.visible&&next.price===null)throw Error("Modification invalide : "+products.get(id).name);patches.push([id,patch])}if(!patches.length)throw Error("Aucune référence applicable");if(!confirm("Appliquer à "+patches.length+" référence(s) de "+s.name+" uniquement ?"))return;snapshot();for(const [id,patch] of patches)apply(s,id,patch);message(patches.length+" référence(s) traitée(s) dans "+s.name+".");render()}catch(e){message(e.message)}}
+function download(value,name){const url=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)+"\n"],{type:"application/json"})),a=el("a");a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function showReview(){const diff=changes(),frag=document.createDocumentFragment();for(const c of diff){const tr=el("tr"),s=books.stores.find(b=>b.id===c.store);tr.append(el("td",s.name),el("td",products.get(c.id).name),el("td",(c.before.price??"—")+" → "+(c.after.price??"—")),el("td",(c.before.visible?"Visible":"Masqué")+" → "+(c.after.visible?"Visible":"Masqué")));frag.append(tr)}$("review-rows").replaceChildren(frag);$("review-title").textContent=diff.length+" modification(s)";$("review").showModal()}
+async function load(){try{const r=await Promise.all([fetch("../data/catalogs/master.json"),fetch("../data/catalogs/store-pricebooks.json")]);if(r.some(x=>!x.ok))throw Error("Chargement impossible");[master,books]=await Promise.all(r.map(x=>x.json()));baseline=clone(books);products=new Map(master.products.map(p=>[p.id,p]));const cats=new Set(master.categories.filter(c=>c.sectionId==="personnel").map(c=>c.id));internal=new Set(master.products.filter(p=>cats.has(p.categoryId)).map(p=>p.id));validate(books);
+for(const s of books.stores){const o=el("option",s.name);o.value=s.id;$("store").append(o)}for(const c of master.categories){const o=el("option",c.name);o.value=c.id;$("category").append(o)}
+$("store").addEventListener("change",()=>{selected.clear();render()});for(const id of ["filter","category"])$(id).addEventListener("change",()=>{selected.clear();render()});$("query").addEventListener("input",()=>{selected.clear();render()});$("view").addEventListener("change",()=>{mode=$("view").value;selected.clear();render()});$("bulk").addEventListener("click",bulk);$("undo").addEventListener("click",()=>{if(history.length){books=history.pop();render();message("Dernière modification annulée.")}});$("inspect").addEventListener("click",showReview);$("close-review").addEventListener("click",()=>$("review").close());$("export").addEventListener("click",()=>{validate(books);download(books,"store-pricebooks.draft.json");message("Brouillon exporté ; aucun menu publié.")});$("import").addEventListener("change",async()=>{try{const file=$("import").files[0];if(!file)return;const next=JSON.parse(await file.text());validate(next);snapshot();books=clone(baseline);for(const s of books.stores)s.listings=clone(next.stores.find(n=>n.id===s.id).listings);selected.clear();render();message("Brouillon importé.")}catch(e){message(e.message)}finally{$("import").value=""}});$("operation").addEventListener("change",()=>{$("amount").disabled=["show","hide"].includes($("operation").value)});$("inspect").disabled=false;window.addEventListener("beforeunload",e=>{if(changes().length){e.preventDefault();e.returnValue=""}});render();message("")}catch(e){message("Catalogue indisponible : "+e.message)}}
 load();
 })();
