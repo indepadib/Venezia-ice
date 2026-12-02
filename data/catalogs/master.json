@@ -344,14 +344,15 @@
       "barcode": "F02S0300000000659",
       "image": "/Menu-Maarif/Images/visuels-20261201/le-bien-etre-9f7142.webp",
       "legacyImage": "/assets/brunch-bien-etre.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Boisson chaude et jus frais ou détox au choix. Tartine au saumon, avocat et graines de courge, chia pudding au coulis de framboise et salade de fruits.",
         "contains": "Chia · Graines de courge · Salade · Saumon · Framboise · Fruits · Avocat",
         "allergens": "",
         "notes": "Boisson chaude au choix : café, café crème ou thé à la menthe. Servi avec une bouteille d’eau minérale.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-brunch-le-brunch-signature",
@@ -361,14 +362,15 @@
       "barcode": "F02S0300000000526",
       "image": "/Menu-Maarif/Images/visuels-valides/petit-dejeuner-brunch-le-brunch-signature.webp",
       "legacyImage": "/assets/brunch-duo-signature.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "2 boissons chaudes et 2 jus d’orange ou de carotte, corbeille de 3 mini-viennoiseries, panier du boulanger avec jben, huile d’olive et confiture, omelette au choix, pancakes au choix et 2 yaourts au granola.",
         "contains": "Viennoiseries · Huile d’olive · Orange · Yaourt · Jben · Granola · Confiture",
         "allergens": "",
         "notes": "Boisson chaude au choix : café, café crème ou thé à la menthe. Servi avec une bouteille d’eau minérale.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-extra-extra-salade-de-fruit",
@@ -426,14 +428,15 @@
       "barcode": "F02S03CP01000000528",
       "image": "/Menu-Maarif/Images/visuels-20261201/l-express-dac9ed.webp",
       "legacyImage": "/assets/l-express.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Boisson chaude au choix, jus d’orange ou de carotte et corbeille de 3 mini-viennoiseries.",
         "contains": "Viennoiseries · Orange",
         "allergens": "",
         "notes": "Boisson chaude au choix : café, café crème ou thé à la menthe. Servi avec une bouteille d’eau minérale.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-formules-petit-dej-venezia-kids",
@@ -443,14 +446,15 @@
       "barcode": "F02S03CP01000000738",
       "image": "/Menu-Maarif/Images/visuels-valides/petit-dejeuner-formules-petit-dej-venezia-kids.webp",
       "legacyImage": "/assets/panier-du-boulanger.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Chocolat chaud, bol de cornflakes au yaourt, salade de fruits et pancakes au Nutella.",
         "contains": "Salade · Yaourt · Chocolat · Fruits · Nutella · Cornflakes",
         "allergens": "",
         "notes": "Formule petit déjeuner enfant.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-formules-le-francais",
@@ -460,14 +464,15 @@
       "barcode": "F02S03CP01000000658",
       "image": "/Menu-Maarif/Images/visuels-20261201/le-francais-bab68e.webp",
       "legacyImage": "/assets/le-francais.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Boisson chaude au choix, jus d’orange ou de carotte, une viennoiserie, un croque parisien et un yaourt au granola.",
         "contains": "Viennoiseries · Orange · Yaourt · Granola",
         "allergens": "",
         "notes": "Boisson chaude au choix : café, café crème ou thé à la menthe. Servi avec une bouteille d’eau minérale.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-formules-le-gourmand",
@@ -477,14 +482,15 @@
       "barcode": "F02S03CP01000000535",
       "image": "/Menu-Maarif/Images/visuels-20261201/le-gourmand-4f78cb.webp",
       "legacyImage": "/assets/le-gourmand.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Boisson chaude au choix, jus d’orange ou de carotte, corbeille gourmande de 2 pistolets, 2 mini-viennoiseries et pain grillé avec jben et huile d’olive, une omelette au choix et un yaourt au granola.",
         "contains": "Pain · Viennoiseries · Huile d’olive · Orange · Yaourt · Jben · Granola",
         "allergens": "",
         "notes": "Boisson chaude au choix : café, café crème ou thé à la menthe. Servi avec une bouteille d’eau minérale.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-formules-le-beldi",
@@ -494,14 +500,15 @@
       "barcode": "F02S03CP01000000529",
       "image": "/Menu-Maarif/Images/visuels-20261201/le-beldi-7ceda6.webp",
       "legacyImage": "/assets/le-beldi.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Boisson chaude au choix, jus d’orange ou de carotte, œufs au khlii, yaourt aux amandes grillées et assortiment marocain de msamen, harcha et pain, accompagné de miel, jben et huile d’olive.",
         "contains": "Pain · Khlii · Msamen · Harcha · Huile d’olive · Orange · Amande · Yaourt · Jben · Œuf · Miel",
         "allergens": "",
         "notes": "Boisson chaude au choix : café, café crème ou thé à la menthe. Servi avec une bouteille d’eau minérale.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-formules-l-anglais",
@@ -511,14 +518,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/l-anglais-09ef7d.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Boisson chaude au choix, jus d’orange ou de carotte, 2 œufs au plat, saucisse de bœuf, jambon de dinde, haricots blancs à la sauce tomate, poêlée de champignons et tomates, et panier du boulanger.",
         "contains": "Haricots · Orange · Œuf · Dinde · Bœuf · Tomate · Champignons",
         "allergens": "",
         "notes": "Boisson chaude au choix : café, café crème ou thé à la menthe. Servi avec une bouteille d’eau minérale.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-formules-le-champion",
@@ -624,14 +632,15 @@
       "barcode": "F02S03CP04CSP020000502",
       "image": "/Menu-Maarif/Images/visuels-20261201/omelette-khlii-a91ed7.webp",
       "legacyImage": "/assets/omelette-au-choix.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Omelette au khlii.",
         "contains": "Khlii",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-oeufs-and-omelettes-omelette-champignons",
@@ -641,14 +650,15 @@
       "barcode": "F02S03CP04CSP020000499",
       "image": "/Menu-Maarif/Images/visuels-20261201/omelette-au-choix-a86baa.webp",
       "legacyImage": "/assets/omelette-au-choix.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Omelette aux champignons.",
         "contains": "Champignons",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-oeufs-and-omelettes-omelette-fromage",
@@ -658,14 +668,15 @@
       "barcode": "F02S03CP04CSP020000500",
       "image": "/Menu-Maarif/Images/visuels-20261201/omelette-au-choix-a86baa.webp",
       "legacyImage": "/assets/omelette-au-choix.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Omelette au fromage.",
         "contains": "Fromage",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-oeufs-and-omelettes-omelette-western",
@@ -691,14 +702,15 @@
       "barcode": "F02S03CP04000000664",
       "image": "/Menu-Maarif/Images/visuels-20261201/chia-pudding-03e60c.webp",
       "legacyImage": "/assets/chia-pudding.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Chia pudding accompagné de son coulis de framboise.",
         "contains": "Chia · Framboise",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-a-la-carte-pancake-au-chocolat",
@@ -708,14 +720,15 @@
       "barcode": "F02S03CP04000000665",
       "image": "/Menu-Maarif/Images/visuels-20261201/pancakes-a3fca5.webp",
       "legacyImage": "/assets/pancake-au-choix.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Pancakes accompagnés d’un coulis au chocolat.",
         "contains": "Chocolat",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-a-la-carte-pancake-au-framboise",
@@ -725,14 +738,15 @@
       "barcode": "F02S03CP040000GP530665",
       "image": "/Menu-Maarif/Images/visuels-valides/petit-dejeuner-a-la-carte-pancake-au-framboise.webp",
       "legacyImage": "/assets/",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Pancakes accompagnés d’un coulis de framboise.",
         "contains": "Framboise",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-a-la-carte-croissant-sale-gourmand",
@@ -742,14 +756,15 @@
       "barcode": "F02S03CP04000000666",
       "image": "/Menu-Maarif/Images/visuels-20261201/croissant-sale-gourmand-b2fee3.webp",
       "legacyImage": "/assets/croissant-sale-gourmand.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Croissant fourré d’une omelette au fromage et à la ciboulette.",
         "contains": "Croissant · Fromage",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-a-la-carte-croissant-simple",
@@ -839,14 +854,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/corbeille-mini-viennoiseries-ceffba.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Assortiment de mini-croissant, mini-pain au chocolat et mini-pain aux raisins.",
         "contains": "Pain · Croissant · Chocolat",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-paniers-pain-viennoiserie-panier-du-boulanger",
@@ -856,14 +872,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/panier-du-boulanger-b02834.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "2 pistolets accompagnés de 3 éléments au choix : beurre, confiture, miel, jben, olives noires ou huile d’olive.",
         "contains": "Pain · Huile d’olive · Olives noires · Beurre · Jben · Miel · Confiture",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "petit-dejeuner-accompagnements-et-fraicheurs-jben-beurre-miel-confiture",
@@ -905,14 +922,15 @@
       "barcode": "F0200CM03CSM0700T0700448",
       "image": "/Menu-Maarif/Images/visuels-20261201/burger-gourmet-6e3679.webp",
       "legacyImage": "/assets/burger-gourmet-burger-supreme.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Bun burger, steak haché, oignons caramélisés, tomate, salade, champignons frais, tranches de cheddar et sauce burger. Servi avec des frites.",
         "contains": "Pain · Oignon · Salade · Cheddar · Tomate · Champignons",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-burger-burger-crispy-chicken",
@@ -922,14 +940,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/burger-chicken-crispy-e052cb.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Bun burger, poulet croustillant, tomate, cornichons, oignons, salade, tranches de cheddar et sauce césar maison. Servi avec des frites.",
         "contains": "Pain · Oignon · Salade · Cheddar · Poulet · Tomate",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-burger-burger-le-supreme",
@@ -939,14 +958,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/burger-supreme-180c16.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Bun burger, double steak haché, tomate, oignons caramélisés, salade, champignons frais, jambon de dinde, cheddar et sauce burger. Servi avec des frites.",
         "contains": "Pain · Oignon · Salade · Cheddar · Dinde · Tomate · Champignons",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-croque-monsieur-croque-monsieur",
@@ -956,14 +976,15 @@
       "barcode": "F0200CM03CSM060000456",
       "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-croque-monsieur-fc7b68.webp",
       "legacyImage": "/assets/croque-monsieur.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Pain de mie toasté, béchamel, jambon de dinde et fromage gratiné. Servi avec des frites.",
         "contains": "Pain · Béchamel · Fromage · Dinde",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-entrees-salade-nicoise",
@@ -973,14 +994,15 @@
       "barcode": "F0200CM03CSM03GG0700402",
       "image": "/Menu-Maarif/Images/visuels-20261201/salade-nicoise-5ce03f.webp",
       "legacyImage": "/assets/salade-nicoise.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Mesclun de salade, thon, œuf mollet, oignon, haricots verts, pommes grenailles, olives noires, concombre et vinaigrette maison.",
         "contains": "Haricots · Pommes grenailles · Oignon · Concombre · Salade · Olives noires · Œuf · Thon",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-entrees-salade-cesar",
@@ -990,14 +1012,15 @@
       "barcode": "F0200CM03CSM03GG0700394",
       "image": "/Menu-Maarif/Images/visuels-20261201/salade-cesar-66405c.webp",
       "legacyImage": "/assets/salade-cesar.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Salade romaine, poulet croustillant, œuf de caille, croûtons, parmesan et sauce césar maison.",
         "contains": "Salade · Croûtons · Parmesan · Œuf · Poulet",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-entrees-fraicheur-aux-gambas",
@@ -1023,14 +1046,15 @@
       "barcode": "F0200CM03CSM03GG0700730",
       "image": "/Menu-Maarif/Images/visuels-20261201/salade-quinoa-saumon-7da23b.webp",
       "legacyImage": "/assets/salade-quinoa.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Quinoa, saumon, avocat, mangue, concombre et sauce asiatique.",
         "contains": "Concombre · Mangue · Saumon · Avocat · Quinoa",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-kids-venezia-kids-spaghetti",
@@ -1056,14 +1080,15 @@
       "barcode": "F0200CB02CSM040000430",
       "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-kids-kids-venezia-kids-burger.webp",
       "legacyImage": "/assets/burger-crispy-chicken.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Mini-burger, une eau et une boule de glace.",
         "contains": "Glace",
         "allergens": "",
         "notes": "La carte ne détaille pas la garniture du mini-burger. L’eau a été confirmée par l’équipe Venezia.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-kids-kids-venezia-kids-pizza",
@@ -1073,14 +1098,15 @@
       "barcode": "F0200CB02CSM040000431",
       "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-kids-kids-venezia-kids-pizza.webp",
       "legacyImage": "/assets/pizza.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Petite pizza à la viande hachée, une eau et une boule de glace.",
         "contains": "Viande hachée · Glace",
         "allergens": "",
         "notes": "L’eau a été confirmée par l’équipe Venezia. Le parfum de glace photographié est illustratif.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-panini-panini-thon",
@@ -1154,14 +1180,15 @@
       "barcode": "F0200CM02CSM02GG0400355",
       "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-linguine-bolognaise.webp",
       "legacyImage": "/assets/pate-bolognaise.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Linguine, sauce tomate, viande hachée et basilic.",
         "contains": "Viande hachée · Tomate",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pastas-penne-bolognaise",
@@ -1171,14 +1198,15 @@
       "barcode": "F0200CM02CSM02GG0500363",
       "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-penne-bolognaise.webp",
       "legacyImage": "/assets/pate-bolognaise.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Penne, sauce tomate, viande hachée et basilic.",
         "contains": "Viande hachée · Tomate",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pastas-spaghetti-bolognaise",
@@ -1188,14 +1216,15 @@
       "barcode": "F0200CM02CSM02GG0600371",
       "image": "/Menu-Maarif/Images/visuels-20261201/pates-bolognaise-7c6ba6.webp",
       "legacyImage": "/assets/pate-bolognaise.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Spaghetti, sauce tomate, viande hachée et basilic.",
         "contains": "Viande hachée · Tomate",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pastas-linguine-alfredo",
@@ -1205,14 +1234,15 @@
       "barcode": "F0200CM02CSM02GG0400731",
       "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-linguine-alfredo.webp",
       "legacyImage": "/assets/pate-alfredo.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Linguine, sauce Alfredo, poulet, champignons de Paris et parmesan.",
         "contains": "Parmesan · Poulet · Champignons",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pastas-penne-alfredo",
@@ -1222,14 +1252,15 @@
       "barcode": "F0200CM02CSM02GG0500732",
       "image": "/Menu-Maarif/Images/visuels-20261201/pates-alfredo-c5f123.webp",
       "legacyImage": "/assets/pate-alfredo.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Penne, sauce Alfredo, poulet, champignons de Paris et parmesan.",
         "contains": "Parmesan · Poulet · Champignons",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pastas-spaghetti-alfredo",
@@ -1239,14 +1270,15 @@
       "barcode": "F0200CM02CSM02GG0600733",
       "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-spaghetti-alfredo.webp",
       "legacyImage": "/assets/pate-alfredo.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Spaghetti, sauce Alfredo, poulet, champignons de Paris et parmesan.",
         "contains": "Parmesan · Poulet · Champignons",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pastas-linguine-frutti-di-mare",
@@ -1256,14 +1288,15 @@
       "barcode": "F0200CM02CSM02GG0400357",
       "image": "/Menu-Maarif/Images/visuels-20261201/pates-frutti-di-mare-737d0f.webp",
       "legacyImage": "/assets/pate-frutti-di-mare.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Linguine, sauce rose et cocktail de fruits de mer.",
         "contains": "Fruits de mer · Fruits",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pastas-penne-frutti-di-mare",
@@ -1273,14 +1306,15 @@
       "barcode": "F0200CM02CSM02GG0500365",
       "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-penne-frutti-di-mare.webp",
       "legacyImage": "/assets/pate-frutti-di-mare.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Penne, sauce rose et cocktail de fruits de mer.",
         "contains": "Fruits de mer · Fruits",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pastas-spaghetti-frutti-di-mare",
@@ -1290,14 +1324,15 @@
       "barcode": "F0200CM02CSM02GG0600373",
       "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-spaghetti-frutti-di-mare.webp",
       "legacyImage": "/assets/pate-frutti-di-mare.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Spaghetti, sauce rose et cocktail de fruits de mer.",
         "contains": "Fruits de mer · Fruits",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pizzas-pizzas-margherita",
@@ -1307,14 +1342,15 @@
       "barcode": "F0200CM02CSM010000385",
       "image": "/Menu-Maarif/Images/visuels-20261201/pizza-margherita-ee6574.webp",
       "legacyImage": "/assets/pizza.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Sauce tomate, mozzarella et origan.",
         "contains": "Mozzarella · Tomate",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pizzas-pizza-italienne",
@@ -1324,14 +1360,15 @@
       "barcode": "F0200CM02CSM010000734",
       "image": "/Menu-Maarif/Images/visuels-20261201/pizza-italienne-940ac4.webp",
       "legacyImage": "/assets/pizza.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Sauce tomate, légumes grillés, mozzarella et origan.",
         "contains": "Mozzarella · Tomate",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pizzas-pizzas-al-tonno",
@@ -1341,14 +1378,15 @@
       "barcode": "F0200CM02CSM010000379",
       "image": "/Menu-Maarif/Images/visuels-20261201/pizza-al-tonno-6e05be.webp",
       "legacyImage": "/assets/pizza.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Sauce tomate, thon, olives noires, oignons, poivrons, mozzarella et origan.",
         "contains": "Oignon · Poivron · Olives noires · Mozzarella · Thon · Tomate",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pizzas-pizzas-bismarck",
@@ -1358,14 +1396,15 @@
       "barcode": "F0200CM02CSM010000380",
       "image": "/Menu-Maarif/Images/visuels-20261201/pizza-bismarck-f92d3b.webp",
       "legacyImage": "/assets/pizza.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Sauce tomate, viande hachée, champignons frais, oignons, mozzarella et origan.",
         "contains": "Oignon · Mozzarella · Viande hachée · Tomate · Champignons",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pizzas-pizzas-poulet",
@@ -1375,14 +1414,15 @@
       "barcode": "F0200CM02CSM010000745",
       "image": "/Menu-Maarif/Images/visuels-20261201/pizza-con-pollo-funghi-7b4b9d.webp",
       "legacyImage": "/assets/pizza.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Sauce tomate, poulet mariné, poivrons, champignons frais, mozzarella et origan.",
         "contains": "Poivron · Mozzarella · Poulet · Tomate · Champignons",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-pizzas-pizzas-quatro-fromaggi",
@@ -1408,14 +1448,15 @@
       "barcode": "F0200CM02CSM010000384",
       "image": "/Menu-Maarif/Images/visuels-20261201/pizza-frutti-di-mare-19248f.webp",
       "legacyImage": "/assets/pizza.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Sauce tomate, fruits de mer en persillade, mozzarella et origan.",
         "contains": "Mozzarella · Fruits de mer · Fruits · Tomate",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-plats-du-jour-couscous-poulet",
@@ -1473,14 +1514,15 @@
       "barcode": "F0200CM03CSM050000464",
       "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-campagnard-2bd5b2.webp",
       "legacyImage": "/assets/campagnard.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Baguette au sésame, blanc de poulet mariné, Édam, tomates, cornichons et mayonnaise. Servi avec des frites.",
         "contains": "Pain · Mayonnaise · Édam · Poulet · Sésame · Tomate",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-sandwich-sandwich-kefta",
@@ -1490,14 +1532,15 @@
       "barcode": "F0200CM03CSM050000468",
       "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-marocain-kefta-51a8bf.webp",
       "legacyImage": "/assets/marocain-kefta.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Baguette à l’ancienne, kefta, oignons, tomates et poivrons sautés, sauce légèrement poivrée. Servi avec des frites.",
         "contains": "Pain · Oignon · Poivron · Tomate",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-sandwich-sandwich-poulet",
@@ -1507,14 +1550,15 @@
       "barcode": "F0200CM03CSM050000472",
       "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-marocain-poulet-663214.webp",
       "legacyImage": "/assets/marocain-poulet.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Baguette à l’ancienne, poulet, oignons, tomates et poivrons sautés, sauce légèrement poivrée. Servi avec des frites.",
         "contains": "Pain · Oignon · Poivron · Poulet · Tomate",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-sandwich-menu-midi",
@@ -1524,14 +1568,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-sandwich-menu-midi.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Sandwich au choix accompagné d’un soda au choix. Les sandwichs sont servis avec des frites.",
         "contains": "Sandwich au choix accompagné d’un soda au choix. Les sandwichs sont servis avec des frites",
         "allergens": "",
         "notes": "Le sandwich et le soda photographiés illustrent une combinaison possible.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-sandwich-sandwich-tuna-fraicheur",
@@ -1541,14 +1586,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-tuna-fraicheur-92e589.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Pain ciabatta, rillette au thon, poivrons rouges grillés et roquette. Servi avec des frites.",
         "contains": "Pain · Poivron · Roquette · Thon",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "menu-midi-sandwich-club-sandwich",
@@ -1590,14 +1636,15 @@
       "barcode": "F02S04CS02CSC010000573",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-parisienne-2db71b.webp",
       "legacyImage": "/assets/crepe-parisienne.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe garnie de béchamel, jambon de dinde et fromage.",
         "contains": "Béchamel · Fromage · Dinde",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepe-salee-crepe-salee-forestiere",
@@ -1607,14 +1654,15 @@
       "barcode": "F02S04CS02CSC010000673",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-forestiere-a280f2.webp",
       "legacyImage": "/assets/crepe-forestiere.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe garnie de béchamel, poulet, champignons et fromage.",
         "contains": "Béchamel · Fromage · Poulet · Champignons",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepe-salee-crepe-salee-scandinave",
@@ -1624,14 +1672,15 @@
       "barcode": "F02S04CS02CSC010000674",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-scandinave-a218fe.webp",
       "legacyImage": "/assets/crepe-scandinave.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe garnie de cream cheese, saumon, avocat et roquette.",
         "contains": "Roquette · Saumon · Avocat",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepe-salee-crepe-3-fromages",
@@ -1641,14 +1690,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-3-fromages-556e25.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe garnie de béchamel, Édam, mozzarella et cheddar.",
         "contains": "Béchamel · Mozzarella · Cheddar · Édam",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepes-sucre-crepe-sucre",
@@ -1674,14 +1724,15 @@
       "barcode": "F02S04CS02CSC0200GP830578",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-confiture-1716a1.webp",
       "legacyImage": "/assets/crepe-confiture.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe accompagnée de confiture.",
         "contains": "Confiture",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepes-sucre-crepe-nutella",
@@ -1691,14 +1742,15 @@
       "barcode": "F02S04CS02CSC0200GP850582",
       "image": "/Menu-Maarif/Images/visuels-valides/snacking-crepes-sucre-crepe-nutella.webp",
       "legacyImage": "/assets/crepe-nutella-banane.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe au Nutella, banane, noix et amandes effilées.",
         "contains": "Amande · Noix · Banane · Nutella",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepes-sucre-crepe-caramelo",
@@ -1708,14 +1760,15 @@
       "barcode": "F02S04CS02CSC020000669",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-caramelo-f373dc.webp",
       "legacyImage": "/assets/crepe-caramel.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe à la sauce caramel, banane et glace nougat.",
         "contains": "Glace · Banane · Caramel",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepes-sucre-crepe-citron",
@@ -1725,14 +1778,15 @@
       "barcode": "F02S04CS02CSC0200GP490667",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-citron-422e1b.webp",
       "legacyImage": "/assets/crepe-citron.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe au crémeux citron, sorbet citron et biscuit crumble.",
         "contains": "Crumble · Biscuit · Citron",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepes-sucre-crepe-ferrero",
@@ -1742,14 +1796,15 @@
       "barcode": "F02S04CS02CSC0200GP460668",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-ferrero-2c01a5.webp",
       "legacyImage": "/assets/crepe-ferrero.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe au Nutella, Ferrero, noisettes concassées et glace vanille.",
         "contains": "Noisette · Glace · Nutella · Ferrero · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepes-sucre-crepe-pistachio",
@@ -1759,14 +1814,15 @@
       "barcode": "F02S04CS02CSC020000670",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-pistachio-e634cd.webp",
       "legacyImage": "/assets/crepe-pistachio.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe au crémeux pistache, sauce chocolat au lait et glace vanille.",
         "contains": "Pistache · Lait · Chocolat · Glace · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepes-sucre-crepe-venezia",
@@ -1776,14 +1832,15 @@
       "barcode": "F02S04CS02CSC020000671",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-venezia-0613a2.webp",
       "legacyImage": "/assets/crepe-venezia.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe au coulis de fruits rouges, chantilly et glace au yaourt fruits des bois.",
         "contains": "Chantilly · Yaourt · Glace · Fruits",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepes-sucre-crepe-supreme",
@@ -1793,14 +1850,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-supreme-1a8374.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe au Nutella, banane, amandes grillées, fruits de saison et boule de glace vanille.",
         "contains": "Amande · Glace · Fruits · Banane · Nutella · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepes-sucre-crepe-nature",
@@ -1810,14 +1868,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-nature-d42770.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe nature.",
         "contains": "Crêpe nature",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "snacking-crepes-sucre-crepe-miel",
@@ -1827,14 +1886,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/crepe-miel-4b9d0a.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crêpe accompagnée de miel.",
         "contains": "Miel",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-coupes-signature-coupe-au-choix",
@@ -1860,14 +1920,15 @@
       "barcode": "F02S06CG02000000695",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-bambino.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "2 boules de glace : chocolat et vanille ou fraise, coulis de framboise et chantilly.",
         "contains": "Fraise · Chantilly · Chocolat · Glace · Framboise · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-coupes-signature-coupe-capri",
@@ -1877,14 +1938,15 @@
       "barcode": "F02S06CG02000000694",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-capri.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "3 boules de glace : vanille, chocolat et fraise, servies avec une banane et de la chantilly.",
         "contains": "Fraise · Chantilly · Chocolat · Glace · Banane · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-coupes-signature-coupe-florence",
@@ -1894,14 +1956,15 @@
       "barcode": "F02S06CG02000000689",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-florence.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "3 boules de glace : yaourt fruits des bois, vanille et cherry mania, coulis de framboise et chantilly.",
         "contains": "Chantilly · Yaourt · Glace · Framboise · Fruits · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-coupes-signature-coupe-milano",
@@ -1911,14 +1974,15 @@
       "barcode": "F02S06CG02000000693",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-milano.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "3 boules de glace : dolce latte, cookie et noisette, sauce chocolat et chantilly.",
         "contains": "Noisette · Chantilly · Chocolat · Glace",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-coupes-signature-coupe-portofino",
@@ -1928,14 +1992,15 @@
       "barcode": "F02S06CG02000000690",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-portofino.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "3 boules de sorbet : fraise, ananas et mangue, tranches de fruits de saison, coulis de framboise et chantilly.",
         "contains": "Mangue · Ananas · Fraise · Chantilly · Framboise · Fruits",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-coupes-signature-coupe-roma",
@@ -1945,14 +2010,15 @@
       "barcode": "F02S06CG02000000692",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-roma.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "3 boules de glace : vanille, corne de gazelle et café, sauce caramel et chantilly.",
         "contains": "Chantilly · Café · Glace · Caramel · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-coupes-signature-coupe-gran-venezia",
@@ -1962,14 +2028,15 @@
       "barcode": "F02S06CG02000000691",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-gran-venezia.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "6 boules de glace ou de sorbet au choix, fruits de saison et chantilly.",
         "contains": "Chantilly · Glace · Fruits",
         "allergens": "",
         "notes": "Les parfums et fruits de la photo illustrent une composition possible.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-coupes-signature-3-boules-de-glace",
@@ -1995,14 +2062,15 @@
       "barcode": "F02S06CG01CSG0100GP38L01232",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-cafe.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de glace, parfum cafe.",
         "contains": "Glace",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-cremes-glacees-boule-de-glace-caramel",
@@ -2012,14 +2080,15 @@
       "barcode": "F02S06CG01CSG0100GP43L01238",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-caramel.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de glace, parfum caramel.",
         "contains": "Glace · Caramel",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-cremes-glacees-boule-de-glace-chocolat",
@@ -2029,14 +2098,15 @@
       "barcode": "F02S06CG01CSG0100GP44L01239",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-chocolat.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de glace, parfum chocolat.",
         "contains": "Chocolat · Glace",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-cremes-glacees-boule-de-glace-noisette",
@@ -2046,14 +2116,15 @@
       "barcode": "F02S06CG01CSG0100GP39L01233",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-noisette.webp",
       "legacyImage": "/assets/entremet-glace-dome-nougat-noisette.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de glace, parfum noisette.",
         "contains": "Noisette · Glace",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-cremes-glacees-boule-de-glace-nougat",
@@ -2079,14 +2150,15 @@
       "barcode": "F02S06CG01CSG0100GP40L01235",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-pistache.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de glace, parfum pistache.",
         "contains": "Pistache · Glace",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-cremes-glacees-boule-de-glace-vanille",
@@ -2096,14 +2168,15 @@
       "barcode": "F02S06CG01CSG0100GP41L01236",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-vanille.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de glace, parfum vanille.",
         "contains": "Glace · Vanille",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-cremes-glacees-boule-de-glace-yaourt-nature",
@@ -2129,14 +2202,15 @@
       "barcode": "F02S06CG01CSG0200GP45L01240",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-cherry-mania.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de glace, parfum cherry mania.",
         "contains": "Glace",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-parfums-speciaux-boule-de-glace-cookies",
@@ -2146,14 +2220,15 @@
       "barcode": "F02S06CG01CSG0200GP21L01241",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-cookies.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de glace, parfum cookies.",
         "contains": "Glace",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-parfums-speciaux-boule-de-glace-dolce-latte",
@@ -2163,14 +2238,15 @@
       "barcode": "F02S06CG01CSG0200GP22L01246",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-dolce-latte.webp",
       "legacyImage": "/assets/entremet-glace-dolce-latte.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de glace, parfum dolce latte.",
         "contains": "Glace",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-parfums-speciaux-boule-de-glace-ferrero",
@@ -2180,14 +2256,15 @@
       "barcode": "F02S06CG01CSG0200GP46L01242",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-ferrero.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de glace, parfum ferrero.",
         "contains": "Glace · Ferrero",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-parfums-speciaux-boule-de-glace-stracciatella",
@@ -2245,14 +2322,15 @@
       "barcode": "F02S06CG01CSG0200GP06L01243",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-des-bois.webp",
       "legacyImage": "/assets/entremet-glace-yaourt-fruit-des-bois.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de glace, parfum yaourt fruits des bois.",
         "contains": "Yaourt · Glace · Fruits",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-sorbets-boule-de-glace-ananas",
@@ -2262,14 +2340,15 @@
       "barcode": "F02S06CG01CSG0300GP54L01253",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-ananas.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de sorbet ananas.",
         "contains": "Ananas",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-sorbets-boule-de-glace-chocolat-light",
@@ -2311,14 +2390,15 @@
       "barcode": "F02S06CG01CSG0300GP50L01249",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-fraise.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de sorbet fraise.",
         "contains": "Fraise",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-sorbets-boule-de-glace-fraise-light",
@@ -2344,14 +2424,15 @@
       "barcode": "F02S06CG01CSG0300GP53L01252",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-framboise.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de sorbet framboise.",
         "contains": "Framboise",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-sorbets-boule-de-glace-fruits-de-la-passion",
@@ -2377,14 +2458,15 @@
       "barcode": "F02S06CG01CSG0300GP51L01250",
       "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-mangue.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une boule de sorbet mangue.",
         "contains": "Mangue",
         "allergens": "",
         "notes": "La carte indique le parfum sans détailler la recette ni les ingrédients de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "glaces-sorbets-boule-de-glace-mangue-light",
@@ -2602,14 +2684,15 @@
       "barcode": "F02S05CG01000000297",
       "image": "/Menu-Maarif/Images/visuels-20261201/tiramisu-a5cdad.webp",
       "legacyImage": "/assets/tiramisu.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Biscuit au café, crème mascarpone et fine poudre de cacao.",
         "contains": "Biscuit · Mascarpone · Café",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-desserts-mousse-chocolat",
@@ -2635,14 +2718,15 @@
       "barcode": "F02S05CG01000000274",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-panacota.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Crème vanillée accompagnée d’un coulis de framboise.",
         "contains": "Framboise · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-desserts-cookie-gourmet",
@@ -2652,14 +2736,15 @@
       "barcode": "F02S05CG010000GP780683",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-cookie-gourmet.webp",
       "legacyImage": "/assets/cookie-au-chocolat.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Cookie au choix accompagné d’une boule de glace vanille et de sauces caramel et chocolat.",
         "contains": "Chocolat · Glace · Caramel · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-desserts-parfait-yaourt-fruit-des-bois",
@@ -2669,14 +2754,15 @@
       "barcode": "F02S05CG01000000685",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-parfait-yaourt-fruit-des-bois.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "2 boules de glace au yaourt fruits des bois, coulis de framboise et biscuit crumble.",
         "contains": "Crumble · Biscuit · Yaourt · Glace · Framboise · Fruits",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-desserts-fondant-gourmet",
@@ -2686,14 +2772,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-fondant-gourmet.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Fondant au choix accompagné d’une boule de glace vanille et de sauces caramel et chocolat.",
         "contains": "Chocolat · Glace · Caramel · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-desserts-salade-fraicheur",
@@ -2703,14 +2790,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-salade-fraicheur.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Fruits variés découpés avec une boule de glace vanille.",
         "contains": "Glace · Fruits · Vanille",
         "allergens": "",
         "notes": "L’assortiment de fruits peut varier selon la disponibilité.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-macaron",
@@ -2720,14 +2808,15 @@
       "barcode": "F02S05CG02CSGS030000352",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-macaron.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Un macaron au choix.",
         "contains": "Un macaron au choix",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-muffin-chocolat",
@@ -2737,14 +2826,15 @@
       "barcode": "F02S05CG02CSGS0200GP440347",
       "image": "/Menu-Maarif/Images/visuels-20261201/muffin-chocolat-2f6bf3.webp",
       "legacyImage": "/assets/muffin-chocolat.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Muffin Chocolat.",
         "contains": "Chocolat",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-muffin-citron",
@@ -2754,14 +2844,15 @@
       "barcode": "F02S05CG02CSGS0200GP490681",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-muffin-citron.webp",
       "legacyImage": "/assets/muffin-chocolat.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Muffin Citron.",
         "contains": "Citron",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-muffin-vanille",
@@ -2771,14 +2862,15 @@
       "barcode": "F02S05CG02CSGS0200GP410349",
       "image": "/Menu-Maarif/Images/visuels-20261201/muffin-aux-pepites-de-chocolat-b39c2f.webp",
       "legacyImage": "/assets/muffin-chocolat.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Muffin Vanille.",
         "contains": "Vanille",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-cookie-chocolat",
@@ -2788,14 +2880,15 @@
       "barcode": "F02S05CG02CSGS0200GP440342",
       "image": "/Menu-Maarif/Images/visuels-20261201/cookie-au-chocolat-aa2ab8.webp",
       "legacyImage": "/assets/cookie-au-chocolat.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Cookie Chocolat.",
         "contains": "Chocolat",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-cookie-vanille",
@@ -2805,14 +2898,15 @@
       "barcode": "F02S05CG02CSGS0200GP410343",
       "image": "/Menu-Maarif/Images/visuels-20261201/cookie-vanille-0e4ecb.webp",
       "legacyImage": "/assets/cookie-vanille.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Cookie Vanille.",
         "contains": "Vanille",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-cookie-chocolat-amande",
@@ -2822,14 +2916,15 @@
       "barcode": "F02S05CG02CSGS020000678",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookie-chocolat-amande.webp",
       "legacyImage": "/assets/cookie-au-chocolat.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Cookie Chocolat Amande.",
         "contains": "Amande · Chocolat",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-cookier-chocolat-dark-white",
@@ -2839,14 +2934,15 @@
       "barcode": "F02S05CG02CSGS020000680",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookier-chocolat-dark-white.webp",
       "legacyImage": "/assets/cookie-au-chocolat.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Cookier Chocolat Dark White.",
         "contains": "Chocolat",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-cookier-triple-chocolat",
@@ -2856,14 +2952,15 @@
       "barcode": "F02S05CG02CSGS020000679",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookier-triple-chocolat.webp",
       "legacyImage": "/assets/cookie-au-chocolat.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Cookier Triple Chocolat.",
         "contains": "Chocolat",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-brownie",
@@ -2873,14 +2970,15 @@
       "barcode": "F02S05CG02CSGS020000341",
       "image": "/Menu-Maarif/Images/visuels-20261201/brownie-6d5605.webp",
       "legacyImage": "/assets/brownie.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une part de brownie au chocolat.",
         "contains": "Chocolat",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-fondant-chocolat",
@@ -2890,14 +2988,15 @@
       "barcode": "F02S05CG02CSGS0200GP440344",
       "image": "/Menu-Maarif/Images/visuels-20261201/fondant-au-chocolat-e0ec89.webp",
       "legacyImage": "/assets/fondant-au-chocolat.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Fondant au chocolat.",
         "contains": "Chocolat",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-moelleux-fondant-framboise",
@@ -2923,14 +3022,15 @@
       "barcode": "F02S05CG02CSGS020000682",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-moelleux.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une part de moelleux au chocolat.",
         "contains": "Chocolat",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de cette déclinaison.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-tarte-tarte-amandes",
@@ -2940,14 +3040,15 @@
       "barcode": "F02S0500CSPI0300GP630323",
       "image": "/Menu-Maarif/Images/visuels-20261201/tarte-amandine-f02462.webp",
       "legacyImage": "/assets/tarte-amandine.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Tarte amandine.",
         "contains": "Tarte amandine",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-tarte-tarte-caramel-beurre-sale",
@@ -2973,14 +3074,15 @@
       "barcode": "F02S0500CSPI0300GP680327",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-tarte-tarte-citron-meringuee.webp",
       "legacyImage": "/assets/tarte-citron.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Tarte au citron.",
         "contains": "Citron",
         "allergens": "",
         "notes": "La carte physique indique « tarte au citron » sans mention de meringue. Le nom historique de la référence est conservé.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-tarte-tarte-framboise-pistache",
@@ -3006,14 +3108,15 @@
       "barcode": "F02S0500CSPI0300GP700329",
       "image": "/Menu-Maarif/Images/visuels-20261201/tarte-kunafa-pistache-1424ea.webp",
       "legacyImage": "/assets/tarte-kunaffa-pistache.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Tarte kunafa à la pistache.",
         "contains": "Pistache",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-patisseries-roule-citron",
@@ -3039,14 +3142,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/brazilia-e1c4f1.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Biscuit amande garni d’une crème au café.",
         "contains": "Biscuit · Amande · Café",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-patisseries-cheesecake-citron",
@@ -3056,14 +3160,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/cheesecake-citron-6f768d.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Biscuit crumble recouvert d’une crème au fromage blanc, déclinaison citron.",
         "contains": "Crumble · Biscuit · Citron · Fromage",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-patisseries-cheesecake-creme-brulee",
@@ -3089,14 +3194,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/cheesecake-fruits-rouges-1ba0cc.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Biscuit crumble recouvert d’une crème au fromage blanc, déclinaison fruits rouges.",
         "contains": "Crumble · Biscuit · Fromage · Fruits",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-patisseries-cheesecake-oreo",
@@ -3122,14 +3228,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/opera-66532d.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Biscuit amande garni d’une ganache au chocolat et au café.",
         "contains": "Biscuit · Amande · Chocolat · Café",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-patisseries-foret-noire",
@@ -3139,14 +3246,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/foret-noire-c5a29e.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Génoise au chocolat garnie d’une crème montée à la vanille.",
         "contains": "Biscuit · Chocolat · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-patisseries-saint-michel",
@@ -3188,14 +3296,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/casino-de-venise-8bcca8.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Biscuit amande garni d’une crème noisette et caramel.",
         "contains": "Biscuit · Amande · Noisette · Caramel",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-patisseries-merveilleux-chocolat",
@@ -3221,14 +3330,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/merveilleux-au-praline-ac8bff.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Merveilleux au praliné.",
         "contains": "Merveilleux au praliné",
         "allergens": "",
         "notes": "La carte physique ne détaille pas la recette de cette pâtisserie.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-patisseries-roule-au-chocolat",
@@ -3238,14 +3348,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-patisseries-roule-au-chocolat.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Biscuit au chocolat avec une crème au beurre au chocolat noir.",
         "contains": "Biscuit · Beurre · Chocolat",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-patisseries-fingers-chocolat",
@@ -3255,14 +3366,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/finger-au-chocolat-3569e6.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Biscuit au chocolat, mousse au chocolat, glaçage au chocolat et éclats de noisettes.",
         "contains": "Biscuit · Noisette · Chocolat",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-patisseries-foret-blanche",
@@ -3352,14 +3464,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-patisseries-royal-chocolat.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Biscuit au chocolat garni d’une ganache chocolatée et recouvert d’un glaçage au chocolat.",
         "contains": "Biscuit · Chocolat",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-patisseries-charlotte-fruits-rouges",
@@ -3369,14 +3482,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/charlotte-aux-fruits-rouges-e3309b.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Biscuit à la cuillère recouvert d’une crème mousseline à la vanille et d’un coulis de fruits rouges.",
         "contains": "Biscuit · Fruits · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "gourmandise-gateaux-et-entremets-e-10p-dolce-latte",
@@ -3434,14 +3548,15 @@
       "barcode": "F01S01CB01CSB010000001",
       "image": "/Menu-Maarif/Images/visuels-20261201/allonge-4786c3.webp",
       "legacyImage": "/assets/espresso-allonge-double-espresso.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Café allongé.",
         "contains": "Café",
         "allergens": "",
         "notes": "La carte ne précise pas la recette détaillée ni le volume de la tasse.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-cafe-cafe-espresso",
@@ -3451,14 +3566,15 @@
       "barcode": "F01S01CB01CSB010000006",
       "image": "/Menu-Maarif/Images/visuels-20261201/espresso-07df87.webp",
       "legacyImage": "/assets/espresso-allonge-double-espresso.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Espresso.",
         "contains": "Café",
         "allergens": "",
         "notes": "La carte ne précise pas la recette détaillée ni le volume de la tasse.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-cafe-cafe-cortado",
@@ -3468,14 +3584,15 @@
       "barcode": "F01S01CB01CSB010000706",
       "image": "/Menu-Maarif/Images/visuels-20261201/cortado-881281.webp",
       "legacyImage": "/assets/cafe-amoratise-cortado.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Cortado.",
         "contains": "Cortado",
         "allergens": "",
         "notes": "La carte ne précise pas la recette détaillée ni le volume de la tasse.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-cafe-cafe-ness-ness",
@@ -3485,14 +3602,15 @@
       "barcode": "F01S01CB01CSB010000707",
       "image": "/Menu-Maarif/Images/visuels-20261201/ness-ness-58eab9.webp",
       "legacyImage": "/assets/lait-ness-ness-the-infusion.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Ness Ness.",
         "contains": "Ness Ness",
         "allergens": "",
         "notes": "La carte ne précise pas la recette détaillée ni le volume de la tasse.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-cafe-cafe-cappuccino-italien",
@@ -3502,14 +3620,15 @@
       "barcode": "F01S01CB01CSB010000004",
       "image": "/Menu-Maarif/Images/visuels-20261201/cappuccino-93d1c9.webp",
       "legacyImage": "/assets/cafe-creme-spanish-latte-flat-white-capuccino.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Cappuccino.",
         "contains": "Cappuccino",
         "allergens": "",
         "notes": "La carte ne précise pas la recette détaillée ni le volume de la tasse.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-cafe-cafe-creme",
@@ -3519,14 +3638,15 @@
       "barcode": "F01S01CB01CSB010000003",
       "image": "/Menu-Maarif/Images/visuels-20261201/cafe-creme-233c7d.webp",
       "legacyImage": "/assets/cafe-creme-spanish-latte-flat-white-capuccino.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Café crème.",
         "contains": "Café",
         "allergens": "",
         "notes": "La carte ne précise pas la recette détaillée ni le volume de la tasse.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-cafe-cafe-moka",
@@ -3536,14 +3656,15 @@
       "barcode": "F01S01CB01CSB010000008",
       "image": "/Menu-Maarif/Images/visuels-20261201/cafe-moka-2672f5.webp",
       "legacyImage": "/assets/caramel-macchiato-cafe-moka.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Café moka.",
         "contains": "Café",
         "allergens": "",
         "notes": "La carte ne précise pas la recette détaillée ni le volume de la tasse.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-cafe-double-espresso",
@@ -3553,14 +3674,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/double-espresso-9f8452.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Double espresso.",
         "contains": "Café",
         "allergens": "",
         "notes": "La carte ne précise pas la recette détaillée ni le volume de la tasse.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-cafe-cafe-capsule",
@@ -3586,14 +3708,15 @@
       "barcode": "F01S01CB01CSB020000009",
       "image": "/Menu-Maarif/Images/visuels-20261201/chocolat-chaud-d63ea6.webp",
       "legacyImage": "/assets/chocolat-chaud.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Chocolat chaud.",
         "contains": "Chocolat",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-lait-lait-chaud-froid",
@@ -3603,14 +3726,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-chaudes-lait-lait-chaud-froid.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Lait servi chaud ou froid, au choix.",
         "contains": "Lait",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-specialites-cafe-aromatise",
@@ -3620,14 +3744,15 @@
       "barcode": "F01S01CB02000000710",
       "image": "/Menu-Maarif/Images/visuels-20261201/cafe-aromatise-713b55.webp",
       "legacyImage": "/assets/cafe-amoratise-cortado.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Café aromatisé avec un shot de vanille ou de caramel.",
         "contains": "Café · Caramel · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-specialites-caramel-macchiato",
@@ -3637,14 +3762,15 @@
       "barcode": "F01S01CB02000000713",
       "image": "/Menu-Maarif/Images/visuels-20261201/caramel-macchiato-4ea491.webp",
       "legacyImage": "/assets/caramel-macchiato-cafe-moka.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Caramel macchiato.",
         "contains": "Chia · Caramel",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-specialites-flat-white",
@@ -3654,14 +3780,15 @@
       "barcode": "F01S01CB02000000711",
       "image": "/Menu-Maarif/Images/visuels-20261201/flat-white-85cc36.webp",
       "legacyImage": "/assets/cafe-creme-spanish-latte-flat-white-capuccino.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Flat white.",
         "contains": "Flat white",
         "allergens": "",
         "notes": "La carte ne précise pas les proportions de café et de lait.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-specialites-spanish-latte",
@@ -3671,14 +3798,15 @@
       "barcode": "F01S01CB02000000712",
       "image": "/Menu-Maarif/Images/visuels-20261201/spanish-latte-305ef9.webp",
       "legacyImage": "/assets/cafe-creme-spanish-latte-flat-white-capuccino.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Spanish latte.",
         "contains": "Spanish latte",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-specialites-affogato",
@@ -3688,14 +3816,15 @@
       "barcode": "F01S01CB02000000714",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-chaudes-specialites-affogato.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Café espresso servi avec une boule de glace au choix.",
         "contains": "Café · Glace",
         "allergens": "",
         "notes": "Le parfum vanille de la photo est illustratif.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-specialites-chocolat-chaud-venezia",
@@ -3705,14 +3834,15 @@
       "barcode": "F01S01CB02000000715",
       "image": "/Menu-Maarif/Images/visuels-20261201/chocolat-chaud-d63ea6.webp",
       "legacyImage": "/assets/chocolat-chaud.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Chocolat chaud servi avec une boule de glace et de la crème chantilly.",
         "contains": "Chantilly · Chocolat · Glace",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-the-the-a-la-menthe",
@@ -3722,14 +3852,15 @@
       "barcode": "F01S01CB01CSB030000708",
       "image": "/Menu-Maarif/Images/visuels-20261201/the-a-la-menthe-9e3fb6.webp",
       "legacyImage": "/assets/lait-ness-ness-the-infusion.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Thé à la menthe.",
         "contains": "Menthe",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-the-the-infusion",
@@ -3739,14 +3870,15 @@
       "barcode": "F01S01CB01CSB030000709",
       "image": "/Menu-Maarif/Images/visuels-20261201/infusion-au-choix-f19b0a.webp",
       "legacyImage": "/assets/lait-ness-ness-the-infusion.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Infusion au choix.",
         "contains": "Infusion au choix",
         "allergens": "",
         "notes": "Demandez les variétés disponibles à l’équipe.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-chaudes-the-verveine",
@@ -3756,14 +3888,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/verveine-7e2637.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Infusion de verveine.",
         "contains": "Infusion de verveine",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cafe-glace-iced-americano",
@@ -3773,14 +3906,15 @@
       "barcode": "F01S02CB03000000716",
       "image": "/Menu-Maarif/Images/visuels-20261201/iced-americano-687d13.webp",
       "legacyImage": "/assets/iced-americano.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Iced americano.",
         "contains": "Iced americano",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de ce café glacé.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cafe-glace-iced-latte",
@@ -3790,14 +3924,15 @@
       "barcode": "F01S02CB03000000717",
       "image": "/Menu-Maarif/Images/visuels-20261201/iced-latte-e73af6.webp",
       "legacyImage": "/assets/iced-latte-iced-spanish-latte.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Iced latte.",
         "contains": "Iced latte",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de ce café glacé.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cafe-glace-iced-caramel-macchiato",
@@ -3807,14 +3942,15 @@
       "barcode": "F01S02CB03000000719",
       "image": "/Menu-Maarif/Images/visuels-20261201/iced-caramel-macchiato-aed2e2.webp",
       "legacyImage": "/assets/iced-caramel-macchiato.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Iced Caramel macchiato.",
         "contains": "Chia · Caramel",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de ce café glacé.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cafe-glace-iced-spanish-latte",
@@ -3824,14 +3960,15 @@
       "barcode": "F01S02CB03000000718",
       "image": "/Menu-Maarif/Images/visuels-20261201/iced-spanish-latte-3ad31a.webp",
       "legacyImage": "/assets/iced-latte-iced-spanish-latte.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Iced Spanish latte.",
         "contains": "Iced Spanish latte",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de ce café glacé.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cafe-glace-iced-nutella-latte",
@@ -3841,14 +3978,15 @@
       "barcode": "F01S02CB03000000720",
       "image": "/Menu-Maarif/Images/visuels-20261201/iced-latte-nutella-033586.webp",
       "legacyImage": "/assets/iced-nutella-latte.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Iced Nutella latte.",
         "contains": "Nutella",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de ce café glacé.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cafe-glace-iced-pistachio-latte",
@@ -3858,14 +3996,15 @@
       "barcode": "F01S02CB03000000721",
       "image": "/Menu-Maarif/Images/visuels-20261201/iced-latte-pistachio-19c08c.webp",
       "legacyImage": "/assets/iced-pistachio-latte-milkhshake-pistachio-shake.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Iced pistachio latte.",
         "contains": "Iced pistachio latte",
         "allergens": "",
         "notes": "La carte ne détaille pas la recette de ce café glacé.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cocktail-cocktail-lenergetique",
@@ -3875,14 +4014,15 @@
       "barcode": "F01S02CB05000000025",
       "image": "/Menu-Maarif/Images/visuels-20261201/jus-energetique-585aea.webp",
       "legacyImage": "/assets/jus-energetique.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Lait, avocat, banane, dattes, fruits secs et miel.",
         "contains": "Dattes · Lait · Fruits · Banane · Avocat · Miel",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cocktail-virgin-mojito-fruit-de-la-passion",
@@ -3892,14 +4032,15 @@
       "barcode": "F01S02CB05000000726",
       "image": "/Menu-Maarif/Images/visuels-20261201/virgin-mojito-passion-db537f.webp",
       "legacyImage": "/assets/mocktail-mojito-et-mojito-fruit-de-la-passion.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Citron vert, menthe fraîche, sucre de canne, soda et coulis de fruit de la passion.",
         "contains": "Citron · Menthe",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cocktail-virgin-mojito-nature",
@@ -3909,14 +4050,15 @@
       "barcode": "F01S02CB050000GP640727",
       "image": "/Menu-Maarif/Images/visuels-20261201/virgin-mojito-classic-5e1a8b.webp",
       "legacyImage": "/assets/mocktail-mojito-et-mojito-fruit-de-la-passion.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Citron vert, menthe fraîche, sucre de canne et soda.",
         "contains": "Citron · Menthe",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cocktail-cocktail-pina-colada",
@@ -3926,14 +4068,15 @@
       "barcode": "F01S02CB05000000028",
       "image": "/Menu-Maarif/Images/visuels-20261201/pina-colada-d93df6.webp",
       "legacyImage": "/assets/mocktail-pina-colada.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Jus d’ananas, ananas frais et lait de coco.",
         "contains": "Ananas · Lait",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cocktail-dolce-vita",
@@ -3943,14 +4086,15 @@
       "barcode": "F01S02CB05000000724",
       "image": "/Menu-Maarif/Images/visuels-20261201/dolce-vita-575c2a.webp",
       "legacyImage": "/assets/mocktail-dolce-vita.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Jus d’orange, fraise, mangue et framboise.",
         "contains": "Mangue · Fraise · Orange · Framboise",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cocktail-sunrise-tropical",
@@ -3960,14 +4104,15 @@
       "barcode": "F01S02CB05000000725",
       "image": "/Menu-Maarif/Images/visuels-20261201/sunrise-tropical-e10bc6.webp",
       "legacyImage": "/assets/mocktail-sunrise-tropical.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Jus d’orange, jus d’ananas et sirop de grenadine.",
         "contains": "Ananas · Orange · Grenadine",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-cocktail-cocktail-hawaii",
@@ -3977,14 +4122,15 @@
       "barcode": "",
       "image": "/Menu-Maarif/Images/visuels-20261201/hawaii-c30d14.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Ananas, mangue, banane et jus d’orange.",
         "contains": "Mangue · Ananas · Orange · Banane",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-eau-eau-gazeuse-50cl",
@@ -3994,14 +4140,15 @@
       "barcode": "F01S02CB08CSB0600T0500035",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-eau-eau-gazeuse-50cl.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Eau minérale gazeuse Oulmès 50 cl.",
         "contains": "Eau minérale gazeuse Oulmès 50 cl",
         "allergens": "",
         "notes": "Marque confirmée par l’équipe Venezia ; format indiqué sur le menu physique.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-eau-eau-plate-50cl",
@@ -4011,14 +4158,15 @@
       "barcode": "F01S02CB08CSB0600T0500039",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-eau-eau-plate-50cl.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Eau minérale plate Sidi Ali 50 cl.",
         "contains": "Eau minérale plate Sidi Ali 50 cl",
         "allergens": "",
         "notes": "Marque confirmée par l’équipe Venezia ; format indiqué sur le menu physique.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-eau-eau-plate-33cl",
@@ -4060,14 +4208,15 @@
       "barcode": "F01S0200CSB04GG0200070",
       "image": "/Menu-Maarif/Images/visuels-20261201/jus-citron-cb1945.webp",
       "legacyImage": "/assets/jus-citron-jus-tonic.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Jus de citron.",
         "contains": "Citron",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-jus-frais-jus-orange-presse",
@@ -4077,14 +4226,15 @@
       "barcode": "F01S0200CSB04GG0200076",
       "image": "/Menu-Maarif/Images/visuels-20261201/jus-orange-cd656b.webp",
       "legacyImage": "/assets/jus-d-orange-et-carotte.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Jus d’orange pressé.",
         "contains": "Orange",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-jus-frais-detox",
@@ -4094,14 +4244,15 @@
       "barcode": "F01S0200CSB04GG0100722",
       "image": "/Menu-Maarif/Images/visuels-20261201/jus-detox-232619.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Pomme verte, concombre et menthe.",
         "contains": "Concombre · Pomme verte · Menthe",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-jus-frais-detox-tonic",
@@ -4111,14 +4262,15 @@
       "barcode": "F01S0200CSB04GG0100064",
       "image": "/Menu-Maarif/Images/visuels-20261201/jus-tonic-0e1d64.webp",
       "legacyImage": "/assets/jus-citron-jus-tonic.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Citron, menthe et gingembre.",
         "contains": "Citron · Gingembre · Menthe",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-jus-frais-jus-de-fruits",
@@ -4128,14 +4280,15 @@
       "barcode": "F01S0200CSB04GG0200073",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-jus-frais-jus-de-fruits.webp",
       "legacyImage": "/assets/jus-de-fruits-smoothie.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Jus d’un fruit de saison au choix selon disponibilité : fraise, pomme, banane ou mangue.",
         "contains": "Mangue · Fraise · Banane",
         "allergens": "",
         "notes": "La photo présente la déclinaison fraise.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-jus-frais-smoothie",
@@ -4145,14 +4298,15 @@
       "barcode": "F01S0200CSB040000723",
       "image": "/Menu-Maarif/Images/visuels-20261201/smoothie-eefc46.webp",
       "legacyImage": "/assets/jus-de-fruits-smoothie.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Banane, fruits rouges et jus d’orange.",
         "contains": "Orange · Fruits · Banane",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-jus-frais-mini-jus-orange",
@@ -4194,14 +4348,15 @@
       "barcode": "F01S0200000000079",
       "image": "/Menu-Maarif/Images/visuels-20261201/milkshake-classique-b10d5d.webp",
       "legacyImage": "/assets/milkshake-classique.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "2 boules de glace au choix mixées au lait, servies avec chantilly.",
         "contains": "Chantilly · Lait · Glace",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-milkshake-orange-shake",
@@ -4227,14 +4382,15 @@
       "barcode": "F01S0200000000081",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-milkshake-oreo-shake.webp",
       "legacyImage": "/assets/milkshake-espresso-oreoshake.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "2 boules de crèmes glacées cookies et vanille mixées avec des biscuits Oreo, servies avec chantilly.",
         "contains": "Biscuit · Chantilly · Oreo · Vanille",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-milkshake-milkshake-espresso-shake",
@@ -4244,14 +4400,15 @@
       "barcode": "F01S0200000000728",
       "image": "/Menu-Maarif/Images/visuels-20261201/espresso-shake-974f86.webp",
       "legacyImage": "/assets/milkshake-espresso-oreoshake.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "2 boules de glace au choix avec espresso, mixées au lait et servies avec chantilly.",
         "contains": "Chantilly · Lait · Café · Glace",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-milkshake-milkshake-pistache-milano",
@@ -4261,14 +4418,15 @@
       "barcode": "F01S0200000000729",
       "image": "/Menu-Maarif/Images/visuels-20261201/milkshake-pistachio-888b40.webp",
       "legacyImage": "/assets/iced-pistachio-latte-milkhshake-pistachio-shake.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "2 boules de glace à la pistache et crème de pistache mixées au lait, servies avec chantilly.",
         "contains": "Pistache · Chantilly · Lait · Glace",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-redbull",
@@ -4294,14 +4452,15 @@
       "barcode": "F01S02CB08000000041",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Coca cola en canette.",
         "contains": "Coca cola en canette",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-coca-cola-light",
@@ -4311,14 +4470,15 @@
       "barcode": "F01S02CB08000000042",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola-light.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Coca cola Light en canette.",
         "contains": "Coca cola Light en canette",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-coca-cola-zero",
@@ -4328,14 +4488,15 @@
       "barcode": "F01S02CB08000000043",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola-zero.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Coca cola zero en canette.",
         "contains": "Coca cola zero en canette",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-fanta-citron",
@@ -4345,14 +4506,15 @@
       "barcode": "F01S02CB08000000044",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-fanta-citron.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Fanta Citron en canette.",
         "contains": "Citron",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-fanta-orange",
@@ -4362,14 +4524,15 @@
       "barcode": "F01S02CB08000000045",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-fanta-orange.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Fanta Orange en canette.",
         "contains": "Orange",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-huwai",
@@ -4379,14 +4542,15 @@
       "barcode": "F01S02CB08000000046",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-huwai.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Hawaï Tropical en canette.",
         "contains": "Hawaï Tropical en canette",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-ice-tea",
@@ -4396,14 +4560,15 @@
       "barcode": "F01S02CB08000000047",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-ice-tea.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Lipton Ice Tea pêche en canette.",
         "contains": "Lipton Ice Tea pêche en canette",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-oasis",
@@ -4429,14 +4594,15 @@
       "barcode": "F01S02CB08000000049",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-orangina.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Orangina en canette.",
         "contains": "Orangina en canette",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-poms",
@@ -4446,14 +4612,15 @@
       "barcode": "F01S02CB08000000050",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-poms.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Poms en canette.",
         "contains": "Poms en canette",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-schweppes-citron",
@@ -4463,14 +4630,15 @@
       "barcode": "F01S02CB08000000052",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-schweppes-citron.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Schweppes Citron en canette.",
         "contains": "Citron",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-schweppes-tonic",
@@ -4480,14 +4648,15 @@
       "barcode": "F01S02CB08000000053",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-schweppes-tonic.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Schweppes Tonic en canette.",
         "contains": "Schweppes Tonic en canette",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "boissons-fraiches-soda-sprite",
@@ -4497,14 +4666,15 @@
       "barcode": "F01S02CB08000000054",
       "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-sprite.webp",
       "legacyImage": null,
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Sprite en canette.",
         "contains": "Sprite en canette",
         "allergens": "",
         "notes": "Pour les ingrédients, consultez l’étiquette de la canette. La carte ne reproduit pas la liste de fabrication.",
         "source": "Menu physique / libellé produit — recette non détaillée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "formules-combo-midi-combo-midi",
@@ -4546,14 +4716,15 @@
       "barcode": "F03F01OG01000000588",
       "image": "/Menu-Maarif/Images/visuels-valides/formules-offre-gourmande-pause-gourmande.webp",
       "legacyImage": "/assets/dejeuner-gourmand.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Une pâtisserie au choix et une boisson chaude au choix, hors spécialités.",
         "contains": "Une pâtisserie au choix et une boisson chaude au choix, hors spécialités",
         "allergens": "",
         "notes": "Les spécialités sont exclues de la formule. La photo illustre un Royal chocolat avec un café crème.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "formules-combo-petit-dejeuner-petit-dej-des-champions",
@@ -4595,14 +4766,15 @@
       "barcode": "F0200AS02000000739",
       "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-amande.webp",
       "legacyImage": "/assets/corbeille-mini-viennoiserie.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Supplément d’amandes.",
         "contains": "Amande",
         "allergens": "",
         "notes": "La présentation effilée de la photo est illustrative ; la carte ne précise pas la découpe.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "accompagnements-and-supplements-supplements-in-dish-banane",
@@ -4628,14 +4800,15 @@
       "barcode": "F0200AS02000000592",
       "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-creme-chantilly.webp",
       "legacyImage": "/assets/corbeille-mini-viennoiserie.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Supplément de crème chantilly.",
         "contains": "Chantilly",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "accompagnements-and-supplements-supplements-in-dish-noisette",
@@ -4645,14 +4818,15 @@
       "barcode": "F0200AS02000000593",
       "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-noisette.webp",
       "legacyImage": "/assets/entremet-glace-dome-nougat-noisette.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Supplément de noisettes.",
         "contains": "Noisette",
         "allergens": "",
         "notes": "La présentation concassée de la photo est illustrative ; la carte ne précise pas la découpe.",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "accompagnements-and-supplements-supplements-in-dish-noix",
@@ -4662,14 +4836,15 @@
       "barcode": "F0200AS02000000740",
       "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-noix.webp",
       "legacyImage": "/assets/corbeille-mini-viennoiserie.webp",
-      "contentStatus": "reference-enriched-photo-pending",
+      "contentStatus": "reference-enriched",
       "tech": {
         "composition": "Supplément de noix.",
         "contains": "Noix",
         "allergens": "",
         "notes": "",
         "source": "Menu physique — recette indiquée"
-      }
+      },
+      "imageStatus": "approved-source"
     },
     {
       "id": "accompagnements-and-supplements-supplements-in-dish-nutella",

@@ -47,7 +47,7 @@ def compile_preview(master, books):
         "schemaVersion": 1, "currency": "MAD",
         "sections": [s for s in sections.values() if s["id"] != "personnel"],
         "categories": [c for c in categories.values() if c["sectionId"] != "personnel"],
-        "products": [{**{k: p[k] for k in ("id", "categoryId", "name", "description")}, **({"tech": {k: p["tech"].get(k) or "" for k in ("composition", "contains", "allergens", "source")}} if p.get("tech") and p.get("contentStatus") != "legacy-needs-review" else {})} for p in public.values()],
+        "products": [{**{k: p[k] for k in ("id", "categoryId", "name", "description")}, **({"tech": {k: p["tech"].get(k) or "" for k in ("composition", "contains", "allergens", "source")}} if p.get("tech") and p.get("contentStatus") != "legacy-needs-review" else {}), **({"image": p["image"]} if p.get("imageStatus") == "approved-source" and p.get("image", "").startswith("/Menu-Maarif/Images/") else {})} for p in public.values()],
         "stores": stores,
     }
 
