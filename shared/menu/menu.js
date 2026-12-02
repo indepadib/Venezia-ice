@@ -31,7 +31,7 @@ function product(i){
   const img=el("img");img.loading="lazy";img.decoding="async";img.alt=i.name;img.src=data.imageRoot+i.image.slice(2);
   img.addEventListener("error",()=>img.remove(),{once:true});card.append(img);
  }
- const body=el("div","content");body.append(el("h4","",i.name));if(i.description)body.append(el("p","",i.description));body.append(el("span","price",fmt.format(i.price)+" DH"));card.append(body);return card;
+ const body=el("div","content");body.append(el("h4","",i.name));if(i.description)body.append(el("p","",i.description));body.append(el("span","price",fmt.format(i.price)+" DH"));if(i.tech){const details=el("details","product-details");details.append(el("summary","","Composition et informations"));if(i.tech.composition)details.append(el("p","",i.tech.composition));if(i.tech.contains)details.append(el("p","","Ingrédients mentionnés : "+i.tech.contains));details.append(el("p","",i.tech.allergens?"Allergènes renseignés : "+i.tech.allergens:"Allergènes non renseignés — demandez confirmation à notre équipe."));if(i.tech.source?.includes("recette non détaillée"))details.append(el("p","","Recette détaillée non disponible."));body.append(details)}card.append(body);return card;
 }
 function render(){
  const q=norm($("search").value).trim();let count=0;const frag=document.createDocumentFragment();
