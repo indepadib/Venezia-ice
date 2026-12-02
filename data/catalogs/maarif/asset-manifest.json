@@ -1,0 +1,1057 @@
+{
+  "assets": {
+    "Menu-Maarif/brand/venezia-logo.svg": "22f5f394bd4c10e393d37c0a1e26c2cf58debe90",
+    "Menu-Maarif/brand/favicon.svg": "10e250fbb3c94dde9e671a39c048c8def7ff31c1",
+    "Menu-Maarif/brand/wifi-qr.svg": "30dbf9eba7b72a8edcfeffba42612fdf6b2b6c62",
+    "Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-florence.webp": "2601f5a6ac24b59c5661f90acdd140b7f6cccf23",
+    "Menu-Maarif/Images/visuels-20261201/le-bien-etre-9f7142.webp": "faf104dd8efabdadaee1b5584b7eb851be0231ce",
+    "Menu-Maarif/Images/visuels-20261201/sandwich-croque-monsieur-fc7b68.webp": "7124bfde909dae128892ef1ac2ea198e3e52d48f",
+    "Menu-Maarif/Images/visuels-20261201/sandwich-campagnard-2bd5b2.webp": "492a0a42bea771905b765038b0bf2e1559a28387",
+    "Menu-Maarif/Images/visuels-20261201/crepe-parisienne-2db71b.webp": "03d122659caa2597b55251c5e4f6e7f839bc220c",
+    "Menu-Maarif/Images/visuels-20261201/chocolat-chaud-d63ea6.webp": "df796bbb61d284780e5bc6a05d20f815a1a66727",
+    "Menu-Maarif/Images/visuels-20261201/the-a-la-menthe-9e3fb6.webp": "efbdd70d3a3221b264daf14a0e2454e36bb1f569",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-eau-eau-gazeuse-50cl.webp": "b9432b9e3836dd2698856992839ac51c16ab395d",
+    "Menu-Maarif/Images/visuels-valides/petit-dejeuner-brunch-le-brunch-signature.webp": "18dbf2c7d445cc0867a34d9c9ef37ee9bfe031ca",
+    "Menu-Maarif/Images/visuels-20261201/l-express-dac9ed.webp": "95a3b6ba7bb3baf79a9ea2e4042dcdc106920084",
+    "Menu-Maarif/Images/visuels-valides/petit-dejeuner-formules-petit-dej-venezia-kids.webp": "366d6b59341c0613fb6e0cb6a9325bf58d5197d4",
+    "Menu-Maarif/Images/visuels-20261201/le-francais-bab68e.webp": "3753bd62156a27254976ff1f008b135a751a70e3",
+    "Menu-Maarif/Images/visuels-20261201/le-gourmand-4f78cb.webp": "a73263ca96b12e00945cb550bf130c7b20911ba5",
+    "Menu-Maarif/Images/visuels-20261201/le-beldi-7ceda6.webp": "77ceaabccdf236c64865b5841f8f0fdea0f63312",
+    "Menu-Maarif/Images/visuels-20261201/l-anglais-09ef7d.webp": "7bd07953c6deef4b32b2f3e53da2e1fcf30f2c11",
+    "Menu-Maarif/Images/visuels-20261201/omelette-khlii-a91ed7.webp": "2c1c41e793112ad2a94805d7c2519c33f9000079",
+    "Menu-Maarif/Images/visuels-20261201/omelette-au-choix-a86baa.webp": "6e10988862efeafe0e4c2241cf0aa4ab81a1d6bf",
+    "Menu-Maarif/Images/visuels-20261201/chia-pudding-03e60c.webp": "0772efae4ba6391cce22bf36e80a15fa7eb28a3b",
+    "Menu-Maarif/Images/visuels-20261201/pancakes-a3fca5.webp": "3ca2c915d1919b714dc6afa86a8446bf040e049e",
+    "Menu-Maarif/Images/visuels-valides/petit-dejeuner-a-la-carte-pancake-au-framboise.webp": "ba1461a390cc4e0210f8933ad245efd0fb701816",
+    "Menu-Maarif/Images/visuels-20261201/croissant-sale-gourmand-b2fee3.webp": "811d03cb850018d1a15403a60d86bb806752897b",
+    "Menu-Maarif/Images/visuels-20261201/corbeille-mini-viennoiseries-ceffba.webp": "84c750586d42f6590ee42464144a7c7f4022673d",
+    "Menu-Maarif/Images/visuels-20261201/panier-du-boulanger-b02834.webp": "a6b39cbb51ccabea5abd3311378251daf4f98c5b",
+    "Menu-Maarif/Images/visuels-20261201/burger-gourmet-6e3679.webp": "de57f6d8f2a1125c3331e1c166574be87081f8f8",
+    "Menu-Maarif/Images/visuels-20261201/burger-chicken-crispy-e052cb.webp": "cd59a0c4835752a2623e809155736434c4538bb5",
+    "Menu-Maarif/Images/visuels-20261201/burger-supreme-180c16.webp": "70d67ac40d3f7486027d69f4c26818d1ffe93313",
+    "Menu-Maarif/Images/visuels-20261201/salade-nicoise-5ce03f.webp": "a4f5ca43b25abe82edc8b99de9a3d4abf0a03a62",
+    "Menu-Maarif/Images/visuels-20261201/salade-cesar-66405c.webp": "34b82db23b71b5fc314d741df8f88bd8a150c9a8",
+    "Menu-Maarif/Images/visuels-20261201/salade-quinoa-saumon-7da23b.webp": "e1dfa16873e73e9678c80a2c29f161fd67e085a9",
+    "Menu-Maarif/Images/visuels-valides/menu-midi-kids-kids-venezia-kids-burger.webp": "3f60ed6dfb18fcf3a41aca389fc906851282359f",
+    "Menu-Maarif/Images/visuels-valides/menu-midi-kids-kids-venezia-kids-pizza.webp": "89a7d50acbbff8e381010e47b7a40b5ed82c713a",
+    "Menu-Maarif/Images/visuels-valides/menu-midi-pastas-linguine-bolognaise.webp": "8a3db27d8382c84bc687f7b22123c346aa7518d4",
+    "Menu-Maarif/Images/visuels-valides/menu-midi-pastas-penne-bolognaise.webp": "4667ea6489c601c2215ce3f0f0804c1cee08cad4",
+    "Menu-Maarif/Images/visuels-20261201/pates-bolognaise-7c6ba6.webp": "522f973f4510d1c31e257a004895e7dab05c0f45",
+    "Menu-Maarif/Images/visuels-valides/menu-midi-pastas-linguine-alfredo.webp": "a2541d1dc3d34644d72eb0ed6b7a346725fdd624",
+    "Menu-Maarif/Images/visuels-20261201/pates-alfredo-c5f123.webp": "ea314bdc5e0c712ce418682c5140b41697b65812",
+    "Menu-Maarif/Images/visuels-valides/menu-midi-pastas-spaghetti-alfredo.webp": "d62fc83166fd480d6c1bf3694e17b40f3c31cd01",
+    "Menu-Maarif/Images/visuels-20261201/pates-frutti-di-mare-737d0f.webp": "494c9f4c4cea4ad379fe9379b890080a7950ed91",
+    "Menu-Maarif/Images/visuels-valides/menu-midi-pastas-penne-frutti-di-mare.webp": "312d1f74e54b4d1599b89adc87836a205e8f0a8a",
+    "Menu-Maarif/Images/visuels-valides/menu-midi-pastas-spaghetti-frutti-di-mare.webp": "c4fb943c4eb0d794f218f55351ec1f26ef33f122",
+    "Menu-Maarif/Images/visuels-20261201/pizza-margherita-ee6574.webp": "13f65d5ff218e098def5ecb49231a40139e41eae",
+    "Menu-Maarif/Images/visuels-20261201/pizza-italienne-940ac4.webp": "9bff6504e2bc94ac63d4ecfb5b8bac2fc2bbecf4",
+    "Menu-Maarif/Images/visuels-20261201/pizza-al-tonno-6e05be.webp": "e147c4599dcd4915724b8f79b0a3a30bde630d3f",
+    "Menu-Maarif/Images/visuels-20261201/pizza-bismarck-f92d3b.webp": "91a32c6bf2a413a0d3bd8216ec3ee6a0f5fe0067",
+    "Menu-Maarif/Images/visuels-20261201/pizza-con-pollo-funghi-7b4b9d.webp": "fcdbbe6050a24858888137951ff0d6cada9aa998",
+    "Menu-Maarif/Images/visuels-20261201/pizza-frutti-di-mare-19248f.webp": "4beaef8e8a552e4b2daf7aa90f487caebb409308",
+    "Menu-Maarif/Images/visuels-20261201/sandwich-marocain-kefta-51a8bf.webp": "08b2011f18bebebf3968dce8fc7d16df5af79b01",
+    "Menu-Maarif/Images/visuels-20261201/sandwich-marocain-poulet-663214.webp": "dbc14f7d8409eab4ffde5b67b986e7348197b1d2",
+    "Menu-Maarif/Images/visuels-valides/menu-midi-sandwich-menu-midi.webp": "1d228784f498682da0842ca5d703fe6e7e258cfc",
+    "Menu-Maarif/Images/visuels-20261201/sandwich-tuna-fraicheur-92e589.webp": "40cf9623b1f0ac195877ee72285ea483a3c5daef",
+    "Menu-Maarif/Images/visuels-20261201/crepe-forestiere-a280f2.webp": "944d0f71dbda43cb6f5d04adcb2b59c0fe9c53f9",
+    "Menu-Maarif/Images/visuels-20261201/crepe-scandinave-a218fe.webp": "7ceb8f45f351adba493b1acb6d0cf763aa37c3b3",
+    "Menu-Maarif/Images/visuels-20261201/crepe-3-fromages-556e25.webp": "f620d75c32f4b793759023d84720ceb423436561",
+    "Menu-Maarif/Images/visuels-20261201/crepe-confiture-1716a1.webp": "fc406ee3cd5ec7b3de0fbeaadfd09f31dcf5eb06",
+    "Menu-Maarif/Images/visuels-valides/snacking-crepes-sucre-crepe-nutella.webp": "0ac0aabc727b32db9a298bb5e9905473fa603a4b",
+    "Menu-Maarif/Images/visuels-20261201/crepe-caramelo-f373dc.webp": "5781086b9706af60d3c0cf719f29e1e380d3611c",
+    "Menu-Maarif/Images/visuels-20261201/crepe-citron-422e1b.webp": "86a81e708a9616a04da9a9208a0babb7a40b28c8",
+    "Menu-Maarif/Images/visuels-20261201/crepe-ferrero-2c01a5.webp": "268e544a6e90f68736fc72568626654a9d794bf6",
+    "Menu-Maarif/Images/visuels-20261201/crepe-pistachio-e634cd.webp": "0f6f4d3cba03b35f12a6c8acb55faeeb3a50aaf0",
+    "Menu-Maarif/Images/visuels-20261201/crepe-venezia-0613a2.webp": "2dd06ac4a5f778d71a64effaa1ccf16c6d15584f",
+    "Menu-Maarif/Images/visuels-20261201/crepe-supreme-1a8374.webp": "7ef322da261691b9badfa663d70cf864eb517d05",
+    "Menu-Maarif/Images/visuels-20261201/crepe-nature-d42770.webp": "ef4a16bd487f6d952b37cb88959bb917af49c60f",
+    "Menu-Maarif/Images/visuels-20261201/crepe-miel-4b9d0a.webp": "a64328b507e15392e39bb61ff7775d62111d4e51",
+    "Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-bambino.webp": "c159a953faf013b3730054d1314045513df2139c",
+    "Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-capri.webp": "ad51d5f0793c0b7f4435fc614539f8e33b93c647",
+    "Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-milano.webp": "5bc1f0f1b7e15a4d4ba04623d5ca45d098e111d7",
+    "Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-portofino.webp": "b4223280b3781131aa969f931e431addb9b1d6e6",
+    "Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-roma.webp": "18be18e569f28853a406db0ca70e9c92de6b024a",
+    "Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-gran-venezia.webp": "24ef40741205dae6721750c4592aafb36e78da46",
+    "Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-cafe.webp": "fcf92860b88aa7bd13009849c350db4d754f40db",
+    "Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-caramel.webp": "57c34120e3b5adcec1653631fdcd692e911abaf6",
+    "Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-chocolat.webp": "e8c313ccff438b17b7e5ceb540ee33c99fc5ecdf",
+    "Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-noisette.webp": "91ca352ba9bad197e0b4afb901856f0d785fe551",
+    "Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-pistache.webp": "35be2a2bb3c3c0aa64bed6d1dd6c0ddbbbe51089",
+    "Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-vanille.webp": "60b4372eac087f4f680c2a9d48e11cf93ceb207f",
+    "Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-cherry-mania.webp": "e63465ab32c36bb9e29f0cdc2cbe457959d5ff27",
+    "Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-cookies.webp": "f6515d7ea595c4e76a7a217c3ded94ce0807bbf8",
+    "Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-dolce-latte.webp": "db8a0934f8e93dc79329779cf00fd37556eebe14",
+    "Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-ferrero.webp": "13b12bbcf158a4c0b47d69012a78c9efaa22b612",
+    "Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-des-bois.webp": "c60e685ff9f345904e0634b3fad783fd58390718",
+    "Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-ananas.webp": "7357dd2e4d10896d7f6e78f3ff864f36d724d3e5",
+    "Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-fraise.webp": "0a908fce7ae0ce8e79650f5ba9f014f06385ce1c",
+    "Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-framboise.webp": "04566824e48d69b36b6aa8fe7ab4745ea03c303a",
+    "Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-mangue.webp": "dcdcf254bd73a0d24098a917afa7e533a9587d95",
+    "Menu-Maarif/Images/visuels-20261201/tiramisu-a5cdad.webp": "622cdd3f17168943c36ec3e5eb058c16e6504cbd",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-desserts-panacota.webp": "8a92de5bd4d19d3b8269e3df8558f1d9bebe8e60",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-desserts-cookie-gourmet.webp": "2c8a23bf9d1e34892a7ca8b8cadfe28502e1d3fc",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-desserts-parfait-yaourt-fruit-des-bois.webp": "31b0b8ded9e9dab459330c92bb32500d07d340bf",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-desserts-fondant-gourmet.webp": "672fedce5e624e963fcaa26380b4282809ac5090",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-desserts-salade-fraicheur.webp": "890eb13b95f20b1b92c0288e3697667ce6b0e618",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-macaron.webp": "be4720d26a58d86b171a32a8f2fe879761a38d71",
+    "Menu-Maarif/Images/visuels-20261201/muffin-chocolat-2f6bf3.webp": "bd47425463eafb05f08daa51307c901224461321",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-muffin-citron.webp": "08f8a1eedf85221383f2c68d0012330a90e072db",
+    "Menu-Maarif/Images/visuels-20261201/muffin-aux-pepites-de-chocolat-b39c2f.webp": "b14d834609769116c578d6fde169124171a3f856",
+    "Menu-Maarif/Images/visuels-20261201/cookie-au-chocolat-aa2ab8.webp": "d3577f1c421b5c84ac23b5f03bbaa5c6d5e2a09e",
+    "Menu-Maarif/Images/visuels-20261201/cookie-vanille-0e4ecb.webp": "45ce8a206b60e3c750b49d639b1b1f702c0cb972",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookie-chocolat-amande.webp": "28fca02f3c6b90e5d75631789e2704cce969d14f",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookier-chocolat-dark-white.webp": "ec50a2ca6fec2bba5aafc06bf1f2cf9766d0f720",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookier-triple-chocolat.webp": "a1375e3ba6178c331f18860296258a8a579fd9b9",
+    "Menu-Maarif/Images/visuels-20261201/brownie-6d5605.webp": "c9bda6ba4f93e729916f954061aaf0392fd35aca",
+    "Menu-Maarif/Images/visuels-20261201/fondant-au-chocolat-e0ec89.webp": "d8b53ea1c5ca8c38b74b0413469c0328fc8c3138",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-moelleux.webp": "32944ae3a0283e2410ce44994a063707f26cd162",
+    "Menu-Maarif/Images/visuels-20261201/tarte-amandine-f02462.webp": "9089c66110a99c784de949e78bf26abd6cab20a0",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-tarte-tarte-citron-meringuee.webp": "8ebc2447ec4a5eb135c949f37ff568e4944c69fd",
+    "Menu-Maarif/Images/visuels-20261201/tarte-kunafa-pistache-1424ea.webp": "989183be01d9b4bf2454ff49b7861b21320eccf6",
+    "Menu-Maarif/Images/visuels-20261201/brazilia-e1c4f1.webp": "f1028f11a73c1f313376e25fc5c52898398bdc49",
+    "Menu-Maarif/Images/visuels-20261201/cheesecake-citron-6f768d.webp": "a2ab5c828ab0c75f787aa1cb3c6d394f4d902f52",
+    "Menu-Maarif/Images/visuels-20261201/cheesecake-fruits-rouges-1ba0cc.webp": "cac6722ecc0c6357e8619d53976d385f8a6b5f8a",
+    "Menu-Maarif/Images/visuels-20261201/opera-66532d.webp": "f9e474a0daf25cee7b0a91cef79ed2eaf229fcc3",
+    "Menu-Maarif/Images/visuels-20261201/foret-noire-c5a29e.webp": "7dc2a79370c447901b794466927fbc8b9d9fb057",
+    "Menu-Maarif/Images/visuels-20261201/casino-de-venise-8bcca8.webp": "9f40074a1f850a8179b3351b0fd97a03f71c7e90",
+    "Menu-Maarif/Images/visuels-20261201/merveilleux-au-praline-ac8bff.webp": "e182a59976871611ba6a7a5459c777897723b468",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-patisseries-roule-au-chocolat.webp": "17694677ce85529d52551d4658c0c1016d9f7e96",
+    "Menu-Maarif/Images/visuels-20261201/finger-au-chocolat-3569e6.webp": "9043434a3d7ead86d37383f9badd611ffbaca8a5",
+    "Menu-Maarif/Images/visuels-valides/gourmandise-patisseries-royal-chocolat.webp": "cfb95d1609031c82f2bdd74c0040cb824068381e",
+    "Menu-Maarif/Images/visuels-20261201/charlotte-aux-fruits-rouges-e3309b.webp": "1e121e9d5e6a9a9f7fffc896f9b5544236d88fb3",
+    "Menu-Maarif/Images/visuels-20261201/allonge-4786c3.webp": "67effc69705b055d7b3bf037a413cf75150b042c",
+    "Menu-Maarif/Images/visuels-20261201/espresso-07df87.webp": "f934e7329a46d6ee3b53f4ada685520db6013969",
+    "Menu-Maarif/Images/visuels-20261201/cortado-881281.webp": "deebd0529b0db9adff6edf2f3bbc0f71b29b90df",
+    "Menu-Maarif/Images/visuels-20261201/ness-ness-58eab9.webp": "41abc66edaefeffd799ef9e549cdd7f455ab6797",
+    "Menu-Maarif/Images/visuels-20261201/cappuccino-93d1c9.webp": "def629b8ac2dad95d42391344c3a52b8c06af190",
+    "Menu-Maarif/Images/visuels-20261201/cafe-creme-233c7d.webp": "efa1a42b274891f452634a1d3b68323b7e9a26f9",
+    "Menu-Maarif/Images/visuels-20261201/cafe-moka-2672f5.webp": "d027435de8ffa58a6814aa0170a30602776301cf",
+    "Menu-Maarif/Images/visuels-20261201/double-espresso-9f8452.webp": "06777b038e2fde541a4587b4a609938f0341f2c8",
+    "Menu-Maarif/Images/visuels-valides/boissons-chaudes-lait-lait-chaud-froid.webp": "4276a8a23839d54eeb1228fe2b56fae958d4bcae",
+    "Menu-Maarif/Images/visuels-20261201/cafe-aromatise-713b55.webp": "d857827a83a717eb28b293bb86efadd8e8681b10",
+    "Menu-Maarif/Images/visuels-20261201/caramel-macchiato-4ea491.webp": "0101e774513cccbba44ba8a4e28d4e33b7963cab",
+    "Menu-Maarif/Images/visuels-20261201/flat-white-85cc36.webp": "1110b5e40ba59f4c77d59fb59a84b46432681b87",
+    "Menu-Maarif/Images/visuels-20261201/spanish-latte-305ef9.webp": "d15ffe4f5779ce3b7ddec691edf1b01c315dc3e8",
+    "Menu-Maarif/Images/visuels-valides/boissons-chaudes-specialites-affogato.webp": "d42680e984bf7bce012151a246afa3e118346fa6",
+    "Menu-Maarif/Images/visuels-20261201/infusion-au-choix-f19b0a.webp": "d1d32b1005c26d8a005a38e7a06e052206674f78",
+    "Menu-Maarif/Images/visuels-20261201/verveine-7e2637.webp": "19de5bd8975a283cb59338bba4c739cf63245ecf",
+    "Menu-Maarif/Images/visuels-20261201/iced-americano-687d13.webp": "8c9aceae9f1869e06f87843d5b86613de76aee4b",
+    "Menu-Maarif/Images/visuels-20261201/iced-latte-e73af6.webp": "45b211027e8dafa99efef60ce135ee7f5f499942",
+    "Menu-Maarif/Images/visuels-20261201/iced-caramel-macchiato-aed2e2.webp": "1d82851cbe166a0339adda4152ff253ca40fee9f",
+    "Menu-Maarif/Images/visuels-20261201/iced-spanish-latte-3ad31a.webp": "92a58ede1ec87aa98a960c7040dec02d4aa594c2",
+    "Menu-Maarif/Images/visuels-20261201/iced-latte-nutella-033586.webp": "43e751c200359642545fd8236851bd0e2b84b605",
+    "Menu-Maarif/Images/visuels-20261201/iced-latte-pistachio-19c08c.webp": "43cd8b3ac22a8b76ecf032dbb580f1bf36300c0c",
+    "Menu-Maarif/Images/visuels-20261201/jus-energetique-585aea.webp": "9d3288ef00982346f892d6ae1756fb81512dd5ba",
+    "Menu-Maarif/Images/visuels-20261201/virgin-mojito-passion-db537f.webp": "1aa5031f05ac3ba86c16be4f63e6f0a936d7e723",
+    "Menu-Maarif/Images/visuels-20261201/virgin-mojito-classic-5e1a8b.webp": "4ebcf66b5d56fabe50d4da7bf767c6dad5f0b0af",
+    "Menu-Maarif/Images/visuels-20261201/pina-colada-d93df6.webp": "b770b7a30dce00721c8a4cf3cf020e99f472a26c",
+    "Menu-Maarif/Images/visuels-20261201/dolce-vita-575c2a.webp": "bed5408445964b56d0889332c753606d519ad421",
+    "Menu-Maarif/Images/visuels-20261201/sunrise-tropical-e10bc6.webp": "c58fb8e55d59a33a079177f18c9f22486685681f",
+    "Menu-Maarif/Images/visuels-20261201/hawaii-c30d14.webp": "4fc8635a85c62e8248b3a79d6951527d85241457",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-eau-eau-plate-50cl.webp": "c1e3ffe00cb9207a16d99fbeef1312aff8e551dc",
+    "Menu-Maarif/Images/visuels-20261201/jus-citron-cb1945.webp": "de2728c3ed5c056f0716a1a69a4b0404f3b3de56",
+    "Menu-Maarif/Images/visuels-20261201/jus-orange-cd656b.webp": "2c4ca0b904a241c050bde4234649847b6f01d3a0",
+    "Menu-Maarif/Images/visuels-20261201/jus-detox-232619.webp": "c2a352f33ad89267f281d9f2c6e97a81e148e848",
+    "Menu-Maarif/Images/visuels-20261201/jus-tonic-0e1d64.webp": "acfddc723d1ab356f1b9621f891921d645613933",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-jus-frais-jus-de-fruits.webp": "716871ac90a445b5d93dd231ace8a7c13c32f4fb",
+    "Menu-Maarif/Images/visuels-20261201/smoothie-eefc46.webp": "5376aa5e3f19080739a73c8f897cfeb856bad35c",
+    "Menu-Maarif/Images/visuels-20261201/milkshake-classique-b10d5d.webp": "148fc04fe5c53f808fe37046b12e146b76c7038e",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-milkshake-oreo-shake.webp": "f500e0771f82343b104de4ef7838d18a875340dd",
+    "Menu-Maarif/Images/visuels-20261201/espresso-shake-974f86.webp": "1f4c79f1dbe61384dd3eb37a595db92460c6717c",
+    "Menu-Maarif/Images/visuels-20261201/milkshake-pistachio-888b40.webp": "1b62a9f8125bdbf865764e47a0a665c87473ec4d",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola.webp": "023daa7938d01e61ea357b3733db58ae4d776c03",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola-light.webp": "827414c06058a5ee56a7c0f1210ccb29709acaaa",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola-zero.webp": "8ecda26f7f2e2fda635157b897ac622e94945a92",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-fanta-citron.webp": "de15ae680df3719fad88df3f553ffa5eb643b439",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-fanta-orange.webp": "d4fcbf349e53f72261770919b38e9dd488a95386",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-huwai.webp": "c3ab110a923cc0ade9922fc35b1f56a3585c2085",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-ice-tea.webp": "0902ab45a044d5186711b86c4f6ebd6ff0051969",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-orangina.webp": "b5e8b464ffca1e959c7418f13c6faf084e35277c",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-poms.webp": "2508e4db7cd9383118423c1418c42570639e8f2d",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-schweppes-citron.webp": "4cf7ff3954a82fce92932ce821504153a036c300",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-schweppes-tonic.webp": "d92f24dd2bc597c2fddc2aa3cc737ee3fc4db5d8",
+    "Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-sprite.webp": "6bb02d4a739c205937e13474e7f9a7da167a2eee",
+    "Menu-Maarif/Images/visuels-valides/formules-offre-gourmande-pause-gourmande.webp": "b152aa461daf2a1a299f0c8223e5c86e260a8710",
+    "Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-amande.webp": "22a81152c6aad639ad6a1b9a40f7a327d5df023f",
+    "Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-creme-chantilly.webp": "f179ea9aafeeacc58a1c10673b5842a2bf0ffd38",
+    "Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-noisette.webp": "bd1f58e32624b47b267f0f1767e5305a52588797",
+    "Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-noix.webp": "252bdfe3d07e89d6e0719db28aca17fbe858513b"
+  },
+  "products": [
+    {
+      "id": "petit-dejeuner-brunch-brunch-bien-etre",
+      "image": "/Menu-Maarif/Images/visuels-20261201/le-bien-etre-9f7142.webp",
+      "badge": "Top ventes"
+    },
+    {
+      "id": "petit-dejeuner-brunch-le-brunch-signature",
+      "image": "/Menu-Maarif/Images/visuels-valides/petit-dejeuner-brunch-le-brunch-signature.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "petit-dejeuner-formules-lexpress",
+      "image": "/Menu-Maarif/Images/visuels-20261201/l-express-dac9ed.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "petit-dejeuner-formules-petit-dej-venezia-kids",
+      "image": "/Menu-Maarif/Images/visuels-valides/petit-dejeuner-formules-petit-dej-venezia-kids.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "petit-dejeuner-formules-le-francais",
+      "image": "/Menu-Maarif/Images/visuels-20261201/le-francais-bab68e.webp",
+      "badge": ""
+    },
+    {
+      "id": "petit-dejeuner-formules-le-gourmand",
+      "image": "/Menu-Maarif/Images/visuels-20261201/le-gourmand-4f78cb.webp",
+      "badge": ""
+    },
+    {
+      "id": "petit-dejeuner-formules-le-beldi",
+      "image": "/Menu-Maarif/Images/visuels-20261201/le-beldi-7ceda6.webp",
+      "badge": ""
+    },
+    {
+      "id": "petit-dejeuner-formules-l-anglais",
+      "image": "/Menu-Maarif/Images/visuels-20261201/l-anglais-09ef7d.webp",
+      "badge": ""
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes-omelette-au-khlie",
+      "image": "/Menu-Maarif/Images/visuels-20261201/omelette-khlii-a91ed7.webp",
+      "badge": ""
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes-omelette-champignons",
+      "image": "/Menu-Maarif/Images/visuels-20261201/omelette-au-choix-a86baa.webp",
+      "badge": ""
+    },
+    {
+      "id": "petit-dejeuner-oeufs-and-omelettes-omelette-fromage",
+      "image": "/Menu-Maarif/Images/visuels-20261201/omelette-au-choix-a86baa.webp",
+      "badge": ""
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-chia-pudding",
+      "image": "/Menu-Maarif/Images/visuels-20261201/chia-pudding-03e60c.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-pancake-au-chocolat",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pancakes-a3fca5.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-pancake-au-framboise",
+      "image": "/Menu-Maarif/Images/visuels-valides/petit-dejeuner-a-la-carte-pancake-au-framboise.webp",
+      "badge": ""
+    },
+    {
+      "id": "petit-dejeuner-a-la-carte-croissant-sale-gourmand",
+      "image": "/Menu-Maarif/Images/visuels-20261201/croissant-sale-gourmand-b2fee3.webp",
+      "badge": ""
+    },
+    {
+      "id": "petit-dejeuner-paniers-pain-viennoiserie-panier-viennoiserie",
+      "image": "/Menu-Maarif/Images/visuels-20261201/corbeille-mini-viennoiseries-ceffba.webp",
+      "badge": ""
+    },
+    {
+      "id": "petit-dejeuner-paniers-pain-viennoiserie-panier-du-boulanger",
+      "image": "/Menu-Maarif/Images/visuels-20261201/panier-du-boulanger-b02834.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-burger-burger-gourmet-classique",
+      "image": "/Menu-Maarif/Images/visuels-20261201/burger-gourmet-6e3679.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "menu-midi-burger-burger-crispy-chicken",
+      "image": "/Menu-Maarif/Images/visuels-20261201/burger-chicken-crispy-e052cb.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-burger-burger-le-supreme",
+      "image": "/Menu-Maarif/Images/visuels-20261201/burger-supreme-180c16.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-croque-monsieur-croque-monsieur",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-croque-monsieur-fc7b68.webp",
+      "badge": "Top ventes"
+    },
+    {
+      "id": "menu-midi-entrees-salade-nicoise",
+      "image": "/Menu-Maarif/Images/visuels-20261201/salade-nicoise-5ce03f.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "menu-midi-entrees-salade-cesar",
+      "image": "/Menu-Maarif/Images/visuels-20261201/salade-cesar-66405c.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "menu-midi-entrees-salade-quinoa",
+      "image": "/Menu-Maarif/Images/visuels-20261201/salade-quinoa-saumon-7da23b.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-kids-kids-venezia-kids-burger",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-kids-kids-venezia-kids-burger.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "menu-midi-kids-kids-venezia-kids-pizza",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-kids-kids-venezia-kids-pizza.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "menu-midi-pastas-linguine-bolognaise",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-linguine-bolognaise.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "menu-midi-pastas-penne-bolognaise",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-penne-bolognaise.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-pastas-spaghetti-bolognaise",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pates-bolognaise-7c6ba6.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-pastas-linguine-alfredo",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-linguine-alfredo.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-pastas-penne-alfredo",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pates-alfredo-c5f123.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-pastas-spaghetti-alfredo",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-spaghetti-alfredo.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-pastas-linguine-frutti-di-mare",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pates-frutti-di-mare-737d0f.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-pastas-penne-frutti-di-mare",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-penne-frutti-di-mare.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-pastas-spaghetti-frutti-di-mare",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-pastas-spaghetti-frutti-di-mare.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-pizzas-pizzas-margherita",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-margherita-ee6574.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "menu-midi-pizzas-pizza-italienne",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-italienne-940ac4.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "menu-midi-pizzas-pizzas-al-tonno",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-al-tonno-6e05be.webp",
+      "badge": "Nouveau"
+    },
+    {
+      "id": "menu-midi-pizzas-pizzas-bismarck",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-bismarck-f92d3b.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-pizzas-pizzas-poulet",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-con-pollo-funghi-7b4b9d.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-pizzas-pizzas-frutti-di-mare",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pizza-frutti-di-mare-19248f.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-sandwich-sandwich-campagnard",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-campagnard-2bd5b2.webp",
+      "badge": "Top ventes"
+    },
+    {
+      "id": "menu-midi-sandwich-sandwich-kefta",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-marocain-kefta-51a8bf.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "menu-midi-sandwich-sandwich-poulet",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-marocain-poulet-663214.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-sandwich-menu-midi",
+      "image": "/Menu-Maarif/Images/visuels-valides/menu-midi-sandwich-menu-midi.webp",
+      "badge": ""
+    },
+    {
+      "id": "menu-midi-sandwich-sandwich-tuna-fraicheur",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sandwich-tuna-fraicheur-92e589.webp",
+      "badge": ""
+    },
+    {
+      "id": "snacking-crepe-salee-crepe-salee-parisienne",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-parisienne-2db71b.webp",
+      "badge": "Top ventes"
+    },
+    {
+      "id": "snacking-crepe-salee-crepe-salee-forestiere",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-forestiere-a280f2.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "snacking-crepe-salee-crepe-salee-scandinave",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-scandinave-a218fe.webp",
+      "badge": "Nouveau"
+    },
+    {
+      "id": "snacking-crepe-salee-crepe-3-fromages",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-3-fromages-556e25.webp",
+      "badge": ""
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-confiture",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-confiture-1716a1.webp",
+      "badge": ""
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-nutella",
+      "image": "/Menu-Maarif/Images/visuels-valides/snacking-crepes-sucre-crepe-nutella.webp",
+      "badge": ""
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-caramelo",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-caramelo-f373dc.webp",
+      "badge": ""
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-citron",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-citron-422e1b.webp",
+      "badge": ""
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-ferrero",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-ferrero-2c01a5.webp",
+      "badge": ""
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-pistachio",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-pistachio-e634cd.webp",
+      "badge": ""
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-venezia",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-venezia-0613a2.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-supreme",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-supreme-1a8374.webp",
+      "badge": ""
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-nature",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-nature-d42770.webp",
+      "badge": ""
+    },
+    {
+      "id": "snacking-crepes-sucre-crepe-miel",
+      "image": "/Menu-Maarif/Images/visuels-20261201/crepe-miel-4b9d0a.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-bambino",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-bambino.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-capri",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-capri.webp",
+      "badge": "Nouveau"
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-florence",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-florence.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-milano",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-milano.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-portofino",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-portofino.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-roma",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-roma.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-coupes-signature-coupe-gran-venezia",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-coupes-signature-coupe-gran-venezia.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-cafe",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-cafe.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-caramel",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-caramel.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-chocolat",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-chocolat.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-noisette",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-noisette.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-pistache",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-pistache.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-cremes-glacees-boule-de-glace-vanille",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-cremes-glacees-boule-de-glace-vanille.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-cherry-mania",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-cherry-mania.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-cookies",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-cookies.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-dolce-latte",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-dolce-latte.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-ferrero",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-ferrero.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-des-bois",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-parfums-speciaux-boule-de-glace-yaourt-fruits-des-bois.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-ananas",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-ananas.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-fraise",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-fraise.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-framboise",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-framboise.webp",
+      "badge": ""
+    },
+    {
+      "id": "glaces-sorbets-boule-de-glace-mangue",
+      "image": "/Menu-Maarif/Images/visuels-valides/glaces-sorbets-boule-de-glace-mangue.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-desserts-tiramisu",
+      "image": "/Menu-Maarif/Images/visuels-20261201/tiramisu-a5cdad.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "gourmandise-desserts-panacota",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-panacota.webp",
+      "badge": "Nouveau"
+    },
+    {
+      "id": "gourmandise-desserts-cookie-gourmet",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-cookie-gourmet.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-desserts-parfait-yaourt-fruit-des-bois",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-parfait-yaourt-fruit-des-bois.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-desserts-fondant-gourmet",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-fondant-gourmet.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-desserts-salade-fraicheur",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-desserts-salade-fraicheur.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-moelleux-macaron",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-macaron.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "gourmandise-moelleux-muffin-chocolat",
+      "image": "/Menu-Maarif/Images/visuels-20261201/muffin-chocolat-2f6bf3.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-moelleux-muffin-citron",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-muffin-citron.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-moelleux-muffin-vanille",
+      "image": "/Menu-Maarif/Images/visuels-20261201/muffin-aux-pepites-de-chocolat-b39c2f.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-moelleux-cookie-chocolat",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cookie-au-chocolat-aa2ab8.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-moelleux-cookie-vanille",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cookie-vanille-0e4ecb.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-moelleux-cookie-chocolat-amande",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookie-chocolat-amande.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-moelleux-cookier-chocolat-dark-white",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookier-chocolat-dark-white.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-moelleux-cookier-triple-chocolat",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-cookier-triple-chocolat.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-moelleux-brownie",
+      "image": "/Menu-Maarif/Images/visuels-20261201/brownie-6d5605.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-moelleux-fondant-chocolat",
+      "image": "/Menu-Maarif/Images/visuels-20261201/fondant-au-chocolat-e0ec89.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-moelleux-moelleux",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-moelleux-moelleux.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-tarte-tarte-amandes",
+      "image": "/Menu-Maarif/Images/visuels-20261201/tarte-amandine-f02462.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "gourmandise-tarte-tarte-citron-meringuee",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-tarte-tarte-citron-meringuee.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-tarte-tarte-kunafah",
+      "image": "/Menu-Maarif/Images/visuels-20261201/tarte-kunafa-pistache-1424ea.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-patisseries-brazilia",
+      "image": "/Menu-Maarif/Images/visuels-20261201/brazilia-e1c4f1.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-patisseries-cheesecake-citron",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cheesecake-citron-6f768d.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-patisseries-cheesecake-fruits-rouges",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cheesecake-fruits-rouges-1ba0cc.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-patisseries-opera",
+      "image": "/Menu-Maarif/Images/visuels-20261201/opera-66532d.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-patisseries-foret-noire",
+      "image": "/Menu-Maarif/Images/visuels-20261201/foret-noire-c5a29e.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-patisseries-casino-de-venize",
+      "image": "/Menu-Maarif/Images/visuels-20261201/casino-de-venise-8bcca8.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-patisseries-merveilleux-praline",
+      "image": "/Menu-Maarif/Images/visuels-20261201/merveilleux-au-praline-ac8bff.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-patisseries-roule-au-chocolat",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-patisseries-roule-au-chocolat.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-patisseries-fingers-chocolat",
+      "image": "/Menu-Maarif/Images/visuels-20261201/finger-au-chocolat-3569e6.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-patisseries-royal-chocolat",
+      "image": "/Menu-Maarif/Images/visuels-valides/gourmandise-patisseries-royal-chocolat.webp",
+      "badge": ""
+    },
+    {
+      "id": "gourmandise-patisseries-charlotte-fruits-rouges",
+      "image": "/Menu-Maarif/Images/visuels-20261201/charlotte-aux-fruits-rouges-e3309b.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-americain",
+      "image": "/Menu-Maarif/Images/visuels-20261201/allonge-4786c3.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-espresso",
+      "image": "/Menu-Maarif/Images/visuels-20261201/espresso-07df87.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-cortado",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cortado-881281.webp",
+      "badge": "Nouveau"
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-ness-ness",
+      "image": "/Menu-Maarif/Images/visuels-20261201/ness-ness-58eab9.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-cappuccino-italien",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cappuccino-93d1c9.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-creme",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cafe-creme-233c7d.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-chaudes-cafe-cafe-moka",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cafe-moka-2672f5.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-chaudes-cafe-double-espresso",
+      "image": "/Menu-Maarif/Images/visuels-20261201/double-espresso-9f8452.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-chaudes-lait-lait-chocolat-chaud",
+      "image": "/Menu-Maarif/Images/visuels-20261201/chocolat-chaud-d63ea6.webp",
+      "badge": "Top ventes"
+    },
+    {
+      "id": "boissons-chaudes-lait-lait-chaud-froid",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-chaudes-lait-lait-chaud-froid.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-chaudes-specialites-cafe-aromatise",
+      "image": "/Menu-Maarif/Images/visuels-20261201/cafe-aromatise-713b55.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "boissons-chaudes-specialites-caramel-macchiato",
+      "image": "/Menu-Maarif/Images/visuels-20261201/caramel-macchiato-4ea491.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "boissons-chaudes-specialites-flat-white",
+      "image": "/Menu-Maarif/Images/visuels-20261201/flat-white-85cc36.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-chaudes-specialites-spanish-latte",
+      "image": "/Menu-Maarif/Images/visuels-20261201/spanish-latte-305ef9.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-chaudes-specialites-affogato",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-chaudes-specialites-affogato.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-chaudes-specialites-chocolat-chaud-venezia",
+      "image": "/Menu-Maarif/Images/visuels-20261201/chocolat-chaud-d63ea6.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "boissons-chaudes-the-the-a-la-menthe",
+      "image": "/Menu-Maarif/Images/visuels-20261201/the-a-la-menthe-9e3fb6.webp",
+      "badge": "Top ventes"
+    },
+    {
+      "id": "boissons-chaudes-the-the-infusion",
+      "image": "/Menu-Maarif/Images/visuels-20261201/infusion-au-choix-f19b0a.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-chaudes-the-verveine",
+      "image": "/Menu-Maarif/Images/visuels-20261201/verveine-7e2637.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-americano",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-americano-687d13.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-latte",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-latte-e73af6.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-caramel-macchiato",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-caramel-macchiato-aed2e2.webp",
+      "badge": "Nouveau"
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-spanish-latte",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-spanish-latte-3ad31a.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-nutella-latte",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-latte-nutella-033586.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-cafe-glace-iced-pistachio-latte",
+      "image": "/Menu-Maarif/Images/visuels-20261201/iced-latte-pistachio-19c08c.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-cocktail-cocktail-lenergetique",
+      "image": "/Menu-Maarif/Images/visuels-20261201/jus-energetique-585aea.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "boissons-fraiches-cocktail-virgin-mojito-fruit-de-la-passion",
+      "image": "/Menu-Maarif/Images/visuels-20261201/virgin-mojito-passion-db537f.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-cocktail-virgin-mojito-nature",
+      "image": "/Menu-Maarif/Images/visuels-20261201/virgin-mojito-classic-5e1a8b.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-cocktail-cocktail-pina-colada",
+      "image": "/Menu-Maarif/Images/visuels-20261201/pina-colada-d93df6.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-cocktail-dolce-vita",
+      "image": "/Menu-Maarif/Images/visuels-20261201/dolce-vita-575c2a.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-cocktail-sunrise-tropical",
+      "image": "/Menu-Maarif/Images/visuels-20261201/sunrise-tropical-e10bc6.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-cocktail-cocktail-hawaii",
+      "image": "/Menu-Maarif/Images/visuels-20261201/hawaii-c30d14.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-eau-eau-gazeuse-50cl",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-eau-eau-gazeuse-50cl.webp",
+      "badge": "Top ventes"
+    },
+    {
+      "id": "boissons-fraiches-eau-eau-plate-50cl",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-eau-eau-plate-50cl.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-jus-citron",
+      "image": "/Menu-Maarif/Images/visuels-20261201/jus-citron-cb1945.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-jus-orange-presse",
+      "image": "/Menu-Maarif/Images/visuels-20261201/jus-orange-cd656b.webp",
+      "badge": "Nouveau"
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-detox",
+      "image": "/Menu-Maarif/Images/visuels-20261201/jus-detox-232619.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-detox-tonic",
+      "image": "/Menu-Maarif/Images/visuels-20261201/jus-tonic-0e1d64.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-jus-de-fruits",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-jus-frais-jus-de-fruits.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-jus-frais-smoothie",
+      "image": "/Menu-Maarif/Images/visuels-20261201/smoothie-eefc46.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-milkshake-milkshake",
+      "image": "/Menu-Maarif/Images/visuels-20261201/milkshake-classique-b10d5d.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "boissons-fraiches-milkshake-oreo-shake",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-milkshake-oreo-shake.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-milkshake-milkshake-espresso-shake",
+      "image": "/Menu-Maarif/Images/visuels-20261201/espresso-shake-974f86.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-milkshake-milkshake-pistache-milano",
+      "image": "/Menu-Maarif/Images/visuels-20261201/milkshake-pistachio-888b40.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-coca-cola",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-coca-cola-light",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola-light.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-coca-cola-zero",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-coca-cola-zero.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-fanta-citron",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-fanta-citron.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-fanta-orange",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-fanta-orange.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-huwai",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-huwai.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-ice-tea",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-ice-tea.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-orangina",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-orangina.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-poms",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-poms.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-schweppes-citron",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-schweppes-citron.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-schweppes-tonic",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-schweppes-tonic.webp",
+      "badge": ""
+    },
+    {
+      "id": "boissons-fraiches-soda-sprite",
+      "image": "/Menu-Maarif/Images/visuels-valides/boissons-fraiches-soda-sprite.webp",
+      "badge": ""
+    },
+    {
+      "id": "formules-offre-gourmande-pause-gourmande",
+      "image": "/Menu-Maarif/Images/visuels-valides/formules-offre-gourmande-pause-gourmande.webp",
+      "badge": "Signature"
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish-amande",
+      "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-amande.webp",
+      "badge": "À essayer"
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish-creme-chantilly",
+      "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-creme-chantilly.webp",
+      "badge": "Nouveau"
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish-noisette",
+      "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-noisette.webp",
+      "badge": ""
+    },
+    {
+      "id": "accompagnements-and-supplements-supplements-in-dish-noix",
+      "image": "/Menu-Maarif/Images/visuels-valides/accompagnements-and-supplements-supplements-in-dish-noix.webp",
+      "badge": ""
+    }
+  ]
+}
