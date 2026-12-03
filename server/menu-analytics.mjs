@@ -4,13 +4,13 @@ export function dateKey(d=new Date()){const p=new Intl.DateTimeFormat("en-CA",{t
 export function hourKey(d=new Date()){return new Intl.DateTimeFormat("en-GB",{timeZone:"Africa/Casablanca",hour:"2-digit",hourCycle:"h23"}).format(d)}
 export function daysBack(n,now=new Date()){const day=dateKey(now);return Array.from({length:n},(_,i)=>new Date(Date.parse(day+"T12:00:00Z")-i*86400000).toISOString().slice(0,10)).reverse()}
 export function validateBatch(input,catalog){
- if(!input||typeof input!=="object"||!/^[-a-f0-9]{36}$/.test(input.batch)||!Array.isArray(input.events)||!input.events.length||input.events.length>40)throw Error("Lot invalide");
+ if(!input||typeof input!=="object"||!/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/.test(input.batch)||!Array.isArray(input.events)||!input.events.length||input.events.length>40)throw Error("Lot invalide");
  const stores=new Map(catalog.stores.map(s=>[s.id,s])),sections=new Set(catalog.sections.map(s=>s.id)),products=new Set(catalog.products.map(p=>p.id));
  const seen=new Set(),events=[];
  for(const row of input.events){
   if(!Array.isArray(row)||row.length!==3)throw Error("Événement invalide");
   const [store,type,id]=row,s=stores.get(store);
-  if(!s||typeof id!=="string"||!(type==="view"&&id===""||type==="section"&&sections.has(id)||["product","suggestion"].includes(type)&&products.has(id)&&Object.hasOwn(s.prices,id)))throw Error("Référence invalide");
+  if(!s||typeof id!=="string"||!(type==="view"&&id===""||type==="section"&&sections.has(id)||["product","suggestion"].includes(type)&&products.has(id)))throw Error("Référence invalide");
   const k=JSON.stringify(row);if(!seen.has(k)){events.push(row);seen.add(k)}
  }
  return {batch:input.batch,events};
@@ -23,7 +23,7 @@ export function aggregate(previous,batch,day,hour){
  out.batches++;out.recent.push(batch.batch);if(out.recent.length>256)out.recent.shift();
  for(const [id,type,ref] of batch.events){
  const s=out.stores[id]??={views:0,products:{},suggestions:{},sections:{},hours:{}};
- if(type==="view"){s.views++;inc(s.hours,hour)}else if(type==="product")inc(s.products,ref);else if(type==="suggestion"){inc(s.suggestions,ref);inc(s.products,ref)}else inc(s.sections,ref);
+ if(type==="view"){s.views++;inc(s.hours,hour)}else if(type==="product")inc(s.products,ref);else if(type==="suggestion")inc(s.suggestions,ref);else inc(s.sections,ref);
  }
  return {state:"accepted",data:out};
 }
