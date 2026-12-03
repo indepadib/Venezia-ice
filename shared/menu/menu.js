@@ -35,7 +35,7 @@ function nav(){
 }
 const badgeLabels={"recommended":"Coup de cœur","new":"Nouveau","top":"Top vente","signature":"Signature"};
 function badgeFor(p){return Object.hasOwn(badgeLabels,p.badge)?el("span","merch-badge badge-"+p.badge,badgeLabels[p.badge]):null}
-function daypart(hour=new Date().getHours()){return hour<11?"morning":hour<15?"lunch":hour<18?"afternoon":"evening"}
+function daypart(hour=Number(new Intl.DateTimeFormat("en-GB",{timeZone:"Africa/Casablanca",hour:"numeric",hourCycle:"h23"}).format(new Date()))){return hour<11?"morning":hour<15?"lunch":hour<18?"afternoon":"evening"}
 const moments={morning:{headline:["Un doux","réveil."],intro:"Cafés, brunchs et petits-déjeuners pour bien commencer.",sections:["petit-dejeuner","boissons-chaudes"]},lunch:{headline:["Une pause","savoureuse."],intro:"Prenez le temps de savourer votre pause Venezia.",sections:["menu-midi","snacking"]},afternoon:{headline:["Une envie","gourmande ?"],intro:"Un instant de douceur, à partager ou à savourer seul.",sections:["glaces","gourmandise","boissons-fraiches"]},evening:{headline:["Les beaux","moments."],intro:"Retrouvez-vous autour d’une pause gourmande.",sections:["snacking","glaces","gourmandise"]}};
 function product(i){
  const card=el("article","product");
@@ -105,9 +105,9 @@ function renderGallery(){
 }
 function feature(store,index){
  const moment=moments[daypart()],hero=$("hero-heading");hero.replaceChildren(document.createTextNode(moment.headline[0]),document.createElement("br"),el("em","",moment.headline[1]));document.querySelector(".hero-intro").textContent=moment.intro;
- const available=data.categories.flatMap(c=>c.items.map(p=>({...p,sectionId:c.sectionId}))).filter(p=>p.image);
+ const all=data.categories.flatMap(c=>c.items.map(p=>({...p,sectionId:c.sectionId}))).filter(p=>p.image);const relevant=all.filter(p=>moment.sections.includes(p.sectionId));const available=relevant.length?relevant:all;
  const weight=p=>(p.badge==="top"?30:p.badge==="new"?25:p.badge==="recommended"?20:p.badge==="signature"?15:0)+(moment.sections.includes(p.sectionId)?50:0);
- available.sort((a,b)=>weight(b)-weight(a)||a.name.localeCompare(b.name,"fr"));const picks=[],used=new Set();
+ const day=new Intl.DateTimeFormat("en-CA",{timeZone:"Africa/Casablanca",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());const rank=p=>{let h=2166136261;for(const c of day+"|"+store.id+"|"+p.id)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};available.sort((a,b)=>weight(b)-weight(a)||rank(a)-rank(b)||a.id.localeCompare(b.id));const picks=[],used=new Set();
  for(const p of available){if(!used.has(p.categoryId)&&picks.length<5){picks.push(p);used.add(p.categoryId)}}for(const p of available){if(picks.length>=5)break;if(!picks.some(x=>x.id===p.id))picks.push(p)}
  const area=$("featured");area.replaceChildren();
  for(const p of picks){const card=el("button","feature-card");card.type="button";const img=el("img");img.src=p.image;img.alt="";img.loading="lazy";img.decoding="async";img.addEventListener("error",()=>{img.remove();card.classList.add("no-photo")},{once:true});const info=el("span","feature-info"),badge=badgeFor(p);if(badge)info.append(badge);info.append(el("span","",p.name),el("strong","",fmt.format(p.price)+" DH"));card.append(img,info);card.addEventListener("click",()=>showProduct(p));area.append(card)}
@@ -131,7 +131,7 @@ function bindNetwork(){
  $("wifi-button").addEventListener("click",()=>$("wifi").showModal());$("wifi-close").addEventListener("click",()=>$("wifi").close());
 }
 async function init(){try{
- const catalogUrl=document.body.dataset.network==="true"&&location.hostname==="venezia-ice.netlify.app"?"/.netlify/functions/catalog-public":document.body.dataset.catalog;const response=await fetch(catalogUrl,{cache:"no-cache"});if(!response.ok)throw Error("HTTP "+response.status);
+ const catalogUrl=document.body.dataset.network==="true"&&location.hostname==="venezia-ice.netlify.app"?"/.netlify/functions/catalog-public":document.body.dataset.catalog;const response=await fetch(catalogUrl,{cache:"no-cache",signal:AbortSignal.timeout?AbortSignal.timeout(15000):undefined});if(!response.ok)throw Error("HTTP "+response.status);
  const source=await response.json();
  if(document.body.dataset.network==="true"){initNetwork(source);bindNetwork();}else{data=source;validate(data);nav();render();}
  $("search").addEventListener("input",()=>{clearTimeout(searchTimer);if(network){selected="all";activeCategory="all";syncSearch();nav();searchTimer=setTimeout(render,100)}else render()});

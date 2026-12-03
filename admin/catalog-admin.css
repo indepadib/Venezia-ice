@@ -19,3 +19,6 @@ body{background:#f7f3f2}main{max-width:1500px}.heading{display:flex;align-items:
 
 /* 100 × 200 mm print artwork */
 .qr-poster{aspect-ratio:1/2}@media print{.qr-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5mm}.qr-card{break-inside:avoid}.qr-poster{aspect-ratio:1/2}}
+
+/* V7.9: exact-size grouped chevalet sheets and visible merchandising tags */
+.admin-merch{display:inline-block!important;width:max-content;max-width:100%;background:#e9bdcc;color:#43132e!important;padding:3px 7px;border-radius:20px;margin-top:4px;font-weight:600}@media print{@page{size:A4 landscape;margin:4mm}.qr-grid{display:block!important;font-size:0;text-align:center}.qr-grid .qr-card{display:inline-block;vertical-align:top;width:100mm!important;height:200mm!important;margin:0 4mm 0 4mm;break-inside:avoid;page-break-inside:avoid}.qr-grid .qr-poster{width:100mm!important;height:200mm!important;max-width:none!important}.qr-grid .qr-card:nth-child(2n){break-after:page;page-break-after:always}}

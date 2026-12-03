@@ -10,8 +10,8 @@
 <link rel="stylesheet" href="/shared/menu/menu.css">
 <link rel="stylesheet" href="/shared/menu/experience.css?v=6.1">
 <link rel="stylesheet" href="/shared/menu/maison.css?v=7.8">
-<script src="/shared/menu/menu.js?v=7.8" defer></script>
-<link rel="stylesheet" href="/shared/menu/feedback.css?v=7.7"><script src="/shared/menu/feedback.js?v=7.7" defer></script>
+<script src="/shared/menu/menu.js?v=7.9" defer></script>
+<link rel="stylesheet" href="/shared/menu/feedback.css?v=7.7"><script src="/shared/menu/feedback.js?v=7.9" defer></script>
 </head>
 <body class="experience editorial-v5 maison-v6" data-network="true" data-catalog="/data/previews/network-menu.json">
 <a class="skip-link" href="#menu-start">Aller à la carte</a>
@@ -62,8 +62,8 @@
 </main>
 <dialog id="product-dialog" aria-labelledby="detail-title"><button id="detail-close" type="button" aria-label="Fermer">×</button><div id="detail-content"></div></dialog>
 <dialog id="wifi" aria-labelledby="wifi-title"><button id="wifi-close" type="button" aria-label="Fermer">×</button><h2 id="wifi-title">Wi-Fi Maârif</h2><p>Scannez le QR code pour vous connecter.</p><img src="/Menu-Maarif/brand/wifi-qr.svg" alt="QR code Wi-Fi Maârif"></dialog>
-<dialog id="feedback-dialog" class="vf-dialog" aria-labelledby="feedback-title"><button class="vf-close" type="button" data-feedback-close aria-label="Fermer">×</button><div class="vf-content"><p class="vf-kicker">VOTRE EXPÉRIENCE VENEZIA</p><h2 id="feedback-title">Votre avis <em>compte.</em></h2><p class="vf-lead">Un petit moment pour nous aider à vous offrir de meilleurs moments.</p><form class="venezia-feedback-form" name="avis-venezia" method="POST" action="/">
-<input type="hidden" name="form-name" value="avis-venezia"><p hidden><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<dialog id="feedback-dialog" class="vf-dialog" aria-labelledby="feedback-title"><button class="vf-close" type="button" data-feedback-close aria-label="Fermer">×</button><div class="vf-content"><p class="vf-kicker">VOTRE EXPÉRIENCE VENEZIA</p><h2 id="feedback-title">Votre avis <em>compte.</em></h2><p class="vf-lead">Un petit moment pour nous aider à vous offrir de meilleurs moments.</p><form class="venezia-feedback-form" name="avis-venezia-menu-v2" method="POST" action="/">
+<input type="hidden" name="form-name" value="avis-venezia-menu-v2"><input type="hidden" name="source" value="menu"><p hidden><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <label class="vf-field">Votre Venezia<select name="point_de_vente" required><option value="">Choisir un point de vente</option><option>Casablanca - Maarif</option><option>Casablanca - Tahiti</option><option>Casablanca - Morocco Mall RDC</option><option>Casablanca - Morocco Mall étage</option><option>Casablanca - Aéroport Mohammed V sous douane</option><option>Casablanca - Aéroport Mohammed V hors douane</option><option>Agadir - Agadir Bay</option><option>Agadir - Marina</option><option>Agadir - Taghazout</option><option>Marrakech - Menara Mall</option><option>Rabat - Aéroport Rabat-Salé</option><option>Tanger - Marina Tanger</option><option>Saïdia - Marina Saïdia</option></select></label>
 <fieldset class="vf-rating"><legend>Comment s'est passée votre visite ?</legend><div class="vf-stars"><label><input type="radio" name="note" value="1" required><span aria-hidden="true">★</span><span class="vf-sr">1 sur 5</span></label><label><input type="radio" name="note" value="2" ><span aria-hidden="true">★</span><span class="vf-sr">2 sur 5</span></label><label><input type="radio" name="note" value="3" ><span aria-hidden="true">★</span><span class="vf-sr">3 sur 5</span></label><label><input type="radio" name="note" value="4" ><span aria-hidden="true">★</span><span class="vf-sr">4 sur 5</span></label><label><input type="radio" name="note" value="5" ><span aria-hidden="true">★</span><span class="vf-sr">5 sur 5</span></label></div><div class="vf-scale"><span>À améliorer</span><span>Excellent</span></div></fieldset>
 <label class="vf-field">Votre commentaire <small>(facultatif)</small><textarea name="commentaire" rows="3" maxlength="2000" placeholder="Accueil, service, produits, ambiance…"></textarea></label>
