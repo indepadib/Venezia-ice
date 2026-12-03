@@ -85,3 +85,7 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 ## V7.5 — affiche Maison Venezia A6
 - Reprise stricte des assets du menu : même SVG officiel, bordeaux #682145 / vert #002919, crème #f4e5d6, rose #e9bdcc, motif papier et arches du hero, Georgia pour la hiérarchie éditoriale. Aucun logo recréé ni photographie générée.
 - Affiche vectorielle 105 × 148 mm, une composition par établissement, QR réel généré avec marge blanche et adresse stable /m/{id}. Prévisualisation identique au téléchargement SVG et à la page d'impression PDF. Impression groupée A4 ajustée à la feuille; A6 exact via page individuelle. Aucun changement de tarif ou URL QR. Validation visuelle et scan physique avant diffusion.
+
+## V7.5.1 — finition de l'affiche validée
+- Retour utilisateur positif sur l'identité. Ajustements limités : logo officiel légèrement agrandi, arches plus discrètes, accroche préservée, appel à scanner raccourci et agrandi, QR plus grand (50,5 mm avec zone de silence), footer séparé. Dimensions A6 et adresses stables inchangées.
+- Aucun nouvel asset graphique ou service. Contrôle statique des 12 compositions, du logo et des marges du QR; rendu et scan physique à valider avant impression en série.
