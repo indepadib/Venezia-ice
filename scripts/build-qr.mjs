@@ -17,7 +17,13 @@ export async function buildQR(root="dist"){
   e.poster="/menus/qr/"+e.id+"-affiche.svg";e.print="/menus/qr/"+e.id+"-affiche.html";
   const poster=makePoster(e,logo,svg);writeFileSync(join(root,e.poster.slice(1)),poster);writeFileSync(join(root,e.print.slice(1)),printPage(e,poster));
  }
- writeFileSync(join(dir,"index.json"),JSON.stringify({schemaVersion:1,stores:entries})+"\n");
+ const feedback={id:"avis",name:"Avis client · Tous les établissements",url:"https://venezia-ice.netlify.app/avis/",png:"/menus/qr/avis.png",svg:"/menus/qr/avis.svg",poster:"/menus/qr/avis-affiche.svg",print:"/menus/qr/avis-affiche.html"};
+ const options={errorCorrectionLevel:"M",margin:4,width:768,color:{dark:"#002919",light:"#f4e5d6"}};
+ await QRCode.toFile(join(root,feedback.png.slice(1)),feedback.url,options);
+ const feedbackQr=await QRCode.toString(feedback.url,{...options,type:"svg"});writeFileSync(join(root,feedback.svg.slice(1)),feedbackQr);
+ const feedbackPoster=makePoster(feedback,logo,feedbackQr);writeFileSync(join(root,feedback.poster.slice(1)),feedbackPoster);writeFileSync(join(root,feedback.print.slice(1)),printPage(feedback,feedbackPoster));
+ statSync(join(root,"avis/index.html"));
+ writeFileSync(join(dir,"index.json"),JSON.stringify({schemaVersion:1,stores:entries,feedback})+"\n");
  writeFileSync(join(root,"_redirects"),redirectRules(entries));
  console.log("QR generated:",entries.length,"; exact reversible routes:",entries.length*3);
 }
