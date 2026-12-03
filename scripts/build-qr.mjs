@@ -10,7 +10,7 @@ export async function buildQR(root="dist"){
  const dir=join(root,"menus","qr");mkdirSync(dir,{recursive:true});
  const logo=readFileSync(join(root,"Menu-Maarif/brand/venezia-logo.svg"),"utf8");
  for(const e of entries){
-  const options={errorCorrectionLevel:"M",margin:4,width:768,color:{dark:"#002919",light:"#ffffff"}};
+  const options={errorCorrectionLevel:"M",margin:4,width:768,color:{dark:"#002919",light:"#f4e5d6"}};
   await QRCode.toFile(join(root,e.png.slice(1)),e.url,options);
   const svg=await QRCode.toString(e.url,{...options,type:"svg"});
   writeFileSync(join(root,e.svg.slice(1)),svg);

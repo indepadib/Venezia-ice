@@ -7,7 +7,7 @@ function link(text,href,download){const a=el("a",text,"qr-action");a.href=href;i
 async function copy(value){try{await navigator.clipboard.writeText(value);$("qr-status").textContent="Adresse copiée."}catch{$("qr-status").textContent=value}}
 function render(){const list=stores.filter(s=>norm(s.name+" "+s.id).includes(norm($("qr-search").value.trim())));const root=$("qr-grid");root.replaceChildren();$("qr-count").textContent=list.length+" / "+stores.length+" établissements";$("qr-print").disabled=!list.length;for(const s of list){
  const card=el("article",undefined,"qr-card");const paper=el("div",undefined,"qr-paper poster-paper");
- const img=el("img",undefined,"qr-poster");img.src=s.poster+'?v=7.5.1';img.alt="Affiche Venezia — "+s.name;img.width=420;img.height=592;
+ const img=el("img",undefined,"qr-poster");img.src=s.poster+'?v=7.6';img.alt="Affiche Venezia — "+s.name;img.width=420;img.height=592;
  img.addEventListener("error",()=>{$("qr-status").textContent="Affiche non chargée. Ne pas imprimer avant vérification.";$("qr-print").disabled=true});
  paper.append(img);
  const actions=el("div",undefined,"qr-actions qr-noprint"),copyBtn=el("button","Copier le lien");copyBtn.type="button";copyBtn.addEventListener("click",()=>copy(s.url));

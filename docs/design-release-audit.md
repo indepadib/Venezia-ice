@@ -89,3 +89,7 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 ## V7.5.1 — finition de l'affiche validée
 - Retour utilisateur positif sur l'identité. Ajustements limités : logo officiel légèrement agrandi, arches plus discrètes, accroche préservée, appel à scanner raccourci et agrandi, QR plus grand (50,5 mm avec zone de silence), footer séparé. Dimensions A6 et adresses stables inchangées.
 - Aucun nouvel asset graphique ou service. Contrôle statique des 12 compositions, du logo et des marges du QR; rendu et scan physique à valider avant impression en série.
+
+## V7.6 — affiche gourmande, direction validée
+- Adaptation vectorielle du visuel approuvé : accroche et logo original conservés, angles arrondis, invitation crème, deux petites gravures (coupe glacée et macaron) aux côtés du QR. Dessins vectoriels redessinés pour le générateur, pas une reproduction pixel à pixel du concept.
+- QR générés vert officiel #002919 sur crème #f4e5d6, marge de quatre modules conservée. Aucun cadre blanc. Tous les téléchargements PNG/SVG et affiches A6 utilisent les mêmes destinations stables. Zone de scan sans illustration. Contrôles statiques de géométrie et d'identité ; scan physique avant impression en série.
