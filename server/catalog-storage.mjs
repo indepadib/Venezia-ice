@@ -22,7 +22,7 @@ export async function publishDraft(store,live,draft,actor){
  // Save previous version before switching the single active snapshot.
  await store.setJSON("history/"+live.data.version,live.data,{onlyIfNew:true});
  if(!await store.getMetadata("history/"+live.data.version))throw Error("Historique non enregistré");
- const next={version:randomUUID(),master:release.master,books:release.next,preview:release.preview,publishedAt:new Date().toISOString(),previousVersion:live.data.version,publishedDraftVersion:draft.version,actor};
+ const next={version:randomUUID(),master:release.master,books:release.next,preview:{...release.preview,...(live.data.preview.marketing?{marketing:live.data.preview.marketing}:{})},publishedAt:new Date().toISOString(),previousVersion:live.data.version,publishedDraftVersion:draft.version,actor};
  const saved=await compareWrite(store,"live",next,live.etag);
  if(!saved)throw Error("Publication concurrente : rechargez avant de réessayer.");
  return saved.data;

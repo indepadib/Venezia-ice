@@ -4,7 +4,7 @@ const $=id=>document.getElementById(id);
 const norm=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n;};
 const fmt=new Intl.NumberFormat("fr-MA",{maximumFractionDigits:2});
-let data,selected="all",activeCategory="all",currentStore=null,searchTimer=0,compact=false;
+let marketingRules=[],data,selected="all",activeCategory="all",currentStore=null,searchTimer=0,compact=false;
 const network=document.body.dataset.network==="true";
 const reduceMotion=()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 function goMenu(){ $("menu-start")?.scrollIntoView({block:"start",behavior:reduceMotion()?"instant":"smooth"}); }
@@ -69,7 +69,7 @@ function render(){
 }
 function initNetwork(source){
  if(source.schemaVersion!==1||!Array.isArray(source.products)||!Array.isArray(source.stores)||!Array.isArray(source.categories)||!Array.isArray(source.sections))throw Error("Catalogue réseau invalide");
- const index=new Map(source.products.map(p=>[p.id,p]));
+ marketingRules=Array.isArray(source.marketing)?source.marketing:[];const index=new Map(source.products.map(p=>[p.id,p]));
  if(index.size!==source.products.length||new Set(source.stores.map(s=>s.id)).size!==source.stores.length)throw Error("Identifiants dupliqués");
  const picker=$("store-picker");
  for(const s of source.stores){const o=el("option","",s.name);o.value=s.id;picker.append(o)}
@@ -104,11 +104,11 @@ function renderGallery(){
  gallery.hidden=!area.children.length;
 }
 function feature(store,index){
- const moment=moments[daypart()],hero=$("hero-heading");hero.replaceChildren(document.createTextNode(moment.headline[0]),document.createElement("br"),el("em","",moment.headline[1]));document.querySelector(".hero-intro").textContent=moment.intro;
+ const part=daypart(),moment=moments[part],hero=$("hero-heading");const day=new Intl.DateTimeFormat("en-CA",{timeZone:"Africa/Casablanca",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());const active=r=>r.moment===part&&(!r.start||r.start<=day)&&(!r.end||day<=r.end);const rule=marketingRules.find(r=>r.scope===store.id&&active(r))||marketingRules.find(r=>r.scope==="all"&&active(r));hero.replaceChildren(document.createTextNode(rule?.title||moment.headline[0]),document.createElement("br"),el("em","",rule?.accent||moment.headline[1]));document.querySelector(".hero-intro").textContent=rule?.intro||moment.intro;
  const all=data.categories.flatMap(c=>c.items.map(p=>({...p,sectionId:c.sectionId}))).filter(p=>p.image);const relevant=all.filter(p=>moment.sections.includes(p.sectionId));const available=relevant.length?relevant:all;
  const weight=p=>(p.badge==="top"?30:p.badge==="new"?25:p.badge==="recommended"?20:p.badge==="signature"?15:0)+(moment.sections.includes(p.sectionId)?50:0);
- const day=new Intl.DateTimeFormat("en-CA",{timeZone:"Africa/Casablanca",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());const rank=p=>{let h=2166136261;for(const c of day+"|"+store.id+"|"+p.id)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};available.sort((a,b)=>weight(b)-weight(a)||rank(a)-rank(b)||a.id.localeCompare(b.id));const picks=[],used=new Set();
- for(const p of available){if(!used.has(p.categoryId)&&picks.length<5){picks.push(p);used.add(p.categoryId)}}for(const p of available){if(picks.length>=5)break;if(!picks.some(x=>x.id===p.id))picks.push(p)}
+ const rank=p=>{let h=2166136261;for(const c of day+"|"+store.id+"|"+p.id)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};available.sort((a,b)=>weight(b)-weight(a)||rank(a)-rank(b)||a.id.localeCompare(b.id));const picks=(rule?.products||[]).map(id=>all.find(p=>p.id===id)).filter(Boolean).slice(0,5),used=new Set(picks.map(p=>p.categoryId));
+ for(const p of available){if(!used.has(p.categoryId)&&picks.length<5&&!picks.some(x=>x.id===p.id)){picks.push(p);used.add(p.categoryId)}}for(const p of available){if(picks.length>=5)break;if(!picks.some(x=>x.id===p.id))picks.push(p)}
  const area=$("featured");area.replaceChildren();
  for(const p of picks){const card=el("button","feature-card");card.type="button";const img=el("img");img.src=p.image;img.alt="";img.loading="lazy";img.decoding="async";img.addEventListener("error",()=>{img.remove();card.classList.add("no-photo")},{once:true});const info=el("span","feature-info"),badge=badgeFor(p);if(badge)info.append(badge);info.append(el("span","",p.name),el("strong","",fmt.format(p.price)+" DH"));card.append(img,info);card.addEventListener("click",()=>showProduct(p,"suggestion"));area.append(card)}
  $("feature-section").hidden=!area.children.length;$("discover").hidden=!area.children.length;

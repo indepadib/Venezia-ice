@@ -117,3 +117,8 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 
 ### Audit V8.0.1
 - Les ouvertures de fiche et les clics de suggestion sont indépendants, dédupliqués côté navigateur; un clic suggestion ajoute une ouverture produit seulement si celle-ci n'a pas déjà été enregistrée dans ce chargement. L'API accepte uniquement des références publiques connues, même si leur visibilité a évolué depuis le catalogue initial (la carte client applique la visibilité publiée); les événements restent indicatifs et falsifiables par un client malveillant. Filtres verrouillés durant le chargement. CSV: déduplication lorsqu'un ID de soumission est présent, dictionnaire sans prototype pour libellés importés.
+
+## V8.1 — Marketing Studio
+- Configuration éditoriale réseau ou établissement, 4 moments marocains, période facultative, textes limités, jusqu’à 5 références visibles et photographiées. Priorité locale, puis réseau, puis automatique. Les suggestions manuelles non disponibles localement sont ignorées et complétées automatiquement. Aucun article dans le hero, aucun changement de prix, QR, logo ou recettes.
+- API authentifiée et origine canonique, brouillon individuel, contrôle de version/ETag, publication explicite dans le snapshot catalogue existant, historique du snapshot précédent; les publications catalogue préservent la configuration marketing. Une publication peut rendre les autres brouillons obsolètes; revalidation obligatoire. Pas de tâche planifiée ni de nouvel abonnement. Aucun contenu marketing activé par défaut.
+- Studio avec aperçu textuel et sélection, contrôles de dates et de références côté serveur. Tests métier et syntaxe; sauvegarde et publication sur véritable compte et rendu navigateur à vérifier.
