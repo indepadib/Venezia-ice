@@ -13,5 +13,6 @@ for(const file of files){
  const out=join("dist",file);mkdirSync(dirname(out),{recursive:true});copyFileSync(file,out);
 }
 for(const required of ["index.html","menus/preview.html","admin/login.html","admin/catalog-draft.html","data/previews/network-menu.json"])statSync(join("dist",required));
+copyFileSync(join("dist","menus","preview.html"),join("dist","menus","index.html"));
 await buildQR("dist");
 console.log("Public site staged; internal source catalogs excluded from static deployment.");

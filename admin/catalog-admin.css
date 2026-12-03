@@ -16,3 +16,6 @@ body{background:#f7f3f2}main{max-width:1500px}.heading{display:flex;align-items:
 
 /* V7.5 — identical artwork for preview, SVG and print */
 .qr-paper.poster-paper{padding:0;display:block;background:#f4e5d6;gap:0}.qr-poster{display:block;width:100%;height:auto;aspect-ratio:420/592}.qr-actions .qr-action:first-child{background:#682145;color:#fff5eb;border-color:#682145}.qr-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));align-items:start}@media print{@page{size:A4 portrait;margin:10mm}.qr-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5mm}.qr-paper.poster-paper{padding:0!important;display:block;background:#f4e5d6!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}.qr-card{border:none}.qr-poster{width:100%!important;height:auto!important;max-height:none!important;display:block;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* 100 × 200 mm print artwork */
+.qr-poster{aspect-ratio:1/2}@media print{.qr-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5mm}.qr-card{break-inside:avoid}.qr-poster{aspect-ratio:1/2}}

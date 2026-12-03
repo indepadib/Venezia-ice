@@ -8,7 +8,7 @@ export function makeMenuRoutes(stores){
   if(typeof s.name!=="string"||!s.name.trim()||typeof s.menuPath!=="string"||!/^\/(?:Menu-|Aero-)[A-Za-z0-9-]+\/$/.test(s.menuPath))throw Error("Chemin historique invalide");
   const lower=s.menuPath.toLowerCase();if(paths.has(lower))throw Error("Chemin historique dupliqué");
   ids.add(s.id);paths.add(lower);
-  entries.push({id:s.id,name:s.name,legacy:s.menuPath,shortPath:"/m/"+s.id,url:origin+"/m/"+s.id,menuPath:"/menus/preview.html?store="+s.id,png:"/menus/qr/"+s.id+".png",svg:"/menus/qr/"+s.id+".svg"});
+  entries.push({id:s.id,name:s.name,legacy:s.menuPath,shortPath:"/m/"+s.id,url:origin+"/m/"+s.id,menuPath:"/menus/?store="+s.id,png:"/menus/qr/"+s.id+".png",svg:"/menus/qr/"+s.id+".svg"});
  }
  return entries;
 }
