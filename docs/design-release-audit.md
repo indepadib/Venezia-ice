@@ -81,3 +81,7 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 - 12 entrées historiques vérifiées dans le dépôt. 12 adresses stables /m/{id}, redirections exactes 302 forcées vers le moteur commun (36 règles), sans capture des images. Les HTML historiques restent dans Git et le retour arrière consiste à retirer les règles. Les anciens QR utilisant d'autres domaines ne sont pas couverts.
 - Génération PNG 768 px et SVG avec marge de 4 modules, sans service QR externe. Écran administrateur avec recherche, lien, copie, téléchargements et impression A4. Pas d'invocation ou stockage supplémentaire à chaque QR créé.
 - Raccordement de production de test sur demande du responsable; 11 assortiments hors Maârif restent non validés métier. Contrôle des URLs réelles et scan physique nécessaires avant impression en série.
+
+## V7.5 — affiche Maison Venezia A6
+- Reprise stricte des assets du menu : même SVG officiel, bordeaux #682145 / vert #002919, crème #f4e5d6, rose #e9bdcc, motif papier et arches du hero, Georgia pour la hiérarchie éditoriale. Aucun logo recréé ni photographie générée.
+- Affiche vectorielle 105 × 148 mm, une composition par établissement, QR réel généré avec marge blanche et adresse stable /m/{id}. Prévisualisation identique au téléchargement SVG et à la page d'impression PDF. Impression groupée A4 ajustée à la feuille; A6 exact via page individuelle. Aucun changement de tarif ou URL QR. Validation visuelle et scan physique avant diffusion.
