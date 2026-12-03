@@ -20,5 +20,5 @@ export function activeRule(rules,scope,moment,day){
  return rules.find(r=>r.scope===scope&&active(r))||rules.find(r=>r.scope==="all"&&active(r))||null;
 }
 export function marketingSnapshot(live,rules,version,actor,now){
- return {...live,version,publishedAt:now,previousVersion:live.version,publishedDraftVersion:null,actor,preview:{...live.preview,marketing:rules}};
+ return {...live,version,publishedAt:now,previousVersion:live.version,actor,preview:{...live.preview,marketing:rules}};
 }

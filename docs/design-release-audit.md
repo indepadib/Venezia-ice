@@ -122,3 +122,6 @@ Revue statique réalisée. Recette navigateur, captures et mesure de performance
 - Configuration éditoriale réseau ou établissement, 4 moments marocains, période facultative, textes limités, jusqu’à 5 références visibles et photographiées. Priorité locale, puis réseau, puis automatique. Les suggestions manuelles non disponibles localement sont ignorées et complétées automatiquement. Aucun article dans le hero, aucun changement de prix, QR, logo ou recettes.
 - API authentifiée et origine canonique, brouillon individuel, contrôle de version/ETag, publication explicite dans le snapshot catalogue existant, historique du snapshot précédent; les publications catalogue préservent la configuration marketing. Une publication peut rendre les autres brouillons obsolètes; revalidation obligatoire. Pas de tâche planifiée ni de nouvel abonnement. Aucun contenu marketing activé par défaut.
 - Studio avec aperçu textuel et sélection, contrôles de dates et de références côté serveur. Tests métier et syntaxe; sauvegarde et publication sur véritable compte et rendu navigateur à vérifier.
+
+### Audit V8.1.1
+- Conservation du marqueur de brouillon catalogue déjà publié lors d'une publication marketing, date de campagne ISO construite à partir de l'heure marocaine, synchronisation du sélecteur lors d'un changement de campagne. Aucune modification éditoriale activée.
