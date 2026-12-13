@@ -8,7 +8,7 @@ const allowed=new Set([".html",".css",".js",".mjs",".svg",".png",".jpg",".jpeg",
 const deny=/^(?:\.git(?:hub)?|node_modules|dist|docs|scripts|server|tests|netlify|data)(?:\/|$)/i;
 rmSync("dist",{recursive:true,force:true});
 for(const file of files){
- if(!["data/previews/network-menu.json","data/previews/menu-top-translations.json"].includes(file)&&(deny.test(file)||!allowed.has(extname(file).toLowerCase())))continue;
+ if(!["data/previews/network-menu.json"].includes(file)&&!/^data\/previews\/menu-products-(en|es|ar)\.json$/.test(file)&&(deny.test(file)||!allowed.has(extname(file).toLowerCase())))continue;
  if(file.split("/").some(p=>p.startsWith(".")))continue;
  if(!statSync(file).isFile())continue;
  const out=join("dist",file);mkdirSync(dirname(out),{recursive:true});copyFileSync(file,out);

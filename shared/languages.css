@@ -21,3 +21,11 @@
 [dir=rtl] .search-field svg{right:14px;left:auto}
 [dir=rtl] .search-field input{padding-inline-start:44px;padding-inline-end:39px}
 [dir=rtl] .price,[dir=rtl] .detail-price,[dir=rtl] .feature-info strong{direction:ltr;unicode-bidi:isolate}
+.maison-v6 .detail-body{text-align:start}
+.maison-v6 .detail-body h2{margin-inline:0 44px}
+.maison-v6 #detail-close{inset-inline-end:10px;inset-inline-start:auto}
+.maison-v6 .recipe-block{display:grid;gap:.25rem;margin-block:12px 0;padding:12px 14px;border-inline-start:2px solid #b4778e;background:#fff6ed;border-radius:6px 13px}
+.maison-v6 .recipe-block h3,.maison-v6 .recipe-block p{margin:0}
+.maison-v6 .recipe-block p{font-size:.94rem;line-height:1.55}
+.maison-v6 .recipe-allergens{background:#f0d9df}
+.maison-v6 .recipe-empty{color:#755260}

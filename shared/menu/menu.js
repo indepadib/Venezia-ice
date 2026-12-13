@@ -7,8 +7,9 @@ const i18n=window.VeneziaI18n;
 const tr=(key,original,args)=>i18n?.t(key,original,args)??original;
 const fmt=new Intl.NumberFormat(i18n?.lang??"fr-MA",{maximumFractionDigits:2});
 let productTranslations={};
-const titleFor=(i)=>productTranslations[i.id]?.[i18n?.lang]?.name??i.name;
-const descriptionFor=(i)=>productTranslations[i.id]?.[i18n?.lang]?.description??i.description;
+const fieldFor=(p,key)=>VeneziaProductCopy.localizedProductField(p,key,productTranslations,i18n?.lang??"fr");
+const titleFor=(i)=>fieldFor(i,"name").value;
+const descriptionFor=(i)=>fieldFor(i,"description").value;
 const storeFor=(s)=>tr("store."+s.id,s.name);
 const sectionFor=(s)=>i18n?.section(s.id,s.name)??s.name;
 const categoryFor=(c)=>i18n?.category(c.id,c.name)??c.name;
@@ -19,7 +20,7 @@ const reduceMotion=()=>window.matchMedia("(prefers-reduced-motion: reduce)").mat
 function goMenu(){ $("menu-start")?.scrollIntoView({block:"start",behavior:reduceMotion()?"instant":"smooth"}); }
 function selectUniverse(id){if(network&&id!=="all")window.veneziaMetric?.(currentStore?.id,"section",id);clearTimeout(searchTimer);selected=id;activeCategory="all";nav();render();if(network)goMenu();}
 function searchTokens(value){return norm(value).trim().split(/[^\p{L}\p{N}]+/u).filter(Boolean);}
-function matches(item,category,section,tokens){const hay=norm([item.name,item.description,titleFor(item),descriptionFor(item),category.name,categoryFor(category),section.name,sectionFor(section)].join(" "));return tokens.every(t=>hay.includes(t));}
+function matches(item,category,section,tokens){const hay=norm([item.name,item.description,titleFor(item),descriptionFor(item),fieldFor(item,"composition").value,fieldFor(item,"contains").value,category.name,categoryFor(category),section.name,sectionFor(section)].join(" "));return tokens.every(t=>hay.includes(t));}
 function validate(d){
  if(d.currency!=="MAD"||!Array.isArray(d.sections)||!Array.isArray(d.categories))throw Error("Format catalogue invalide");
  const ids=new Set(),sections=new Set(d.sections.map(s=>s.id));
@@ -57,7 +58,7 @@ function product(i){
   img.addEventListener("error",()=>{media.remove();card.classList.add("no-photo")},{once:true});
  }else card.classList.add("no-photo");
  const body=el("span","content"),line=el("span","product-title-line"),title=el("span","product-name",titleFor(i)),price=el("span","price",fmt.format(i.price)+" DH");
- title.dir="auto";if(i18n?.lang!=="fr"&&!productTranslations[i.id]?.[i18n?.lang]?.name)title.lang="fr";line.append(title,price);const badge=badgeFor(i);if(badge)body.append(badge);body.append(line,el("span","product-open",tr("menu.detail","Voir la fiche")));button.append(body);card.append(button);return card;
+ title.dir="auto";title.lang=fieldFor(i,"name").lang;line.append(title,price);const badge=badgeFor(i);if(badge)body.append(badge);body.append(line,el("span","product-open",tr("menu.detail","Voir la fiche")));button.append(body);card.append(button);return card;
 }
 function render(){
  const tokens=searchTokens($("search").value);let count=0;const frag=document.createDocumentFragment();
@@ -124,10 +125,48 @@ function feature(store,index){
  for(const p of picks){const card=el("button","feature-card");card.type="button";const img=el("img");img.src=p.image;img.alt="";img.loading="lazy";img.decoding="async";img.addEventListener("error",()=>{img.remove();card.classList.add("no-photo")},{once:true});const info=el("span","feature-info"),badge=badgeFor(p);if(badge)info.append(badge);info.append(el("span","",titleFor(p)),el("strong","",fmt.format(p.price)+" DH"));card.append(img,info);card.addEventListener("click",()=>showProduct(p,"suggestion"));area.append(card)}
  $("feature-section").hidden=!area.children.length;$("discover").hidden=!area.children.length;
 }
-function showProduct(i,source="product"){if(network){window.veneziaMetric?.(currentStore?.id,"product",i.id);if(source==="suggestion")window.veneziaMetric?.(currentStore?.id,"suggestion",i.id);}const d=$("product-dialog"),content=$("detail-content");if(!d||!content)return;content.replaceChildren();if(/^\/Menu-Maarif\/Images\/[a-zA-Z0-9_-]+\/[a-zA-Z0-9_-]+\.webp$/.test(i.image)){const img=el("img","detail-photo");img.src=i.image;img.alt=titleFor(i);img.addEventListener("error",()=>img.remove(),{once:true});content.append(img)}const body=el("div","detail-body"),title=el("h2","",titleFor(i));title.id="detail-title";const badge=badgeFor(i);if(badge)body.append(badge);body.append(title,el("strong","detail-price",fmt.format(i.price)+" DH"));const translated=productTranslations[i.id]?.[i18n?.lang];
-if(descriptionFor(i))body.append(el("p","detail-description",descriptionFor(i)));
-if(i.tech?.composition&&i.tech.composition!==i.description)body.append(el("h3","",tr("menu.composition","Composition")),el("p","",translated?.composition||i.tech.composition));
-if(i.tech?.contains)body.append(el("p","",tr("menu.ingredients","Ingrédients mentionnés :")+" "+(translated?.contains||i.tech.contains)));body.append(el("p","allergen-note",i.tech?.allergens?tr("menu.allergens","Allergènes renseignés :")+" "+i.tech.allergens:tr("menu.allergensUnknown","Allergènes non renseignés — demandez confirmation à notre équipe.")));if(i.tech?.source?.includes("recette non détaillée"))body.append(el("p","allergen-note",tr("menu.recipeUnknown","Recette détaillée non disponible.")));content.append(body);d.showModal();}
+function showProduct(item,source="product"){
+ if(network){
+  window.veneziaMetric?.(currentStore?.id,"product",item.id);
+  if(source==="suggestion")window.veneziaMetric?.(currentStore?.id,"suggestion",item.id);
+ }
+ const dialog=$("product-dialog"),content=$("detail-content");
+ if(!dialog||!content)return;
+ content.replaceChildren();
+ if(/^\/Menu-Maarif\/Images\/[a-zA-Z0-9_-]+\/[a-zA-Z0-9_-]+\.webp$/.test(item.image)){
+  const image=el("img","detail-photo");image.src=item.image;image.alt=titleFor(item);
+  image.addEventListener("error",()=>image.remove(),{once:true});content.append(image);
+ }
+ const body=el("div","detail-body");
+ const fieldNode=(tag,field,cls="")=>{
+  const {value,lang}=fieldFor(item,field);if(!value)return null;
+  const node=el(tag,cls,value);node.lang=lang;node.dir="auto";return node;
+ };
+ const title=fieldNode("h2","name");title.id="detail-title";
+ const badge=badgeFor(item);if(badge)body.append(badge);
+ body.append(title,el("strong","detail-price",fmt.format(item.price)+" DH"));
+ const description=fieldNode("p","description","detail-description");
+ if(description)body.append(description);
+ const composition=fieldNode("p","composition");
+ const ingredients=fieldNode("p","contains");
+ const allergens=fieldNode("p","allergens");
+ const cardGroup=(label,copy,kind="")=>{
+  const section=el("section","recipe-block "+kind);
+  section.append(el("h3","",label),copy);
+  body.append(section);
+ };
+ if(composition&&composition.textContent!==description?.textContent){
+  cardGroup(tr("menu.composition","Composition"),composition);
+ }
+ if(ingredients){
+  cardGroup(tr("menu.ingredients","Ingrédients mentionnés :"),ingredients);
+ }
+ if((!description&&!composition&&!ingredients)||item.tech?.source?.includes("recette non détaillée")){
+  body.append(el("p","recipe-empty",tr("menu.recipeUnknown","Recette détaillée non disponible.")));
+ }
+ cardGroup(tr("menu.allergenHeading","Allergènes"),allergens||el("p","",tr("menu.allergensUnknown","Allergènes non renseignés — demandez confirmation à notre équipe.")),"recipe-allergens");
+ content.append(body);dialog.scrollTop=0;dialog.showModal();
+}
 function syncSearch(){if(!network)return;const searching=searchTokens($("search").value).length>0;$("clear-search").hidden=!$("search").value;document.body.classList.toggle("is-searching",searching);$("feature-section").hidden=searching||!$("featured").children.length;const gallery=$("universe-gallery");if(gallery)gallery.hidden=searching||!$("gallery-items").children.length;}
 function bindNetwork(){
  addMenuControls();
@@ -149,11 +188,11 @@ function bindNetwork(){
 async function init(){try{
  const production=["venezia-ice.ma","www.venezia-ice.ma","venezia-ice.netlify.app"].includes(location.hostname);
  const catalogUrl=network&&production?"/.netlify/functions/catalog-public":document.body.dataset.catalog;
+ const localized=network&&["en","es","ar"].includes(i18n?.lang);
+ const localeRequest=localized?fetch("/data/previews/menu-products-"+i18n.lang+".json",{signal:AbortSignal.timeout?AbortSignal.timeout(3500):undefined}).then(r=>r.ok?r.json():null).catch(()=>null):Promise.resolve(null);
  const response=await fetch(catalogUrl,{cache:"no-cache",signal:AbortSignal.timeout?AbortSignal.timeout(15000):undefined});if(!response.ok)throw Error("HTTP "+response.status);
  const source=await response.json();
- if(network&&i18n?.lang&&i18n.lang!=="fr"){
-  try{const translations=await fetch("/data/previews/menu-top-translations.json",{signal:AbortSignal.timeout?AbortSignal.timeout(2500):undefined});if(translations.ok)productTranslations=await translations.json()}catch{}
- }
+ productTranslations=(await localeRequest)??{};
  if(network){if(!initNetwork(source))return;bindNetwork();if(location.hash==="#menu-start")requestAnimationFrame(()=>$("menu-start")?.scrollIntoView({block:"start",behavior:"instant"}));}else{data=source;validate(data);nav();render();}
  $("search").addEventListener("input",()=>{clearTimeout(searchTimer);if(network){selected="all";activeCategory="all";syncSearch();nav();searchTimer=setTimeout(render,100)}else render()});
  if(network)$("search").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();clearTimeout(searchTimer);render();$("search").blur();goMenu()}});
