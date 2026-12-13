@@ -25,6 +25,31 @@ export function easelPage(front,back){
  <header class="info"><h1>Chevalet Maârif</h1><p>100 × 200 mm par face. Imprimez à 100 % (taille réelle), sans ajustement. Pour une seule face, sélectionnez la page 1.</p><button class="button" type="button" onclick="window.print()">Imprimer / enregistrer en PDF</button></header>
  <section class="pages" aria-label="Aperçu des deux faces">
  <figure id="recto"><figcaption>Recto · La carte Maârif</figcaption><img class="face" src="${front}" alt="Nouveau chevalet Maârif : pause pistache, nouveaux parfums Cornes de gazelle et Amlou, QR de la carte" width="420" height="840"></figure>
- <figure id="verso"><figcaption>Verso · Votre avis</figcaption><img class="face" src="${back}" alt="Verso du chevalet : pause pistache et QR pour laisser un avis" width="420" height="840"></figure>
+ <figure id="verso"><figcaption>Verso · Votre avis</figcaption><img class="face" src="${back}" alt="On vous écoute : QR pour donner un avis sur Venezia Ice Maârif" width="420" height="840"></figure>
  </section></main></body></html>`;
+}
+
+export const maarifFeedbackPath="/avis/?store=maarif";
+export function makeMaarifFeedbackFace(logo,qr){
+ const inset=(asset,x,y,width,height)=>asset.trim().replace(/^<svg\s[^>]*>/,opening=>{
+  const viewBox=opening.match(/viewBox="[^"]+"/)?.[0];
+  if(!viewBox)throw Error("Illustration vectorielle sans viewBox");
+  return `<svg x="${x}" y="${y}" width="${width}" height="${height}" ${viewBox}>`;
+ });
+ return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100mm" height="200mm" viewBox="0 0 420 840" role="img" aria-labelledby="verso-title">
+ <title id="verso-title">Venezia Ice Maârif : On vous écoute</title>
+ <rect width="420" height="840" fill="#f9eee4"/>
+ <path d="M0 0H420V24H0ZM0 816H420V840H0Z" fill="#682145"/>
+ <rect x="18" y="48" width="384" height="747" rx="193" fill="none" stroke="#682145" stroke-opacity=".26"/>
+ ${inset(logo,133,82,154,57.1)}
+ <text x="210" y="163" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="11" letter-spacing="3" fill="#682145">MAÂRIF · CASABLANCA</text>
+ <path d="M56 214a27 27 0 0 1 27-27h254a27 27 0 0 1 27 27v129a27 27 0 0 1-27 27H163l-41 28 8-28H83a27 27 0 0 1-27-27z" fill="#edd0dc"/>
+ <g text-anchor="middle" fill="#43132e" font-family="Georgia,serif"><text x="210" y="260" font-size="49" letter-spacing="-2">On vous</text><text x="210" y="314" font-size="53" font-style="italic" letter-spacing="-2">écoute.</text></g>
+ <text x="210" y="349" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#682145">Ce que vous avez aimé, ce qu’on peut améliorer.</text>
+ <text x="210" y="439" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="2.3" fill="#682145">SCANNEZ POUR DONNER VOTRE AVIS</text>
+ <rect x="92" y="461" width="236" height="236" rx="20" fill="#f4e5d6" stroke="#682145" stroke-width="1.3"/>
+ ${inset(qr,105,474,210,210)}
+ <text x="210" y="727" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#682145">Votre avis peut rester anonyme.</text>
+ <text x="210" y="761" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#43132e">Merci de votre visite.</text>
+ </svg>`;
 }

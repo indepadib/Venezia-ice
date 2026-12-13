@@ -2,7 +2,7 @@ import QRCode from "qrcode";
 import {mkdirSync,writeFileSync,statSync,readFileSync} from "node:fs";
 import {join} from "node:path";
 import {makeMenuRoutes,redirectRules,origin} from "./menu-routes.mjs";
-import {makeEasel,easelPage} from "./maarif-easel.mjs";
+import {makeEasel,easelPage,makeMaarifFeedbackFace,maarifFeedbackPath} from "./maarif-easel.mjs";
 import {makePoster,printPage} from "./poster-art.mjs";
 import books from "../data/catalogs/store-pricebooks.json" with {type:"json"};
 export async function buildQR(root="dist"){
@@ -31,7 +31,8 @@ export async function buildQR(root="dist"){
  maarif.poster="/menus/qr/maarif-affiche.svg";
  const verso="/menus/qr/maarif-affiche-verso.svg";
  writeFileSync(join(root,maarif.poster.slice(1)),makeEasel(maarifPoster,snackPhotos));
- writeFileSync(join(root,verso.slice(1)),makeEasel(feedbackPoster,snackPhotos));
+ const maarifFeedbackQr=await QRCode.toString(origin+maarifFeedbackPath,{...options,type:"svg"});
+ writeFileSync(join(root,verso.slice(1)),makeMaarifFeedbackFace(logo,maarifFeedbackQr));
  writeFileSync(join(root,maarif.print.slice(1)),easelPage(maarif.poster,verso));
  statSync(join(root,"avis/index.html"));
  writeFileSync(join(dir,"index.json"),JSON.stringify({schemaVersion:1,stores:entries,feedback})+"\n");
