@@ -2,7 +2,7 @@ import QRCode from "qrcode";
 import {mkdirSync,writeFileSync,statSync,readFileSync} from "node:fs";
 import {join} from "node:path";
 import {makeMenuRoutes,redirectRules,origin} from "./menu-routes.mjs";
-import {makeEasel,easelPage,makeMaarifFeedbackFace,maarifFeedbackPath} from "./maarif-easel.mjs";
+import {makeEasel,easelPage,makeMaarifFeedbackFace,maarifFeedbackPath,maarifA4} from "./maarif-easel.mjs";
 import {makePoster,printPage} from "./poster-art.mjs";
 import books from "../data/catalogs/store-pricebooks.json" with {type:"json"};
 export async function buildQR(root="dist"){
@@ -28,6 +28,8 @@ export async function buildQR(root="dist"){
  if(!maarif||!maarifPoster)throw Error("Affiche originale Maârif absente");
  const snackPhotos=["crepe-pistachio-e634cd","milkshake-pistachio-888b40"].map(name=>
   "data:image/webp;base64,"+readFileSync(join(root,"Menu-Maarif","Images","visuels-20261201",name+".webp")).toString("base64"));
+ statSync(join(root,maarifA4.slice(1)));
+ maarif.pdfA4=maarifA4;
  maarif.poster="/menus/qr/maarif-affiche.svg";
  const verso="/menus/qr/maarif-affiche-verso.svg";
  writeFileSync(join(root,maarif.poster.slice(1)),makeEasel(maarifPoster,snackPhotos));

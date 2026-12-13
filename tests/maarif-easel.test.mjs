@@ -8,6 +8,7 @@ test("Maârif keeps the 100 × 200 mm format and QR art on the lower 75%",()=>{
  assert.match(s,/id="qr-pattern"/);
  for(const label of ["Crêpe Pistachio","Milkshake Pistache Milano","Cornes de gazelle","Amlou"])assert.ok(s.includes(label));
  const page=easelPage("/recto","/verso");
+ assert.match(page,/Télécharger le PDF A4 avec repères/);
  assert.match(page,/@page\{size:100mm 200mm;margin:0\}/);assert.match(page,/break-before:page/);
  assert.match(page,/src="\/recto"/);assert.match(page,/src="\/verso"/);
 });

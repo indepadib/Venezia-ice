@@ -15,14 +15,15 @@ export function makeEasel(poster,photos){
  </svg>`;
 }
 
+export const maarifA4="/assets/impression/venezia-maarif-a4-100x200.pdf";
 export function easelPage(front,back){
  return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Venezia · Chevalet Maârif recto-verso · 100 × 200 mm</title>
  <style>
- :root{font-family:system-ui,sans-serif;color:#43132e;background:#f4e5d6}body{margin:0}main{max-width:900px;margin:auto;padding:1rem}.info{margin:0 0 1.5rem}h1{margin:0 0 .5em}.button{border:0;border-radius:100px;background:#682145;color:white;padding:.75rem 1rem;font:inherit;cursor:pointer}.pages{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center}figure{margin:0;flex:0 1 350px}figcaption{margin:0 0 .4rem;font-weight:650}.face{display:block;width:100%;height:auto;border:1px solid #dfc5ca}
+ :root{font-family:system-ui,sans-serif;color:#43132e;background:#f4e5d6}body{margin:0}main{max-width:900px;margin:auto;padding:1rem}.info{margin:0 0 1.5rem}h1{margin:0 0 .5em}.button{display:inline-block;text-decoration:none;border:0;border-radius:100px;background:#682145;color:white;padding:.75rem 1rem;font:inherit;cursor:pointer}.controls{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem}.button.secondary{background:transparent;color:#682145;border:1px solid #682145}.pages{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center}figure{margin:0;flex:0 1 350px}figcaption{margin:0 0 .4rem;font-weight:650}.face{display:block;width:100%;height:auto;border:1px solid #dfc5ca}
  @page{size:100mm 200mm;margin:0}
  @media print{:root,body,main,.pages{margin:0;padding:0;display:block;width:100mm;height:auto;max-width:none;background:white}.info,figcaption{display:none}.pages figure{margin:0;width:100mm;height:200mm;break-inside:avoid}.pages figure+figure{break-before:page}.face{width:100mm;height:200mm;border:0;margin:0;print-color-adjust:exact}}
  </style></head><body><main>
- <header class="info"><h1>Chevalet Maârif</h1><p>100 × 200 mm par face. Imprimez à 100 % (taille réelle), sans ajustement. Pour une seule face, sélectionnez la page 1.</p><button class="button" type="button" onclick="window.print()">Imprimer / enregistrer en PDF</button></header>
+ <header class="info"><h1>Chevalet Maârif</h1><p>100 × 200 mm par face. Imprimez à 100 % (taille réelle), sans ajustement. Pour une seule face, sélectionnez la page 1.</p><div class="controls"><a class="button" href="${maarifA4}" download>Télécharger le PDF A4 avec repères</a><button class="button secondary" type="button" onclick="window.print()">Imprimer au format 10 × 20 cm</button></div></header>
  <section class="pages" aria-label="Aperçu des deux faces">
  <figure id="recto"><figcaption>Recto · La carte Maârif</figcaption><img class="face" src="${front}" alt="Nouveau chevalet Maârif : pause pistache, nouveaux parfums Cornes de gazelle et Amlou, QR de la carte" width="420" height="840"></figure>
  <figure id="verso"><figcaption>Verso · Votre avis</figcaption><img class="face" src="${back}" alt="On vous écoute : QR pour donner un avis sur Venezia Ice Maârif" width="420" height="840"></figure>
