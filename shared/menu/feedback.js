@@ -10,11 +10,36 @@ for(const form of document.querySelectorAll(".venezia-feedback-form")){
  const rating=form.querySelector(".vf-rating");const status=form.querySelector(".vf-status"),submit=form.querySelector(".vf-send");
  function paint(){const n=Number(form.elements.note.value||0);rating.querySelectorAll("label").forEach((l,i)=>l.classList.toggle("vf-chosen",i<n))}
  rating.addEventListener("change",paint);
- if(!dialog)prefill(form,new URLSearchParams(location.search).get("store"));
+ const paramsAtOpen=new URLSearchParams(location.search);
+ const salon=form.querySelector("[data-selected-salon]"),salonField=form.querySelector("[data-salon-field]");
+ const place=form.elements.point_de_vente;
+ if(!dialog){
+  prefill(form,paramsAtOpen.get("store"));
+  if(salon&&salonField&&place.value){
+   const selectedName=place.selectedOptions[0].textContent.trim().replace(/^.*? - /,"");
+   salon.querySelector("[data-salon-name]").textContent=window.VeneziaI18n?.t("store."+paramsAtOpen.get("store"),selectedName)??selectedName;
+   salonField.hidden=true;salon.hidden=false;
+   salon.querySelector("[data-edit-salon]").addEventListener("click",()=>{salon.hidden=true;salonField.hidden=false;place.focus()});
+  }
+ }
+ const topics=form.querySelector("[data-review-topics]");
+ if(topics){
+  topics.hidden=false;
+  topics.querySelectorAll("[data-topic]").forEach(btn=>btn.addEventListener("click",()=>btn.setAttribute("aria-pressed",btn.getAttribute("aria-pressed")==="true"?"false":"true")));
+ }
  form.addEventListener("submit",async e=>{
   e.preventDefault();if(submit.disabled)return;submit.disabled=true;submit.textContent=t("feedback.sending","Envoi…");status.textContent="";
-  try{const params=new URLSearchParams(new FormData(form));const res=await fetch("/",{method:"POST",signal:AbortSignal.timeout?AbortSignal.timeout(15000):undefined,headers:{"Content-Type":"application/x-www-form-urlencoded"},body:params.toString()});if(!res.ok)throw Error("Envoi indisponible");
-   completed=true;mark();form.replaceChildren();const thanks=document.createElement("div");thanks.className="vf-thanks";const title=document.createElement("h3");title.textContent=t("feedback.thanks","Merci pour votre avis !");const p=document.createElement("p");p.textContent=t("feedback.received","Votre retour a été transmis. À très bientôt chez Venezia.");thanks.append(title,p);if(dialog){const b=document.createElement("button");b.type="button";b.className="vf-send";b.textContent=t("feedback.backToMenu","Revenir à la carte");b.addEventListener("click",()=>dialog.close());thanks.append(b)}else{const a=document.createElement("a");a.href=window.VeneziaI18n?.url("/")??"/";a.textContent=t("feedback.backHome","Retour à Venezia");thanks.append(a)}form.append(thanks);
+  try{const params=new URLSearchParams(new FormData(form));
+   const selectedTopics=[...(topics?.querySelectorAll('[aria-pressed="true"]')??[])].map(el=>el.dataset.topic);
+   if(selectedTopics.length){
+    const body=(params.get("commentaire")??"").trim(),suffix="Thèmes : "+selectedTopics.join(" · ");
+    params.set("commentaire",body?body+"\n\n"+suffix:suffix);
+   }
+   const res=await fetch("/",{method:"POST",signal:AbortSignal.timeout?AbortSignal.timeout(15000):undefined,headers:{"Content-Type":"application/x-www-form-urlencoded"},body:params.toString()});if(!res.ok)throw Error("Envoi indisponible");
+   const chosenStore=Object.entries(mapping).find(([,value])=>value===place.value)?.[0] ?? (place.value.startsWith("Casablanca - Morocco Mall")?"morocco-mall":null);
+   completed=true;mark();form.replaceChildren();const thanks=document.createElement("div");thanks.className="vf-thanks";thanks.tabIndex=-1;const title=document.createElement("h3");title.textContent=t("feedback.thanks","Merci pour votre avis !");const p=document.createElement("p");p.textContent=t("feedback.received","Votre retour a été transmis. À très bientôt chez Venezia.");thanks.append(title,p);if(dialog){const b=document.createElement("button");b.type="button";b.className="vf-send";b.textContent=t("feedback.backToMenu","Revenir à la carte");b.addEventListener("click",()=>dialog.close());thanks.append(b)}else{const a=document.createElement("a");const destination=chosenStore?"/menus/?store="+chosenStore:"/";
+    a.href=window.VeneziaI18n?.url(destination)??destination;
+    a.textContent=chosenStore?t("feedback.backToMenu","Revenir à la carte"):t("feedback.backHome","Retour à Venezia");thanks.append(a)}form.append(thanks);thanks.focus();
   }catch{status.textContent=t("feedback.failed","Votre avis n'a pas pu être envoyé. Réessayez dans un instant.");submit.disabled=false;submit.textContent=t("feedback.send","Envoyer mon avis")}
  });
 }
