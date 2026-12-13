@@ -1,0 +1,934 @@
+{
+  "snacking-crepe-salee-crepe-salee-parisienne": {
+    "en": {
+      "name": "Parisian savoury crêpe",
+      "description": "Crêpe with béchamel, turkey ham and cheese.",
+      "composition": "Crêpe with béchamel, turkey ham and cheese.",
+      "contains": "Béchamel · Cheese · Turkey"
+    },
+    "es": {
+      "name": "Crepe salado parisino",
+      "description": "Crepe con bechamel, jamón de pavo y queso.",
+      "composition": "Crepe con bechamel, jamón de pavo y queso.",
+      "contains": "Bechamel · Queso · Pavo"
+    },
+    "ar": {
+      "name": "كريب باريسي مالح",
+      "description": "كريب بصلصة البشاميل وجامبون الديك الرومي والجبن.",
+      "composition": "كريب بصلصة البشاميل وجامبون الديك الرومي والجبن.",
+      "contains": "بشاميل · جبن · ديك رومي"
+    }
+  },
+  "snacking-crepe-salee-crepe-salee-forestiere": {
+    "en": {
+      "name": "Forestière savoury crêpe",
+      "description": "Crêpe with béchamel, chicken, mushrooms and cheese.",
+      "composition": "Crêpe with béchamel, chicken, mushrooms and cheese.",
+      "contains": "Béchamel · Cheese · Chicken · Mushrooms"
+    },
+    "es": {
+      "name": "Crepe salado Forestière",
+      "description": "Crepe con bechamel, pollo, champiñones y queso.",
+      "composition": "Crepe con bechamel, pollo, champiñones y queso.",
+      "contains": "Bechamel · Queso · Pollo · Champiñones"
+    },
+    "ar": {
+      "name": "كريب فورستيير مالح",
+      "description": "كريب بصلصة البشاميل والدجاج والفطر والجبن.",
+      "composition": "كريب بصلصة البشاميل والدجاج والفطر والجبن.",
+      "contains": "بشاميل · جبن · دجاج · فطر"
+    }
+  },
+  "snacking-crepe-salee-crepe-salee-scandinave": {
+    "en": {
+      "name": "Scandinavian savoury crêpe",
+      "description": "Crêpe with cream cheese, salmon, avocado and rocket.",
+      "composition": "Crêpe with cream cheese, salmon, avocado and rocket.",
+      "contains": "Rocket · Salmon · Avocado"
+    },
+    "es": {
+      "name": "Crepe salado escandinavo",
+      "description": "Crepe con queso crema, salmón, aguacate y rúcula.",
+      "composition": "Crepe con queso crema, salmón, aguacate y rúcula.",
+      "contains": "Rúcula · Salmón · Aguacate"
+    },
+    "ar": {
+      "name": "كريب إسكندنافي مالح",
+      "description": "كريب بجبن كريمي وسلمون وأفوكادو وجرجير.",
+      "composition": "كريب بجبن كريمي وسلمون وأفوكادو وجرجير.",
+      "contains": "جرجير · سلمون · أفوكادو"
+    }
+  },
+  "snacking-crepe-salee-crepe-3-fromages": {
+    "en": {
+      "name": "Three-cheese crêpe",
+      "description": "Crêpe with béchamel, Edam, mozzarella and cheddar.",
+      "composition": "Crêpe with béchamel, Edam, mozzarella and cheddar.",
+      "contains": "Béchamel · Mozzarella · Cheddar · Edam"
+    },
+    "es": {
+      "name": "Crepe de tres quesos",
+      "description": "Crepe con bechamel, edam, mozzarella y cheddar.",
+      "composition": "Crepe con bechamel, edam, mozzarella y cheddar.",
+      "contains": "Bechamel · Mozzarella · Cheddar · Edam"
+    },
+    "ar": {
+      "name": "كريب بثلاثة أجبان",
+      "description": "كريب بصلصة البشاميل وجبن إيدام وموزاريلا وشيدر.",
+      "composition": "كريب بصلصة البشاميل وجبن إيدام وموزاريلا وشيدر.",
+      "contains": "بشاميل · موزاريلا · شيدر · إيدام"
+    }
+  },
+  "snacking-crepes-sucre-crepe-sucre": {
+    "en": {
+      "name": "Sugar crêpe"
+    },
+    "es": {
+      "name": "Crepe con azúcar"
+    },
+    "ar": {
+      "name": "كريب بالسكر"
+    }
+  },
+  "snacking-crepes-sucre-crepe-confiture": {
+    "en": {
+      "name": "Jam crêpe",
+      "description": "Crêpe served with jam.",
+      "composition": "Crêpe served with jam.",
+      "contains": "Jam"
+    },
+    "es": {
+      "name": "Crepe con mermelada",
+      "description": "Crepe servido con mermelada.",
+      "composition": "Crepe servido con mermelada.",
+      "contains": "Mermelada"
+    },
+    "ar": {
+      "name": "كريب بالمربى",
+      "description": "كريب يُقدّم مع المربى.",
+      "composition": "كريب يُقدّم مع المربى.",
+      "contains": "مربى"
+    }
+  },
+  "snacking-crepes-sucre-crepe-nutella": {
+    "en": {
+      "name": "Nutella crêpe",
+      "description": "Crêpe with Nutella, banana, walnuts and flaked almonds.",
+      "composition": "Crêpe with Nutella, banana, walnuts and flaked almonds.",
+      "contains": "Almond · Walnuts · Banana · Nutella"
+    },
+    "es": {
+      "name": "Crepe de Nutella",
+      "description": "Crepe con Nutella, plátano, nueces y almendras laminadas.",
+      "composition": "Crepe con Nutella, plátano, nueces y almendras laminadas.",
+      "contains": "Almendra · Nueces · Plátano · Nutella"
+    },
+    "ar": {
+      "name": "كريب بالنوتيلا",
+      "description": "كريب بالنوتيلا والموز والجوز وشرائح اللوز.",
+      "composition": "كريب بالنوتيلا والموز والجوز وشرائح اللوز.",
+      "contains": "لوز · جوز · موز · نوتيلا"
+    }
+  },
+  "snacking-crepes-sucre-crepe-caramelo": {
+    "en": {
+      "name": "Caramelo crêpe",
+      "description": "Crêpe with caramel sauce, banana and nougat ice cream.",
+      "composition": "Crêpe with caramel sauce, banana and nougat ice cream.",
+      "contains": "Ice cream · Banana · Caramel"
+    },
+    "es": {
+      "name": "Crepe Caramelo",
+      "description": "Crepe con salsa de caramelo, plátano y helado de turrón.",
+      "composition": "Crepe con salsa de caramelo, plátano y helado de turrón.",
+      "contains": "Helado · Plátano · Caramelo"
+    },
+    "ar": {
+      "name": "كريب كاراميلو",
+      "description": "كريب بصلصة الكراميل والموز وآيس كريم النوجا.",
+      "composition": "كريب بصلصة الكراميل والموز وآيس كريم النوجا.",
+      "contains": "آيس كريم · موز · كراميل"
+    }
+  },
+  "snacking-crepes-sucre-crepe-citron": {
+    "en": {
+      "name": "Lemon crêpe",
+      "description": "Crêpe with lemon cream, lemon sorbet and biscuit crumble.",
+      "composition": "Crêpe with lemon cream, lemon sorbet and biscuit crumble.",
+      "contains": "Crumble · Biscuit · Lemon"
+    },
+    "es": {
+      "name": "Crepe de limón",
+      "description": "Crepe con crema de limón, sorbete de limón y galleta desmenuzada.",
+      "composition": "Crepe con crema de limón, sorbete de limón y galleta desmenuzada.",
+      "contains": "Crumble · Galleta · Limón"
+    },
+    "ar": {
+      "name": "كريب بالليمون",
+      "description": "كريب بكريمة الليمون وسوربيه الليمون وفتات البسكويت.",
+      "composition": "كريب بكريمة الليمون وسوربيه الليمون وفتات البسكويت.",
+      "contains": "فتات كرامبل · بسكويت · ليمون"
+    }
+  },
+  "snacking-crepes-sucre-crepe-ferrero": {
+    "en": {
+      "name": "Ferrero crêpe",
+      "description": "Crêpe with Nutella, Ferrero, chopped hazelnuts and vanilla ice cream.",
+      "composition": "Crêpe with Nutella, Ferrero, chopped hazelnuts and vanilla ice cream.",
+      "contains": "Hazelnut · Ice cream · Nutella · Ferrero · Vanilla"
+    },
+    "es": {
+      "name": "Crepe Ferrero",
+      "description": "Crepe con Nutella, Ferrero, avellanas troceadas y helado de vainilla.",
+      "composition": "Crepe con Nutella, Ferrero, avellanas troceadas y helado de vainilla.",
+      "contains": "Avellana · Helado · Nutella · Ferrero · Vainilla"
+    },
+    "ar": {
+      "name": "كريب فيريرو",
+      "description": "كريب بالنوتيلا وفيريرو والبندق المجروش وآيس كريم الفانيليا.",
+      "composition": "كريب بالنوتيلا وفيريرو والبندق المجروش وآيس كريم الفانيليا.",
+      "contains": "بندق · آيس كريم · نوتيلا · فيريرو · فانيليا"
+    }
+  },
+  "snacking-crepes-sucre-crepe-pistachio": {
+    "en": {
+      "name": "Pistachio crêpe",
+      "description": "Crêpe with pistachio cream, milk chocolate sauce and vanilla ice cream.",
+      "composition": "Crêpe with pistachio cream, milk chocolate sauce and vanilla ice cream.",
+      "contains": "Pistachio · Milk · Chocolate · Ice cream · Vanilla"
+    },
+    "es": {
+      "name": "Crepe de pistacho",
+      "description": "Crepe con crema de pistacho, salsa de chocolate con leche y helado de vainilla.",
+      "composition": "Crepe con crema de pistacho, salsa de chocolate con leche y helado de vainilla.",
+      "contains": "Pistacho · Leche · Chocolate · Helado · Vainilla"
+    },
+    "ar": {
+      "name": "كريب بالفستق",
+      "description": "كريب بكريمة الفستق وصلصة شوكولاتة الحليب وآيس كريم الفانيليا.",
+      "composition": "كريب بكريمة الفستق وصلصة شوكولاتة الحليب وآيس كريم الفانيليا.",
+      "contains": "فستق · حليب · شوكولاتة · آيس كريم · فانيليا"
+    }
+  },
+  "snacking-crepes-sucre-crepe-venezia": {
+    "en": {
+      "name": "Venezia crêpe",
+      "description": "Crêpe with red berry coulis, whipped cream and wild berry yoghurt ice cream.",
+      "composition": "Crêpe with red berry coulis, whipped cream and wild berry yoghurt ice cream.",
+      "contains": "Whipped cream · Yoghurt · Ice cream · Fruit"
+    },
+    "es": {
+      "name": "Crepe Venezia",
+      "description": "Crepe con salsa de frutos rojos, nata montada y helado de yogur con frutos del bosque.",
+      "composition": "Crepe con salsa de frutos rojos, nata montada y helado de yogur con frutos del bosque.",
+      "contains": "Nata montada · Yogur · Helado · Fruta"
+    },
+    "ar": {
+      "name": "كريب فينيزيا",
+      "description": "كريب بصلصة الفواكه الحمراء والكريمة المخفوقة وآيس كريم الزبادي بثمار الغابة.",
+      "composition": "كريب بصلصة الفواكه الحمراء والكريمة المخفوقة وآيس كريم الزبادي بثمار الغابة.",
+      "contains": "كريمة مخفوقة · زبادي · آيس كريم · فاكهة"
+    }
+  },
+  "snacking-crepes-sucre-crepe-supreme": {
+    "en": {
+      "name": "Supreme crêpe",
+      "description": "Crêpe with Nutella, banana, toasted almonds, seasonal fruit and a scoop of vanilla ice cream.",
+      "composition": "Crêpe with Nutella, banana, toasted almonds, seasonal fruit and a scoop of vanilla ice cream.",
+      "contains": "Almond · Ice cream · Fruit · Banana · Nutella · Vanilla"
+    },
+    "es": {
+      "name": "Crepe Supremo",
+      "description": "Crepe con Nutella, plátano, almendras tostadas, fruta de temporada y una bola de helado de vainilla.",
+      "composition": "Crepe con Nutella, plátano, almendras tostadas, fruta de temporada y una bola de helado de vainilla.",
+      "contains": "Almendra · Helado · Fruta · Plátano · Nutella · Vainilla"
+    },
+    "ar": {
+      "name": "كريب سوبريم",
+      "description": "كريب بالنوتيلا والموز واللوز المحمّص وفاكهة الموسم وكرة من آيس كريم الفانيليا.",
+      "composition": "كريب بالنوتيلا والموز واللوز المحمّص وفاكهة الموسم وكرة من آيس كريم الفانيليا.",
+      "contains": "لوز · آيس كريم · فاكهة · موز · نوتيلا · فانيليا"
+    }
+  },
+  "snacking-crepes-sucre-crepe-nature": {
+    "en": {
+      "name": "Plain crêpe",
+      "description": "Plain crêpe.",
+      "composition": "Plain crêpe.",
+      "contains": "Plain crêpe"
+    },
+    "es": {
+      "name": "Crepe natural",
+      "description": "Crepe natural.",
+      "composition": "Crepe natural.",
+      "contains": "Crepe natural"
+    },
+    "ar": {
+      "name": "كريب سادة",
+      "description": "كريب سادة.",
+      "composition": "كريب سادة.",
+      "contains": "كريب سادة"
+    }
+  },
+  "snacking-crepes-sucre-crepe-miel": {
+    "en": {
+      "name": "Honey crêpe",
+      "description": "Crêpe served with honey.",
+      "composition": "Crêpe served with honey.",
+      "contains": "Honey"
+    },
+    "es": {
+      "name": "Crepe con miel",
+      "description": "Crepe servido con miel.",
+      "composition": "Crepe servido con miel.",
+      "contains": "Miel"
+    },
+    "ar": {
+      "name": "كريب بالعسل",
+      "description": "كريب يُقدّم مع العسل.",
+      "composition": "كريب يُقدّم مع العسل.",
+      "contains": "عسل"
+    }
+  },
+  "glaces-coupes-signature-coupe-au-choix": {
+    "en": {
+      "name": "Ice cream cup of your choice"
+    },
+    "es": {
+      "name": "Copa de helado a elegir"
+    },
+    "ar": {
+      "name": "كأس آيس كريم من اختيارك"
+    }
+  },
+  "glaces-coupes-signature-coupe-bambino": {
+    "en": {
+      "name": "Bambino sundae",
+      "description": "Two scoops of ice cream: chocolate plus vanilla or strawberry, with raspberry coulis and whipped cream.",
+      "composition": "Two scoops of ice cream: chocolate plus vanilla or strawberry, with raspberry coulis and whipped cream.",
+      "contains": "Strawberry · Whipped cream · Chocolate · Ice cream · Raspberry · Vanilla"
+    },
+    "es": {
+      "name": "Copa Bambino",
+      "description": "Dos bolas de helado: chocolate y, a elegir, vainilla o fresa, con salsa de frambuesa y nata montada.",
+      "composition": "Dos bolas de helado: chocolate y, a elegir, vainilla o fresa, con salsa de frambuesa y nata montada.",
+      "contains": "Fresa · Nata montada · Chocolate · Helado · Frambuesa · Vainilla"
+    },
+    "ar": {
+      "name": "كأس بامبينو",
+      "description": "كرتان من الآيس كريم: شوكولاتة ومعها فانيليا أو فراولة، مع صلصة توت العليق وكريمة مخفوقة.",
+      "composition": "كرتان من الآيس كريم: شوكولاتة ومعها فانيليا أو فراولة، مع صلصة توت العليق وكريمة مخفوقة.",
+      "contains": "فراولة · كريمة مخفوقة · شوكولاتة · آيس كريم · توت العليق · فانيليا"
+    }
+  },
+  "glaces-coupes-signature-coupe-capri": {
+    "en": {
+      "name": "Capri sundae",
+      "description": "Three scoops of ice cream: vanilla, chocolate and strawberry, with a banana and whipped cream.",
+      "composition": "Three scoops of ice cream: vanilla, chocolate and strawberry, with a banana and whipped cream.",
+      "contains": "Strawberry · Whipped cream · Chocolate · Ice cream · Banana · Vanilla"
+    },
+    "es": {
+      "name": "Copa Capri",
+      "description": "Tres bolas de helado de vainilla, chocolate y fresa, con plátano y nata montada.",
+      "composition": "Tres bolas de helado de vainilla, chocolate y fresa, con plátano y nata montada.",
+      "contains": "Fresa · Nata montada · Chocolate · Helado · Plátano · Vainilla"
+    },
+    "ar": {
+      "name": "كأس كابري",
+      "description": "ثلاث كرات آيس كريم بالفانيليا والشوكولاتة والفراولة، مع موزة وكريمة مخفوقة.",
+      "composition": "ثلاث كرات آيس كريم بالفانيليا والشوكولاتة والفراولة، مع موزة وكريمة مخفوقة.",
+      "contains": "فراولة · كريمة مخفوقة · شوكولاتة · آيس كريم · موز · فانيليا"
+    }
+  },
+  "glaces-coupes-signature-coupe-florence": {
+    "en": {
+      "name": "Florence sundae",
+      "description": "Three scoops: wild berry yoghurt, vanilla and Cherry Mania, with raspberry coulis and whipped cream.",
+      "composition": "Three scoops: wild berry yoghurt, vanilla and Cherry Mania, with raspberry coulis and whipped cream.",
+      "contains": "Whipped cream · Yoghurt · Ice cream · Raspberry · Fruit · Vanilla"
+    },
+    "es": {
+      "name": "Copa Florence",
+      "description": "Tres bolas: yogur con frutos del bosque, vainilla y Cherry Mania, con salsa de frambuesa y nata montada.",
+      "composition": "Tres bolas: yogur con frutos del bosque, vainilla y Cherry Mania, con salsa de frambuesa y nata montada.",
+      "contains": "Nata montada · Yogur · Helado · Frambuesa · Fruta · Vainilla"
+    },
+    "ar": {
+      "name": "كأس فلورنس",
+      "description": "ثلاث كرات: زبادي بثمار الغابة وفانيليا وتشيري مانيا، مع صلصة توت العليق وكريمة مخفوقة.",
+      "composition": "ثلاث كرات: زبادي بثمار الغابة وفانيليا وتشيري مانيا، مع صلصة توت العليق وكريمة مخفوقة.",
+      "contains": "كريمة مخفوقة · زبادي · آيس كريم · توت العليق · فاكهة · فانيليا"
+    }
+  },
+  "glaces-coupes-signature-coupe-milano": {
+    "en": {
+      "name": "Milano sundae",
+      "description": "Three scoops of Dolce Latte, cookie and hazelnut ice cream, with chocolate sauce and whipped cream.",
+      "composition": "Three scoops of Dolce Latte, cookie and hazelnut ice cream, with chocolate sauce and whipped cream.",
+      "contains": "Hazelnut · Whipped cream · Chocolate · Ice cream"
+    },
+    "es": {
+      "name": "Copa Milano",
+      "description": "Tres bolas de helado Dolce Latte, galleta y avellana, con salsa de chocolate y nata montada.",
+      "composition": "Tres bolas de helado Dolce Latte, galleta y avellana, con salsa de chocolate y nata montada.",
+      "contains": "Avellana · Nata montada · Chocolate · Helado"
+    },
+    "ar": {
+      "name": "كأس ميلانو",
+      "description": "ثلاث كرات آيس كريم بنكهات دولتشي لاتيه والكوكيز والبندق، مع صلصة الشوكولاتة وكريمة مخفوقة.",
+      "composition": "ثلاث كرات آيس كريم بنكهات دولتشي لاتيه والكوكيز والبندق، مع صلصة الشوكولاتة وكريمة مخفوقة.",
+      "contains": "بندق · كريمة مخفوقة · شوكولاتة · آيس كريم"
+    }
+  },
+  "glaces-coupes-signature-coupe-portofino": {
+    "en": {
+      "name": "Portofino sundae",
+      "description": "Three scoops of strawberry, pineapple and mango sorbet, with sliced seasonal fruit, raspberry coulis and whipped cream.",
+      "composition": "Three scoops of strawberry, pineapple and mango sorbet, with sliced seasonal fruit, raspberry coulis and whipped cream.",
+      "contains": "Mango · Pineapple · Strawberry · Whipped cream · Raspberry · Fruit"
+    },
+    "es": {
+      "name": "Copa Portofino",
+      "description": "Tres bolas de sorbete de fresa, piña y mango, con fruta de temporada en rodajas, salsa de frambuesa y nata montada.",
+      "composition": "Tres bolas de sorbete de fresa, piña y mango, con fruta de temporada en rodajas, salsa de frambuesa y nata montada.",
+      "contains": "Mango · Piña · Fresa · Nata montada · Frambuesa · Fruta"
+    },
+    "ar": {
+      "name": "كأس بورتوفينو",
+      "description": "ثلاث كرات سوربيه بالفراولة والأناناس والمانجو، مع شرائح فاكهة الموسم وصلصة توت العليق وكريمة مخفوقة.",
+      "composition": "ثلاث كرات سوربيه بالفراولة والأناناس والمانجو، مع شرائح فاكهة الموسم وصلصة توت العليق وكريمة مخفوقة.",
+      "contains": "مانجو · أناناس · فراولة · كريمة مخفوقة · توت العليق · فاكهة"
+    }
+  },
+  "glaces-coupes-signature-coupe-roma": {
+    "en": {
+      "name": "Roma sundae",
+      "description": "Three scoops of vanilla, corne de gazelle and coffee ice cream, with caramel sauce and whipped cream.",
+      "composition": "Three scoops of vanilla, corne de gazelle and coffee ice cream, with caramel sauce and whipped cream.",
+      "contains": "Whipped cream · Coffee · Ice cream · Caramel · Vanilla"
+    },
+    "es": {
+      "name": "Copa Roma",
+      "description": "Tres bolas de helado de vainilla, cuerno de gacela y café, con salsa de caramelo y nata montada.",
+      "composition": "Tres bolas de helado de vainilla, cuerno de gacela y café, con salsa de caramelo y nata montada.",
+      "contains": "Nata montada · Café · Helado · Caramelo · Vainilla"
+    },
+    "ar": {
+      "name": "كأس روما",
+      "description": "ثلاث كرات آيس كريم بنكهات الفانيليا وكعب الغزال والقهوة، مع صلصة الكراميل وكريمة مخفوقة.",
+      "composition": "ثلاث كرات آيس كريم بنكهات الفانيليا وكعب الغزال والقهوة، مع صلصة الكراميل وكريمة مخفوقة.",
+      "contains": "كريمة مخفوقة · قهوة · آيس كريم · كراميل · فانيليا"
+    }
+  },
+  "glaces-coupes-signature-coupe-gran-venezia": {
+    "en": {
+      "name": "Gran Venezia sundae",
+      "description": "Six scoops of your choice, seasonal fruit and whipped cream, to share.",
+      "composition": "Six scoops of ice cream or sorbet of your choice, with seasonal fruit and whipped cream.",
+      "contains": "Whipped cream · Ice cream · Fruit"
+    },
+    "es": {
+      "name": "Copa Gran Venezia",
+      "description": "Seis bolas a elegir, fruta de temporada y nata montada, para compartir.",
+      "composition": "Seis bolas de helado o sorbete a elegir, con fruta de temporada y nata montada.",
+      "contains": "Nata montada · Helado · Fruta"
+    },
+    "ar": {
+      "name": "كأس غران فينيزيا",
+      "description": "ستّ كرات من اختيارك مع فاكهة الموسم وكريمة مخفوقة، للمشاركة.",
+      "composition": "ستّ كرات آيس كريم أو سوربيه من اختيارك، مع فاكهة الموسم وكريمة مخفوقة.",
+      "contains": "كريمة مخفوقة · آيس كريم · فاكهة"
+    }
+  },
+  "glaces-coupes-signature-3-boules-de-glace": {
+    "en": {
+      "name": "Three scoops of ice cream"
+    },
+    "es": {
+      "name": "Tres bolas de helado"
+    },
+    "ar": {
+      "name": "ثلاث كرات آيس كريم"
+    }
+  },
+  "glaces-cremes-glacees-boule-de-glace-pistache": {
+    "en": {
+      "name": "Pistachio ice cream scoop",
+      "description": "One scoop of pistachio ice cream.",
+      "composition": "One scoop of pistachio ice cream.",
+      "contains": "Pistachio · Ice cream"
+    },
+    "es": {
+      "name": "Bola de helado de pistacho",
+      "description": "Una bola de helado de pistacho.",
+      "composition": "Una bola de helado de pistacho.",
+      "contains": "Pistacho · Helado"
+    },
+    "ar": {
+      "name": "كرة آيس كريم بالفستق",
+      "description": "كرة واحدة من آيس كريم الفستق.",
+      "composition": "كرة واحدة من آيس كريم الفستق.",
+      "contains": "فستق · آيس كريم"
+    }
+  },
+  "gourmandise-tarte-tarte-framboise-pistache": {
+    "en": {
+      "name": "Raspberry and pistachio tart"
+    },
+    "es": {
+      "name": "Tarta de frambuesa y pistacho"
+    },
+    "ar": {
+      "name": "تارت بتوت العليق والفستق"
+    }
+  },
+  "gourmandise-tarte-tarte-kunafah": {
+    "en": {
+      "name": "Kunafa tart",
+      "description": "Pistachio kunafa tart.",
+      "composition": "Pistachio kunafa tart.",
+      "contains": "Pistachio"
+    },
+    "es": {
+      "name": "Tarta de kunafa",
+      "description": "Tarta de kunafa con pistacho.",
+      "composition": "Tarta de kunafa con pistacho.",
+      "contains": "Pistacho"
+    },
+    "ar": {
+      "name": "تارت كنافة",
+      "description": "تارت كنافة بالفستق.",
+      "composition": "تارت كنافة بالفستق.",
+      "contains": "فستق"
+    }
+  },
+  "boissons-chaudes-cafe-cafe-americain": {
+    "en": {
+      "name": "Americano",
+      "description": "Long coffee.",
+      "composition": "Long coffee.",
+      "contains": "Coffee"
+    },
+    "es": {
+      "name": "Café americano",
+      "description": "Café largo.",
+      "composition": "Café largo.",
+      "contains": "Café"
+    },
+    "ar": {
+      "name": "قهوة أمريكانو",
+      "description": "قهوة طويلة.",
+      "composition": "قهوة طويلة.",
+      "contains": "قهوة"
+    }
+  },
+  "boissons-chaudes-cafe-cafe-espresso": {
+    "en": {
+      "name": "Espresso",
+      "description": "Espresso.",
+      "composition": "Espresso.",
+      "contains": "Coffee"
+    },
+    "es": {
+      "name": "Espresso",
+      "description": "Espresso.",
+      "composition": "Espresso.",
+      "contains": "Café"
+    },
+    "ar": {
+      "name": "إسبريسو",
+      "description": "إسبريسو.",
+      "composition": "إسبريسو.",
+      "contains": "قهوة"
+    }
+  },
+  "boissons-chaudes-cafe-cafe-cortado": {
+    "en": {
+      "name": "Cortado",
+      "description": "Cortado.",
+      "composition": "Cortado.",
+      "contains": "Cortado"
+    },
+    "es": {
+      "name": "Cortado",
+      "description": "Cortado.",
+      "composition": "Cortado.",
+      "contains": "Cortado"
+    },
+    "ar": {
+      "name": "كورتادو",
+      "description": "كورتادو.",
+      "composition": "كورتادو.",
+      "contains": "كورتادو"
+    }
+  },
+  "boissons-chaudes-cafe-cafe-ness-ness": {
+    "en": {
+      "name": "Ness Ness coffee",
+      "description": "Ness Ness.",
+      "composition": "Ness Ness.",
+      "contains": "Ness Ness"
+    },
+    "es": {
+      "name": "Café Ness Ness",
+      "description": "Ness Ness.",
+      "composition": "Ness Ness.",
+      "contains": "Ness Ness"
+    },
+    "ar": {
+      "name": "قهوة نص نص",
+      "description": "نص نص.",
+      "composition": "نص نص.",
+      "contains": "نص نص"
+    }
+  },
+  "boissons-chaudes-cafe-cafe-cappuccino-italien": {
+    "en": {
+      "name": "Italian cappuccino",
+      "description": "Cappuccino.",
+      "composition": "Cappuccino.",
+      "contains": "Cappuccino"
+    },
+    "es": {
+      "name": "Capuchino italiano",
+      "description": "Capuchino.",
+      "composition": "Capuchino.",
+      "contains": "Capuchino"
+    },
+    "ar": {
+      "name": "كابتشينو إيطالي",
+      "description": "كابتشينو.",
+      "composition": "كابتشينو.",
+      "contains": "كابتشينو"
+    }
+  },
+  "boissons-chaudes-cafe-cafe-creme": {
+    "en": {
+      "name": "Café crème",
+      "description": "Café crème.",
+      "composition": "Café crème.",
+      "contains": "Coffee"
+    },
+    "es": {
+      "name": "Café crème",
+      "description": "Café crème.",
+      "composition": "Café crème.",
+      "contains": "Café"
+    },
+    "ar": {
+      "name": "كافيه كريم",
+      "description": "كافيه كريم.",
+      "composition": "كافيه كريم.",
+      "contains": "قهوة"
+    }
+  },
+  "boissons-chaudes-cafe-cafe-moka": {
+    "en": {
+      "name": "Mocha",
+      "description": "Mocha coffee.",
+      "composition": "Mocha coffee.",
+      "contains": "Coffee"
+    },
+    "es": {
+      "name": "Café moca",
+      "description": "Café moca.",
+      "composition": "Café moca.",
+      "contains": "Café"
+    },
+    "ar": {
+      "name": "قهوة موكا",
+      "description": "قهوة موكا.",
+      "composition": "قهوة موكا.",
+      "contains": "قهوة"
+    }
+  },
+  "boissons-chaudes-cafe-double-espresso": {
+    "en": {
+      "name": "Double espresso",
+      "description": "Double espresso.",
+      "composition": "Double espresso.",
+      "contains": "Coffee"
+    },
+    "es": {
+      "name": "Espresso doble",
+      "description": "Espresso doble.",
+      "composition": "Espresso doble.",
+      "contains": "Café"
+    },
+    "ar": {
+      "name": "إسبريسو مزدوج",
+      "description": "إسبريسو مزدوج.",
+      "composition": "إسبريسو مزدوج.",
+      "contains": "قهوة"
+    }
+  },
+  "boissons-chaudes-cafe-cafe-capsule": {
+    "en": {
+      "name": "Capsule coffee"
+    },
+    "es": {
+      "name": "Café de cápsula"
+    },
+    "ar": {
+      "name": "قهوة بالكبسولة"
+    }
+  },
+  "boissons-chaudes-lait-lait-chocolat-chaud": {
+    "en": {
+      "name": "Hot chocolate",
+      "description": "Classic hot chocolate.",
+      "composition": "Hot chocolate.",
+      "contains": "Chocolate"
+    },
+    "es": {
+      "name": "Chocolate caliente",
+      "description": "Chocolate caliente clásico.",
+      "composition": "Chocolate caliente.",
+      "contains": "Chocolate"
+    },
+    "ar": {
+      "name": "شوكولاتة ساخنة",
+      "description": "شوكولاتة ساخنة كلاسيكية.",
+      "composition": "شوكولاتة ساخنة.",
+      "contains": "شوكولاتة"
+    }
+  },
+  "boissons-chaudes-lait-lait-chaud-froid": {
+    "en": {
+      "name": "Hot or cold milk",
+      "description": "Milk served hot or cold, your choice.",
+      "composition": "Milk served hot or cold, your choice.",
+      "contains": "Milk"
+    },
+    "es": {
+      "name": "Leche caliente o fría",
+      "description": "Leche caliente o fría, a elegir.",
+      "composition": "Leche caliente o fría, a elegir.",
+      "contains": "Leche"
+    },
+    "ar": {
+      "name": "حليب ساخن أو بارد",
+      "description": "حليب يُقدّم ساخنًا أو باردًا حسب اختيارك.",
+      "composition": "حليب يُقدّم ساخنًا أو باردًا حسب اختيارك.",
+      "contains": "حليب"
+    }
+  },
+  "boissons-chaudes-specialites-cafe-aromatise": {
+    "en": {
+      "name": "Flavoured coffee",
+      "description": "Coffee with your choice of vanilla or caramel flavouring.",
+      "composition": "Coffee flavoured with a shot of vanilla or caramel.",
+      "contains": "Coffee · Caramel · Vanilla"
+    },
+    "es": {
+      "name": "Café aromatizado",
+      "description": "Café con aroma de vainilla o caramelo, a elegir.",
+      "composition": "Café aromatizado con un toque de vainilla o caramelo.",
+      "contains": "Café · Caramelo · Vainilla"
+    },
+    "ar": {
+      "name": "قهوة منكهة",
+      "description": "قهوة بنكهة الفانيليا أو الكراميل، حسب اختيارك.",
+      "composition": "قهوة منكهة بجرعة من الفانيليا أو الكراميل.",
+      "contains": "قهوة · كراميل · فانيليا"
+    }
+  },
+  "boissons-chaudes-specialites-caramel-macchiato": {
+    "en": {
+      "name": "Caramel macchiato",
+      "description": "Caramel macchiato.",
+      "composition": "Caramel macchiato."
+    },
+    "es": {
+      "name": "Macchiato de caramelo",
+      "description": "Macchiato de caramelo.",
+      "composition": "Macchiato de caramelo."
+    },
+    "ar": {
+      "name": "ماكياتو بالكراميل",
+      "description": "ماكياتو بالكراميل.",
+      "composition": "ماكياتو بالكراميل."
+    }
+  },
+  "boissons-chaudes-specialites-flat-white": {
+    "en": {
+      "name": "Flat white",
+      "description": "Flat white.",
+      "composition": "Flat white.",
+      "contains": "Flat white"
+    },
+    "es": {
+      "name": "Flat white",
+      "description": "Flat white.",
+      "composition": "Flat white.",
+      "contains": "Flat white"
+    },
+    "ar": {
+      "name": "فلات وايت",
+      "description": "فلات وايت.",
+      "composition": "فلات وايت.",
+      "contains": "فلات وايت"
+    }
+  },
+  "boissons-chaudes-specialites-spanish-latte": {
+    "en": {
+      "name": "Spanish latte",
+      "description": "Spanish latte.",
+      "composition": "Spanish latte.",
+      "contains": "Spanish latte"
+    },
+    "es": {
+      "name": "Latte español",
+      "description": "Latte español.",
+      "composition": "Latte español.",
+      "contains": "Latte español"
+    },
+    "ar": {
+      "name": "سبانش لاتيه",
+      "description": "سبانش لاتيه.",
+      "composition": "سبانش لاتيه.",
+      "contains": "سبانش لاتيه"
+    }
+  },
+  "boissons-chaudes-specialites-affogato": {
+    "en": {
+      "name": "Affogato",
+      "description": "An espresso with a scoop of ice cream of your choice.",
+      "composition": "Espresso coffee served with a scoop of ice cream of your choice.",
+      "contains": "Coffee · Ice cream"
+    },
+    "es": {
+      "name": "Affogato",
+      "description": "Un espresso con una bola de helado a elegir.",
+      "composition": "Café espresso servido con una bola de helado a elegir.",
+      "contains": "Café · Helado"
+    },
+    "ar": {
+      "name": "أفوغاتو",
+      "description": "إسبريسو مع كرة آيس كريم من اختيارك.",
+      "composition": "قهوة إسبريسو تُقدّم مع كرة آيس كريم من اختيارك.",
+      "contains": "قهوة · آيس كريم"
+    }
+  },
+  "boissons-chaudes-specialites-chocolat-chaud-venezia": {
+    "en": {
+      "name": "Venezia hot chocolate",
+      "description": "Hot chocolate served with a scoop of ice cream and whipped cream.",
+      "composition": "Hot chocolate served with a scoop of ice cream and whipped cream.",
+      "contains": "Whipped cream · Chocolate · Ice cream"
+    },
+    "es": {
+      "name": "Chocolate caliente Venezia",
+      "description": "Chocolate caliente servido con una bola de helado y nata montada.",
+      "composition": "Chocolate caliente servido con una bola de helado y nata montada.",
+      "contains": "Nata montada · Chocolate · Helado"
+    },
+    "ar": {
+      "name": "شوكولاتة ساخنة فينيزيا",
+      "description": "شوكولاتة ساخنة تُقدّم مع كرة آيس كريم وكريمة مخفوقة.",
+      "composition": "شوكولاتة ساخنة تُقدّم مع كرة آيس كريم وكريمة مخفوقة.",
+      "contains": "كريمة مخفوقة · شوكولاتة · آيس كريم"
+    }
+  },
+  "boissons-chaudes-the-the-a-la-menthe": {
+    "en": {
+      "name": "Mint tea",
+      "description": "Mint tea.",
+      "composition": "Mint tea.",
+      "contains": "Mint"
+    },
+    "es": {
+      "name": "Té con menta",
+      "description": "Té con menta.",
+      "composition": "Té con menta.",
+      "contains": "Menta"
+    },
+    "ar": {
+      "name": "شاي بالنعناع",
+      "description": "شاي بالنعناع.",
+      "composition": "شاي بالنعناع.",
+      "contains": "نعناع"
+    }
+  },
+  "boissons-chaudes-the-the-infusion": {
+    "en": {
+      "name": "Herbal infusion",
+      "description": "Herbal infusion of your choice.",
+      "composition": "Herbal infusion of your choice.",
+      "contains": "Infusion of your choice"
+    },
+    "es": {
+      "name": "Infusión",
+      "description": "Infusión a elegir.",
+      "composition": "Infusión a elegir.",
+      "contains": "Infusión a elegir"
+    },
+    "ar": {
+      "name": "منقوع أعشاب",
+      "description": "منقوع أعشاب من اختيارك.",
+      "composition": "منقوع أعشاب من اختيارك.",
+      "contains": "منقوع أعشاب من اختيارك"
+    }
+  },
+  "boissons-chaudes-the-verveine": {
+    "en": {
+      "name": "Verbena infusion",
+      "description": "Verbena infusion.",
+      "composition": "Verbena infusion.",
+      "contains": "Verbena infusion"
+    },
+    "es": {
+      "name": "Infusión de verbena",
+      "description": "Infusión de verbena.",
+      "composition": "Infusión de verbena.",
+      "contains": "Infusión de verbena"
+    },
+    "ar": {
+      "name": "منقوع اللويزة",
+      "description": "منقوع اللويزة.",
+      "composition": "منقوع اللويزة.",
+      "contains": "منقوع اللويزة"
+    }
+  },
+  "boissons-fraiches-cafe-glace-iced-pistachio-latte": {
+    "en": {
+      "name": "Iced pistachio latte",
+      "description": "Iced pistachio latte.",
+      "composition": "Iced pistachio latte.",
+      "contains": "Iced pistachio latte"
+    },
+    "es": {
+      "name": "Latte frío de pistacho",
+      "description": "Latte frío de pistacho.",
+      "composition": "Latte frío de pistacho.",
+      "contains": "Latte frío de pistacho"
+    },
+    "ar": {
+      "name": "لاتيه مثلّج بالفستق",
+      "description": "لاتيه مثلّج بالفستق.",
+      "composition": "لاتيه مثلّج بالفستق.",
+      "contains": "لاتيه مثلّج بالفستق"
+    }
+  },
+  "boissons-fraiches-milkshake-milkshake-pistache-milano": {
+    "en": {
+      "name": "Milano pistachio milkshake",
+      "description": "Two scoops of pistachio ice cream and pistachio cream blended with milk, topped with whipped cream.",
+      "composition": "Two scoops of pistachio ice cream and pistachio cream blended with milk, topped with whipped cream.",
+      "contains": "Pistachio · Whipped cream · Milk · Ice cream"
+    },
+    "es": {
+      "name": "Batido Milano de pistacho",
+      "description": "Dos bolas de helado de pistacho y crema de pistacho batidas con leche, servidas con nata montada.",
+      "composition": "Dos bolas de helado de pistacho y crema de pistacho batidas con leche, servidas con nata montada.",
+      "contains": "Pistacho · Nata montada · Leche · Helado"
+    },
+    "ar": {
+      "name": "ميلك شيك ميلانو بالفستق",
+      "description": "كرتان من آيس كريم الفستق وكريمة الفستق مخفوقة مع الحليب، تُقدّم مع كريمة مخفوقة.",
+      "composition": "كرتان من آيس كريم الفستق وكريمة الفستق مخفوقة مع الحليب، تُقدّم مع كريمة مخفوقة.",
+      "contains": "فستق · كريمة مخفوقة · حليب · آيس كريم"
+    }
+  }
+}

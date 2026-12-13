@@ -1,5 +1,5 @@
 // Stable QR destinations; only exact menu entry points are redirected, never assets.
-export const origin="https://venezia-ice.netlify.app";
+export const origin="https://venezia-ice.ma";
 export function makeMenuRoutes(stores){
  if(!Array.isArray(stores)||!stores.length)throw Error("Liste des établissements vide");
  const ids=new Set(),paths=new Set(),entries=[];
@@ -13,5 +13,6 @@ export function makeMenuRoutes(stores){
  return entries;
 }
 export function redirectRules(entries){
- return entries.flatMap(e=>[e.shortPath,e.legacy,e.legacy+"index.html"].map(from=>from+" "+e.menuPath+" 302!")).join("\n")+"\n";
+ return [...entries.flatMap(e=>[...new Set([e.shortPath,e.legacy,e.legacy+"index.html",e.legacy.toLowerCase(),e.legacy.toLowerCase()+"index.html"])].map(from=>from+" "+e.menuPath+" 302!")),
+  "/points-de-vente.html /#salons 302!"].join("\n")+"\n";
 }

@@ -1,0 +1,23 @@
+.language-control{display:inline-flex;align-items:center;gap:.25rem;white-space:nowrap;flex:none}
+.language-control select{appearance:auto;min-height:42px;max-width:80px;padding:0 .45rem;border:1px solid #68214550;border-radius:30px;background:#f9eee4;color:#43132e;font:700 .78rem system-ui,sans-serif}
+.language-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.feedback-language{display:flex;justify-content:flex-end;margin-bottom:.7rem}
+[dir=rtl] body{font-family:"Noto Sans Arabic",Tahoma,Arial,system-ui,sans-serif}
+[dir=rtl] .hero h1,[dir=rtl] h2,[dir=rtl] h3{font-family:"Noto Naskh Arabic",Tahoma,Arial,sans-serif;letter-spacing:0;line-height:1.2}
+[dir=rtl] .kicker,[dir=rtl] .hero-kicker{letter-spacing:0}
+[dir=rtl] .hero-copy>p,[dir=rtl] .hero-copy{direction:rtl}
+[dir=rtl] .hero-visual figcaption{inset-inline-end:15px;right:auto}
+[dir=rtl] .search-field svg{right:12px;left:auto}
+[dir=rtl] .search-field input{padding-inline:38px 12px}
+[dir=rtl] .product-name,[dir=rtl] .description,[dir=rtl] .subtitle{text-align:start}
+.maison-v6 .head-actions .language-control select{min-width:54px;width:auto}
+@media(max-width:620px){.maison-v6 .head-actions .language-control{flex:none}.maison-v6 .head-actions .language-control select{min-width:46px;max-width:67px;width:auto;padding-inline:5px;font-size:.68rem}.maison-v6 .head-actions .store-control{min-width:0;flex:1}}
+.translation-note{margin:.5rem 0 0;color:#755260;font-size:.82rem}
+[dir=rtl] .brand img,[dir=rtl] .official-brand img{direction:ltr}
+@media(max-width:420px){
+ .mast .brand{width:88px}.mast nav{gap:6px}.mast .nav-menu{gap:5px;padding:7px 9px;font-size:.78rem}.mast .nav-menu svg{width:12px}
+ .mast .language-control select{max-width:64px;min-width:45px;padding-inline:4px}
+}
+[dir=rtl] .search-field svg{right:14px;left:auto}
+[dir=rtl] .search-field input{padding-inline-start:44px;padding-inline-end:39px}
+[dir=rtl] .price,[dir=rtl] .detail-price,[dir=rtl] .feature-info strong{direction:ltr;unicode-bidi:isolate}

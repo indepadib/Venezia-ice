@@ -10,27 +10,30 @@
 <link rel="stylesheet" href="/shared/menu/menu.css">
 <link rel="stylesheet" href="/shared/menu/experience.css?v=6.1">
 <link rel="stylesheet" href="/shared/menu/maison.css?v=7.8">
+<script src="/shared/venezia-i18n.js?v=1" defer></script>
 <script src="/shared/menu/metrics.js?v=8.0" defer></script>
-<script src="/shared/menu/menu.js?v=8.1.1" defer></script>
-<link rel="stylesheet" href="/shared/menu/feedback.css?v=7.7"><script src="/shared/menu/feedback.js?v=7.9" defer></script>
+<script src="/shared/menu/menu.js?v=8.3" defer></script>
+<link rel="stylesheet" href="/shared/menu/feedback.css?v=7.7"><script src="/shared/menu/feedback.js?v=8.0" defer></script>
+<link rel="stylesheet" href="/shared/languages.css?v=1">
+
 </head>
 <body class="experience editorial-v5 maison-v6" data-network="true" data-catalog="/data/previews/network-menu.json">
-<a class="skip-link" href="#menu-start">Aller à la carte</a>
+<a class="skip-link" href="#menu-start" data-i18n="menu.skip">Aller à la carte</a>
 <header class="masthead">
  <div class="head-inner">
-  <a class="official-brand" href="#top" aria-label="Venezia, accueil de la carte" id="brand-home"><img src="/Menu-Maarif/brand/venezia-logo.svg" alt="Venezia — Café Glacier Restaurant" width="890" height="330"></a>
-  <div class="search-field"><label class="sr" for="search">Rechercher dans la carte</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" autocomplete="off" enterkeyhint="search" placeholder="Une envie particulière ?"><button id="clear-search" type="button" aria-label="Effacer la recherche" hidden>×</button></div>
-  <div class="head-actions"><div class="store-control"><label for="store-picker">Votre Venezia</label><select id="store-picker" aria-label="Établissement"></select></div><button id="wifi-button" type="button" hidden aria-label="Wi-Fi">Wi-Fi</button><button id="discover" type="button" class="desktop-action">Découvrir</button><button id="reset" type="button" class="sr">Accueil</button></div>
+  <a class="official-brand" href="/" aria-label="Venezia, accueil du site" id="brand-home"><img src="/Menu-Maarif/brand/venezia-logo.svg" alt="Venezia — Café Glacier Restaurant" width="890" height="330"></a>
+  <div class="search-field"><label class="sr" for="search" data-i18n="menu.searchLabel">Rechercher dans la carte</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" autocomplete="off" enterkeyhint="search" placeholder="Une envie particulière ?" data-i18n-placeholder="menu.searchPlaceholder"><button id="clear-search" type="button" aria-label="Effacer la recherche" hidden data-i18n-label="menu.clear">×</button></div>
+  <div class="head-actions"><label class="language-control"><span class="language-label" data-i18n="language">Langue</span><select data-venezia-language data-i18n-label="language" aria-label="Langue"><option value="fr" lang="fr">FR</option><option value="en" lang="en">EN</option><option value="es" lang="es">ES</option><option value="ar" lang="ar">العربية</option></select></label><div class="store-control"><label for="store-picker" data-i18n="menu.store">Votre Venezia</label><select id="store-picker" aria-label="Établissement" data-i18n-label="menu.store"></select></div><button id="wifi-button" type="button" hidden aria-label="Wi-Fi">Wi-Fi</button><button id="discover" type="button" class="desktop-action" data-i18n="menu.discover">Découvrir</button><button id="reset" type="button" class="sr">Accueil</button></div>
  </div>
 </header>
 <main id="top">
  <section class="experience-hero" aria-labelledby="hero-heading">
   <div class="hero-copy">
-   <p class="hero-kicker">CAFÉ · GLACIER · RESTAURANT</p>
-   <span class="location" id="store-eyebrow">Maârif</span>
-   <h1 id="hero-heading">Bienvenue<br>chez <em>Venezia.</em></h1>
-   <p class="hero-intro">Installez-vous, prenez votre temps.<br>Le plaisir commence ici.</p>
-   <div class="hero-actions"><button class="solid" id="explore">Découvrir la carte <span aria-hidden="true">↓</span></button></div>
+   <p class="hero-kicker" data-i18n="home.kicker">CAFÉ · GLACIER · RESTAURANT</p>
+   <span class="location" id="store-eyebrow">Venezia Ice</span>
+   <h1 id="hero-heading"><span data-i18n="menu.welcome0">Bienvenue chez</span><br><em data-i18n="menu.welcome1">Venezia.</em></h1>
+   <p class="hero-intro" data-i18n="menu.welcomeIntro">Installez-vous, prenez votre temps. Le plaisir commence ici.</p>
+   <div class="hero-actions"><button class="solid" id="explore" data-i18n="menu.explore">Découvrir la carte <span aria-hidden="true">↓</span></button></div>
   </div>
   <div class="welcome-art" aria-hidden="true">
    <svg viewBox="0 0 460 360" xmlns="http://www.w3.org/2000/svg" fill="none">
@@ -46,30 +49,30 @@
      <path d="M43 118c0 16 10 26 26 26-16 0-26 10-26 26 0-16-10-26-26-26 16 0 26-10 26-26ZM417 72c0 13 8 21 21 21-13 0-21 8-21 21 0-13-8-21-21-21 13 0 21-8 21-21Z" fill="#e9bdcc" fill-opacity=".22"/>
     </g>
    </svg>
-   <span>Le goût des beaux moments</span>
+   <span data-i18n="menu.taste">Le goût des beaux moments</span>
   </div>
  </section>
  <section id="universe-gallery" class="universe-gallery" aria-labelledby="gallery-title" hidden>
-  <div class="section-head"><div><p class="section-kicker">SELON VOTRE ENVIE</p><h2 id="gallery-title">Explorez nos univers</h2></div><span class="gallery-hint">Faire défiler <span aria-hidden="true">→</span></span></div>
+  <div class="section-head"><div><p class="section-kicker" data-i18n="menu.byCraving">SELON VOTRE ENVIE</p><h2 id="gallery-title" data-i18n="menu.exploreCategories">Explorez nos univers</h2></div><span class="gallery-hint" data-i18n="menu.scroll">Faire défiler <span aria-hidden="true">→</span></span></div>
   <div id="gallery-items" class="gallery-items"></div>
  </section>
- <section id="feature-section" class="feature-section"><div class="section-head"><div><p class="section-kicker">SELON LE MOMENT</p><h2 >Une envie ?</h2></div><span class="feature-note">Suggestions du moment</span></div><div id="featured" class="feature-grid"></div></section>
+ <section id="feature-section" class="feature-section"><div class="section-head"><div><p class="section-kicker" data-i18n="menu.byMoment">SELON LE MOMENT</p><h2  data-i18n="menu.craving">Une envie ?</h2></div><span class="feature-note" data-i18n="menu.suggestions">Suggestions du moment</span></div><div id="featured" class="feature-grid"></div></section>
  <div id="menu-start" class="menu-start" tabindex="-1"></div>
- <div class="menu-heading"><div><p class="section-kicker">À TABLE</p><h2>La carte</h2></div><span>Prix en dirhams</span></div>
- <div class="tools"><nav id="univers" aria-label="Univers de la carte"></nav><div id="subcategories" class="subcategories" aria-label="Catégories" hidden></div></div>
- <div class="count-line"><p id="status" role="status" aria-live="polite">Chargement de la carte…</p><span id="store-label"></span></div><div id="menu"></div>
- <section class="vf-invite"><div><p class="vf-kicker">VOTRE EXPÉRIENCE</p><h2>Votre avis compte.</h2><p>Un instant pour nous aider à faire encore mieux.</p></div><a href="/avis/" data-feedback-open>Donner mon avis <span aria-hidden="true">↗</span></a></section>
- <button id="back-top" type="button" aria-label="Retour en haut" hidden>↑</button><noscript>JavaScript est nécessaire pour consulter la carte.</noscript>
+ <div class="menu-heading"><div><p class="section-kicker" data-i18n="home.atTable">À TABLE</p><h2 data-i18n="menu.title">La carte</h2></div><span data-i18n="menu.price">Prix en dirhams</span></div>
+ <div class="tools"><nav id="univers" aria-label="Univers de la carte" data-i18n-label="menu.categories"></nav><div id="subcategories" class="subcategories" aria-label="Catégories" hidden data-i18n-label="menu.categories"></div></div>
+ <p id="translation-note" data-i18n="menu.catalogNote" hidden class="translation-note"></p><div class="count-line"><p id="status" role="status" aria-live="polite" data-i18n="menu.loading">Chargement de la carte…</p><span id="store-label"></span></div><div id="menu"></div>
+ <section class="vf-invite"><div><p class="vf-kicker" data-i18n="feedback.kicker">VOTRE EXPÉRIENCE</p><h2><span data-i18n="feedback.heading0">Votre avis</span> <span data-i18n="feedback.heading1">compte.</span></h2><p data-i18n="feedback.lead">Un instant pour nous aider à faire encore mieux.</p></div><a href="/avis/" data-feedback-open data-i18n="home.giveFeedback">Donner mon avis <span aria-hidden="true">↗</span></a></section>
+ <button id="back-top" type="button" aria-label="Retour en haut" hidden data-i18n-label="menu.backTop">↑</button><noscript>JavaScript est nécessaire pour consulter la carte.</noscript>
 </main>
-<dialog id="product-dialog" aria-labelledby="detail-title"><button id="detail-close" type="button" aria-label="Fermer">×</button><div id="detail-content"></div></dialog>
-<dialog id="wifi" aria-labelledby="wifi-title"><button id="wifi-close" type="button" aria-label="Fermer">×</button><h2 id="wifi-title">Wi-Fi Maârif</h2><p>Scannez le QR code pour vous connecter.</p><img src="/Menu-Maarif/brand/wifi-qr.svg" alt="QR code Wi-Fi Maârif"></dialog>
-<dialog id="feedback-dialog" class="vf-dialog" aria-labelledby="feedback-title"><button class="vf-close" type="button" data-feedback-close aria-label="Fermer">×</button><div class="vf-content"><p class="vf-kicker">VOTRE EXPÉRIENCE VENEZIA</p><h2 id="feedback-title">Votre avis <em>compte.</em></h2><p class="vf-lead">Un petit moment pour nous aider à vous offrir de meilleurs moments.</p><form class="venezia-feedback-form" name="avis-venezia-menu-v2" method="POST" action="/">
+<dialog id="product-dialog" aria-labelledby="detail-title"><button id="detail-close" type="button" aria-label="Fermer" data-i18n-label="menu.close">×</button><div id="detail-content"></div></dialog>
+<dialog id="wifi" aria-labelledby="wifi-title"><button id="wifi-close" type="button" aria-label="Fermer">×</button><h2 id="wifi-title">Wi-Fi Maârif</h2><p data-i18n="menu.wifiHelp">Scannez le QR code pour vous connecter.</p><img src="/Menu-Maarif/brand/wifi-qr.svg" alt="QR code Wi-Fi Maârif"></dialog>
+<dialog id="feedback-dialog" class="vf-dialog" aria-labelledby="feedback-title"><button class="vf-close" type="button" data-feedback-close aria-label="Fermer">×</button><div class="vf-content"><p class="vf-kicker" data-i18n="feedback.kicker">VOTRE EXPÉRIENCE VENEZIA</p><h2 id="feedback-title"><span data-i18n="feedback.heading0">Votre avis</span> <em data-i18n="feedback.heading1">compte.</em></h2><p class="vf-lead" data-i18n="feedback.lead">Un petit moment pour nous aider à vous offrir de meilleurs moments.</p><form class="venezia-feedback-form" name="avis-venezia-menu-v2" method="POST" action="/">
 <input type="hidden" name="form-name" value="avis-venezia-menu-v2"><input type="hidden" name="source" value="menu"><p hidden><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-<label class="vf-field">Votre Venezia<select name="point_de_vente" required><option value="">Choisir un point de vente</option><option>Casablanca - Maarif</option><option>Casablanca - Tahiti</option><option>Casablanca - Morocco Mall RDC</option><option>Casablanca - Morocco Mall étage</option><option>Casablanca - Aéroport Mohammed V sous douane</option><option>Casablanca - Aéroport Mohammed V hors douane</option><option>Agadir - Agadir Bay</option><option>Agadir - Marina</option><option>Agadir - Taghazout</option><option>Marrakech - Menara Mall</option><option>Rabat - Aéroport Rabat-Salé</option><option>Tanger - Marina Tanger</option><option>Saïdia - Marina Saïdia</option></select></label>
-<fieldset class="vf-rating"><legend>Comment s'est passée votre visite ?</legend><div class="vf-stars"><label><input type="radio" name="note" value="1" required><span aria-hidden="true">★</span><span class="vf-sr">1 sur 5</span></label><label><input type="radio" name="note" value="2" ><span aria-hidden="true">★</span><span class="vf-sr">2 sur 5</span></label><label><input type="radio" name="note" value="3" ><span aria-hidden="true">★</span><span class="vf-sr">3 sur 5</span></label><label><input type="radio" name="note" value="4" ><span aria-hidden="true">★</span><span class="vf-sr">4 sur 5</span></label><label><input type="radio" name="note" value="5" ><span aria-hidden="true">★</span><span class="vf-sr">5 sur 5</span></label></div><div class="vf-scale"><span>À améliorer</span><span>Excellent</span></div></fieldset>
-<label class="vf-field">Votre commentaire <small>(facultatif)</small><textarea name="commentaire" rows="3" maxlength="2000" placeholder="Accueil, service, produits, ambiance…"></textarea></label>
-<label class="vf-field">Votre prénom ou nom <small>(facultatif)</small><input name="nom" autocomplete="name" maxlength="120" placeholder="Vous pouvez rester anonyme"></label>
-<p class="vf-privacy">Votre retour est transmis aux équipes Venezia pour améliorer votre expérience. Ne renseignez pas de données sensibles.</p>
-<button class="vf-send" type="submit">Envoyer mon avis</button><p class="vf-status" role="status" aria-live="polite"></p></form><button type="button" class="vf-later" data-feedback-close>Plus tard</button></div></dialog>
-<footer><img src="/Menu-Maarif/brand/venezia-logo.svg" alt="Venezia" width="890" height="330"><p class="footer-signature">À chaque envie, son moment Venezia.</p><p><a class="vf-footer-link" href="/avis/" data-feedback-open>Votre avis</a></p><p>Statistiques de consultation agrégées, sans identifiant client ni texte de recherche.</p><p>Projet réalisé par l’équipe IA H&S</p></footer>
+<label class="vf-field" data-i18n="menu.store">Votre Venezia<select name="point_de_vente" required><option value="" data-i18n="feedback.chooseStore">Choisir un point de vente</option><option>Casablanca - Maarif</option><option>Casablanca - Tahiti</option><option>Casablanca - Morocco Mall RDC</option><option>Casablanca - Morocco Mall étage</option><option>Casablanca - Aéroport Mohammed V sous douane</option><option>Casablanca - Aéroport Mohammed V hors douane</option><option>Agadir - Agadir Bay</option><option>Agadir - Marina</option><option>Agadir - Taghazout</option><option>Marrakech - Menara Mall</option><option>Rabat - Aéroport Rabat-Salé</option><option>Tanger - Marina Tanger</option><option>Saïdia - Marina Saïdia</option></select></label>
+<fieldset class="vf-rating"><legend data-i18n="feedback.visit">Comment s'est passée votre visite ?</legend><div class="vf-stars"><label><input type="radio" name="note" value="1" required><span aria-hidden="true">★</span><span class="vf-sr" data-rating-label="1">1 sur 5</span></label><label><input type="radio" name="note" value="2" ><span aria-hidden="true">★</span><span class="vf-sr" data-rating-label="2">2 sur 5</span></label><label><input type="radio" name="note" value="3" ><span aria-hidden="true">★</span><span class="vf-sr" data-rating-label="3">3 sur 5</span></label><label><input type="radio" name="note" value="4" ><span aria-hidden="true">★</span><span class="vf-sr" data-rating-label="4">4 sur 5</span></label><label><input type="radio" name="note" value="5" ><span aria-hidden="true">★</span><span class="vf-sr" data-rating-label="5">5 sur 5</span></label></div><div class="vf-scale"><span data-i18n="feedback.improve">À améliorer</span><span data-i18n="feedback.excellent">Excellent</span></div></fieldset>
+<label class="vf-field" data-i18n="feedback.comment">Votre commentaire <small data-i18n="feedback.optional">(facultatif)</small><textarea name="commentaire" rows="3" maxlength="2000" placeholder="Accueil, service, produits, ambiance…" data-i18n-placeholder="feedback.commentPlaceholder"></textarea></label>
+<label class="vf-field" data-i18n="feedback.name">Votre prénom ou nom <small data-i18n="feedback.optional">(facultatif)</small><input name="nom" autocomplete="name" maxlength="120" placeholder="Vous pouvez rester anonyme" data-i18n-placeholder="feedback.anonymous"></label>
+<p class="vf-privacy" data-i18n="feedback.privacy">Votre retour est transmis aux équipes Venezia pour améliorer votre expérience. Ne renseignez pas de données sensibles.</p>
+<button class="vf-send" type="submit" data-i18n="feedback.send">Envoyer mon avis</button><p class="vf-status" role="status" aria-live="polite"></p></form><button type="button" class="vf-later" data-feedback-close data-i18n="feedback.later">Plus tard</button></div></dialog>
+<footer><img src="/Menu-Maarif/brand/venezia-logo.svg" alt="Venezia" width="890" height="330"><p class="footer-signature" data-i18n="home.signatureLine">À chaque envie, son moment Venezia.</p><p><a class="vf-footer-link" href="/#salons" data-i18n="menu.chooseStore">Choisir un autre salon</a> · <a class="vf-footer-link" href="/avis/" data-feedback-open data-i18n="home.feedback">Votre avis</a></p><p data-i18n="menu.privacy">Statistiques de consultation agrégées, sans identifiant client ni texte de recherche.</p><p>Projet réalisé par l’équipe IA H&S</p></footer>
 </body></html>

@@ -1,7 +1,7 @@
 import QRCode from "qrcode";
 import {mkdirSync,writeFileSync,statSync,readFileSync} from "node:fs";
 import {join} from "node:path";
-import {makeMenuRoutes,redirectRules} from "./menu-routes.mjs";
+import {makeMenuRoutes,redirectRules,origin} from "./menu-routes.mjs";
 import {makePoster,printPage} from "./poster-art.mjs";
 import books from "../data/catalogs/store-pricebooks.json" with {type:"json"};
 export async function buildQR(root="dist"){
@@ -17,7 +17,7 @@ export async function buildQR(root="dist"){
   e.poster="/menus/qr/"+e.id+"-affiche.svg";e.print="/menus/qr/"+e.id+"-affiche.html";
   const poster=makePoster(e,logo,svg);writeFileSync(join(root,e.poster.slice(1)),poster);writeFileSync(join(root,e.print.slice(1)),printPage(e,poster));
  }
- const feedback={id:"avis",name:"Avis client · Tous les établissements",url:"https://venezia-ice.netlify.app/avis/",png:"/menus/qr/avis.png",svg:"/menus/qr/avis.svg",poster:"/menus/qr/avis-affiche.svg",print:"/menus/qr/avis-affiche.html"};
+ const feedback={id:"avis",name:"Avis client · Tous les établissements",url:origin+"/avis/",png:"/menus/qr/avis.png",svg:"/menus/qr/avis.svg",poster:"/menus/qr/avis-affiche.svg",print:"/menus/qr/avis-affiche.html"};
  const options={errorCorrectionLevel:"M",margin:4,width:768,color:{dark:"#002919",light:"#f4e5d6"}};
  await QRCode.toFile(join(root,feedback.png.slice(1)),feedback.url,options);
  const feedbackQr=await QRCode.toString(feedback.url,{...options,type:"svg"});writeFileSync(join(root,feedback.svg.slice(1)),feedbackQr);
@@ -25,5 +25,6 @@ export async function buildQR(root="dist"){
  statSync(join(root,"avis/index.html"));
  writeFileSync(join(dir,"index.json"),JSON.stringify({schemaVersion:1,stores:entries,feedback})+"\n");
  writeFileSync(join(root,"_redirects"),redirectRules(entries));
- console.log("QR generated:",entries.length,"; exact reversible routes:",entries.length*3);
+ console.log("QR generated:",entries.length);
+ return entries;
 }
