@@ -17,7 +17,7 @@ test("the Maârif review face has a distinct design without snack photos",()=>{
  const verso=makeMaarifFeedbackFace(base,base);
  assert.match(verso,/width="100mm" height="200mm"/);
  assert.match(verso,/On vous écoute/);
- assert.match(verso,/DONNER VOTRE AVIS/);
+ assert.match(verso,/SCANNEZ POUR NOUS ÉCRIRE/);
  assert.doesNotMatch(verso,/Pistachio|Amlou|<image/);
  assert.equal(maarifFeedbackPath,"/avis/?store=maarif");
 });

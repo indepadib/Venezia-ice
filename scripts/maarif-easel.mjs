@@ -36,20 +36,48 @@ export function makeMaarifFeedbackFace(logo,qr){
   if(!viewBox)throw Error("Illustration vectorielle sans viewBox");
   return `<svg x="${x}" y="${y}" width="${width}" height="${height}" ${viewBox}>`;
  });
- return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100mm" height="200mm" viewBox="0 0 420 840" role="img" aria-labelledby="verso-title">
- <title id="verso-title">Venezia Ice Maârif : On vous écoute</title>
- <rect width="420" height="840" fill="#f9eee4"/>
- <path d="M0 0H420V24H0ZM0 816H420V840H0Z" fill="#682145"/>
- <rect x="18" y="48" width="384" height="747" rx="193" fill="none" stroke="#682145" stroke-opacity=".26"/>
- ${inset(logo,133,82,154,57.1)}
- <text x="210" y="163" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="11" letter-spacing="3" fill="#682145">MAÂRIF · CASABLANCA</text>
- <path d="M56 214a27 27 0 0 1 27-27h254a27 27 0 0 1 27 27v129a27 27 0 0 1-27 27H163l-41 28 8-28H83a27 27 0 0 1-27-27z" fill="#edd0dc"/>
- <g text-anchor="middle" fill="#43132e" font-family="Georgia,serif"><text x="210" y="260" font-size="49" letter-spacing="-2">On vous</text><text x="210" y="314" font-size="53" font-style="italic" letter-spacing="-2">écoute.</text></g>
- <text x="210" y="349" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#682145">Ce que vous avez aimé, ce qu’on peut améliorer.</text>
- <text x="210" y="439" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="2.3" fill="#682145">SCANNEZ POUR DONNER VOTRE AVIS</text>
- <rect x="92" y="461" width="236" height="236" rx="20" fill="#f4e5d6" stroke="#682145" stroke-width="1.3"/>
- ${inset(qr,105,474,210,210)}
- <text x="210" y="727" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#682145">Votre avis peut rester anonyme.</text>
- <text x="210" y="761" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#43132e">Merci de votre visite.</text>
- </svg>`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100mm" height="200mm" viewBox="0 0 420 840" role="img" aria-labelledby="t">
+<title id="t">On vous écoute · Venezia Ice Maârif</title>
+<defs>
+<pattern id="grain" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="2.6" r=".43" fill="#682145" opacity=".12"/><circle cx="5.3" cy="6.4" r=".3" fill="#682145" opacity=".10"/></pattern>
+<linearGradient id="coupe" x1="0" x2="1"><stop stop-color="#f5d6df"/><stop offset=".46" stop-color="#fdf0e6"/><stop offset="1" stop-color="#e0adc3"/></linearGradient>
+</defs>
+<rect width="420" height="840" fill="#f8eadf"/><rect width="420" height="840" fill="url(#grain)"/>
+<path d="M24 78V27H76m268 0h52v51M24 762v51h52m268 0h52v-51" fill="none" stroke="#682145" stroke-width="1.3"/>
+${inset(logo,137,42,146,54.1)}
+<text x="210" y="123" text-anchor="middle" font-size="11" font-family="Arial,sans-serif" letter-spacing="2.7" font-weight="bold" fill="#682145">VOTRE AVIS · MAÂRIF</text>
+<text x="210" y="186" text-anchor="middle" font-size="51" font-family="Georgia,serif" font-weight="normal" fill="#43132e" letter-spacing="-2">On vous <tspan font-style="italic">écoute.</tspan></text>
+<text x="210" y="216" text-anchor="middle" font-family="Arial,sans-serif" font-size="12.5" fill="#682145">Ce que vous avez aimé, ce qu’on peut améliorer.</text>
+<!-- Illustration café / glacier, dessin vectoriel original -->
+<path d="M46 395V349a164 96 0 0 1 328 0v46z" fill="#edcbd8"/>
+<path d="M46 395V349a164 96 0 0 1 328 0v46z" fill="url(#grain)"/>
+<path d="M46 396H374M54 402H368" fill="none" stroke="#682145" stroke-opacity=".35" stroke-width="1"/>
+<g fill="none" stroke="#682145" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<!-- Cuillère -->
+<path d="M90 384q-13-18-14-40c-1-10 4-17 8-15 5 2 5 7 4 14q-2 19 8 40" fill="#e4b2c5"/>
+<!-- Sommet et boules -->
+<path d="M166 278q0-16 11-21q12-8 22 1 11 7 10 22" fill="#f6d2da"/>
+<path d="M114 337q-10-13 1-26-2-14 11-22 13-12 26-6 10-7 20 1 13 3 16 16 12 8 9 22l-3 15z" fill="#e6b2c7"/>
+<path d="M159 335q-4-15 6-24-1-11 9-19 10-11 22-6 13-6 24 2 12 4 14 15 12 8 10 23l-1 9z" fill="#fae9d8"/>
+<path d="M218 337q-6-10 0-19 2-10 11-13 9-8 18-4 9-5 17 2 12 4 13 14 6 10-2 20z" fill="#c17a98"/>
+<path d="M125 303q7-9 16-7m12-6q10 0 14 8m-47 12q6-4 15-1m28-9q6-4 10 0m39-5q8-1 12 5m-45 8q6-7 13-6m43 7q9-6 17 0m-26 9q7-3 11 0m-47-44q4-5 10-6m-16 12q3-2 6 0m55 40q7-4 14 0" stroke-opacity=".46"/>
+<!-- Coupe sur pied -->
+<path d="M105 332q78 18 176 0-4 32-51 42-19 5-27 5v12q8 9 34 12-45 10-84 0 24-4 32-12v-12q-58-6-75-31z" fill="url(#coupe)"/>
+<path d="M111 343q75 22 164 0m-149 10q61 18 137 0m-117 12q56 11 98-1m-58 16q9 5 17 0m-32 23q27 4 48 0" stroke-opacity=".61"/>
+<path d="M126 346q10 13 29 20m-8-17q8 11 23 19m-3-14q6 11 18 16m47-15q-6 8-18 15m41-20q-13 13-27 17" stroke-opacity=".46"/>
+<!-- Soucoupe et espresso -->
+<ellipse cx="316" cy="393" rx="46" ry="9" fill="#f4d8e0"/>
+<path d="M283 364q5 24 26 28h17q17-6 21-28" fill="#f9eadf"/>
+<path d="M345 367q10-8 18-2 5 9-6 15l-12 4m7-13q4-3 7-1-1 4-6 5" fill="#f8e0e6"/>
+<ellipse cx="315" cy="363" rx="33" ry="9" fill="#dea6c0"/>
+<ellipse cx="315" cy="363" rx="26" ry="5.6" fill="#81425b"/>
+<path d="M295 363q12-5 26-3 13 2 13 3m-39 15q22 7 36 1m-47 15q18 5 48 1M311 349q-8-10 2-20 5-5 1-11m12 27q8-8 1-15" stroke-opacity=".66"/>
+</g>
+<path d="M91 290q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8zm217-31q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8z" fill="#682145" fill-opacity=".58"/>
+<text x="210" y="440" text-anchor="middle" font-family="Arial,sans-serif" fill="#682145" font-size="12" font-weight="bold" letter-spacing="2">SCANNEZ POUR NOUS ÉCRIRE</text>
+<rect x="92" y="461" width="236" height="236" rx="20" fill="#f4e5d6" stroke="#682145" stroke-width="1.1"/>
+${inset(qr,105,474,210,210)}
+<text x="210" y="748" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-style="italic" fill="#43132e">Merci de votre visite.</text>
+<text x="210" y="777" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#682145">Votre avis peut rester anonyme.</text>
+</svg>`;
 }
